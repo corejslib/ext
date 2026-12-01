@@ -38,6 +38,7 @@
         "@sencha/ext-modern-treegrid": false,
         "@sencha/ext-ux": false,
         "@softvisio/zcli": true,
+        "core-js-pure": true,
         "unrs-resolver": true
     },
     "devDependencies": {
