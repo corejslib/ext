@@ -1,5 +1,17 @@
 # Changelog
 
+### v5.23.2 (2026-12-01)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: update web components base implementation (● [5be188c](https://github.com/corejslib/ext/commit/5be188c); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): add core-js-pure as trusted dependency (● [82bee06](https://github.com/corejslib/ext/commit/82bee06); 👬 zdm)
+
+Compare with the previous release: [v5.23.1...v5.23.2](https://github.com/corejslib/ext/compare/v5.23.1...v5.23.2)
+
 ### v5.23.1 (2026-11-25)
 
 **Bug fixes**:
