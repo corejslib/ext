@@ -1655,7 +1655,8 @@ Ext.Boot =
 
         // NOTE: We run the eval at global scope to protect the body of the function and allow
         // compressors to still process it.
-        function () {} );
+        function () {}
+    );
 
 // (eval("/*@cc_on!@*/!1"));
 /**
@@ -3408,7 +3409,8 @@ Ext.Boot =
 
         // NOTE: We run the eval at global scope to protect the body of the function and allow
         // compressors to still process it.
-        function () {} );
+        function () {}
+    );
 
 // (eval("/*@cc_on!@*/!1"));
 /**
@@ -8761,7 +8763,8 @@ Ext.Date = ( function () {
                 ].join(
 
                     // -12hrs <= GMT offset <= 14hrs
-                    "\n" ),
+                    "\n"
+                ),
                 "s": "([+-]\\d{4})",
             },
 
@@ -8783,7 +8786,8 @@ Ext.Date = ( function () {
                 ].join(
 
                     // -12hrs <= GMT offset <= 14hrs
-                    "\n" ),
+                    "\n"
+                ),
                 "s": "([+-]\\d{2}:\\d{2})",
             },
 
@@ -47260,12 +47264,14 @@ Ext.define(
                 var me = this,
                     shadow =
                         me.shadow ||
-                        ( me.shadow = new Ext.dom.Shadow( Ext.apply(
-                            {
-                                "target": me,
-                            },
-                            options
-                        ) ) ),
+                        ( me.shadow = new Ext.dom.Shadow(
+                            Ext.apply(
+                                {
+                                    "target": me,
+                                },
+                                options
+                            )
+                        ) ),
                     shim = me.shim;
                 if ( shim ) {
                     shim.offsets = shadow.outerOffsets;
@@ -47301,12 +47307,14 @@ Ext.define(
                 var me = this,
                     shim =
                         me.shim ||
-                        ( me.shim = new Ext.dom.Shim( Ext.apply(
-                            {
-                                "target": me,
-                            },
-                            options
-                        ) ) ),
+                        ( me.shim = new Ext.dom.Shim(
+                            Ext.apply(
+                                {
+                                    "target": me,
+                                },
+                                options
+                            )
+                        ) ),
                     shadow = me.shadow;
                 if ( shadow ) {
                     shim.offsets = shadow.outerOffsets;
@@ -52317,15 +52325,17 @@ Ext.define( "Ext.overrides.dom.Element", {
             if ( !Ext.isObject( animate ) ) {
                 animate = {};
             }
-            me.animate( Ext.applyIf(
-                {
-                    "to": {
-                        "x": xy[ 0 ],
-                        "y": xy[ 1 ],
+            me.animate(
+                Ext.applyIf(
+                    {
+                        "to": {
+                            "x": xy[ 0 ],
+                            "y": xy[ 1 ],
+                        },
                     },
-                },
-                animate
-            ) );
+                    animate
+                )
+            );
         }
         return this;
     },
@@ -60493,16 +60503,18 @@ Ext.define(
                     alignment = alignment.substr( 0, alignment.length - 1 );
                 }
             }
-            return me.el.getRegion().alignTo( Ext.apply(
-                {
-                    "target": Ext.util.Region.from( alignmentInfo.stats.alignToBox ),
-                    "align": alignment,
-                    "inside": inside,
-                    "minWidth": me.getMinWidth && me.getMinWidth(),
-                    "minHeight": me.getMinHeight && me.getMinHeight(),
-                },
-                options
-            ) );
+            return me.el.getRegion().alignTo(
+                Ext.apply(
+                    {
+                        "target": Ext.util.Region.from( alignmentInfo.stats.alignToBox ),
+                        "align": alignment,
+                        "inside": inside,
+                        "minWidth": me.getMinWidth && me.getMinWidth(),
+                        "minHeight": me.getMinHeight && me.getMinHeight(),
+                    },
+                    options
+                )
+            );
         },
         "render": function ( container, insertBeforeElement ) {
             if ( this.getFloated() ) {
@@ -61088,11 +61100,13 @@ Ext.define(
                 var me = this,
                     fw = me.floatWrap;
                 if ( !fw ) {
-                    me.floatWrap = fw = Ext.get( Ext.DomHelper.createDom( {
-                        "cls": me.floatWrapCls,
-                        "id": me.id + "-floatWrap",
-                        "data-componentId": me.id,
-                    } ) );
+                    me.floatWrap = fw = Ext.get(
+                        Ext.DomHelper.createDom( {
+                            "cls": me.floatWrapCls,
+                            "id": me.id + "-floatWrap",
+                            "data-componentId": me.id,
+                        } )
+                    );
                     me.on( "resize", "syncFloatWrap", me );
 
                     // Need a link to the owning component so that floateds which are hosted
@@ -61174,12 +61188,14 @@ Ext.define(
                 if ( shim ) {
 
                     // Allow shim config options to be passed.
-                    return Ext.getBody().createChild( Ext.apply(
-                        {
-                            "cls": this.shimCls,
-                        },
-                        shim
-                    ) );
+                    return Ext.getBody().createChild(
+                        Ext.apply(
+                            {
+                                "cls": this.shimCls,
+                            },
+                            shim
+                        )
+                    );
                 }
                 else {
                     Ext.destroy( this.shim );
@@ -70143,24 +70159,28 @@ Ext.define( "Ext.Progress", {
         var me = this,
             textTpl = me.getTextTpl();
         if ( textTpl ) {
-            me.setText( textTpl.apply( {
-                "value": value,
-                "percent": Math.round( value * 100 ),
-            } ) );
+            me.setText(
+                textTpl.apply( {
+                    "value": value,
+                    "percent": Math.round( value * 100 ),
+                } )
+            );
         }
         if ( !me.isConfiguring && me.getAnimate() ) {
             me.stopBarAnimation();
-            me.startBarAnimation( Ext.apply(
-                {
-                    "from": {
-                        "width": oldValue * 100 + "%",
+            me.startBarAnimation(
+                Ext.apply(
+                    {
+                        "from": {
+                            "width": oldValue * 100 + "%",
+                        },
+                        "to": {
+                            "width": value * 100 + "%",
+                        },
                     },
-                    "to": {
-                        "width": value * 100 + "%",
-                    },
-                },
-                me.animate
-            ) );
+                    me.animate
+                )
+            );
         }
         else {
             me.barEl.setStyle( "width", value * 100 + "%" );
@@ -71077,13 +71097,15 @@ Ext.define( "Ext.overrides.Progress", {
     "privates": {
         "startBarAnimation": function ( o ) {
             var me = this;
-            me.barAnim = new Ext.fx.Animation( Ext.apply( o, {
-                "element": me.barEl,
-                "preserveEndState": true,
-                "callback": function () {
-                    delete me.barAnim;
-                },
-            } ) );
+            me.barAnim = new Ext.fx.Animation(
+                Ext.apply( o, {
+                    "element": me.barEl,
+                    "preserveEndState": true,
+                    "callback": function () {
+                        delete me.barAnim;
+                    },
+                } )
+            );
             Ext.Animator.run( me.barAnim );
         },
         "stopBarAnimation": function () {
@@ -76616,12 +76638,14 @@ Ext.define( "Ext.util.AbstractMixedCollection", {
 
         // support for the simple case of filtering by property/value
         if ( Ext.isString( property ) ) {
-            filters.push( new Ext.util.Filter( {
-                "property": property,
-                "value": value,
-                "anyMatch": anyMatch,
-                "caseSensitive": caseSensitive,
-            } ) );
+            filters.push(
+                new Ext.util.Filter( {
+                    "property": property,
+                    "value": value,
+                    "anyMatch": anyMatch,
+                    "caseSensitive": caseSensitive,
+                } )
+            );
         }
         else if ( Ext.isArray( property ) || property instanceof Ext.util.Filter ) {
             filters = filters.concat( property );
@@ -79440,12 +79464,14 @@ Ext.define(
          */
         "createFiltered": function ( property, value, anyMatch, caseSensitive, exactMatch ) {
             var me = this,
-                ret = new me.self( Ext.applyIf(
-                    {
-                        "source": null,
-                    },
-                    me.initialConfig
-                ) ),
+                ret = new me.self(
+                    Ext.applyIf(
+                        {
+                            "source": null,
+                        },
+                        me.initialConfig
+                    )
+                ),
                 root = me.getRootProperty(),
                 items = me.items,
                 length,
@@ -80443,14 +80469,16 @@ Ext.define(
                     // If we are adding an itemIndex > 3 we need a new chunk.
                     //
                     if ( !chunk || itemIndex > chunk.at + chunkItems.length ) {
-                        chunks.push( ( chunk = {
-                            "at": itemIndex,
-                            "items": ( chunkItems = [] ),
-                            "keys": ( keys = [] ),
-                            "map": removeMap,
-                            "next": chunk,
-                            "replacement": adds,
-                        } ) );
+                        chunks.push(
+                            ( chunk = {
+                                "at": itemIndex,
+                                "items": ( chunkItems = [] ),
+                                "keys": ( keys = [] ),
+                                "map": removeMap,
+                                "next": chunk,
+                                "replacement": adds,
+                            } )
+                        );
 
                         // Point "replaced" at the last chunk
                         if ( adds ) {
@@ -97161,23 +97189,27 @@ Ext.define( "Ext.data.proxy.Proxy", {
             records = options.operations[ action ];
             if ( records ) {
                 if ( useBatch ) {
-                    batch.add( me.createOperation( action, {
-                        "records": records,
+                    batch.add(
+                        me.createOperation( action, {
+                            "records": records,
 
-                        // Relay any additional params through to the Operation (and Request).
-                        "params": options.params,
-                    } ) );
+                            // Relay any additional params through to the Operation (and Request).
+                            "params": options.params,
+                        } )
+                    );
                 }
                 else {
                     rLen = records.length;
                     for ( r = 0; r < rLen; r++ ) {
                         record = records[ r ];
-                        batch.add( me.createOperation( action, {
-                            "records": [ record ],
+                        batch.add(
+                            me.createOperation( action, {
+                                "records": [ record ],
 
-                            // Relay any additional params through to the Operation (and Request).
-                            "params": options.params,
-                        } ) );
+                                // Relay any additional params through to the Operation (and Request).
+                                "params": options.params,
+                            } )
+                        );
                     }
                 }
             }
@@ -98174,11 +98206,13 @@ Ext.define( "Ext.data.ProxyStore", {
         if ( needsSync && me.fireEvent( "beforesync", operations ) !== false ) {
             me.isSyncing = true;
             options = options || {};
-            me.proxy.batch( Ext.apply( options, {
-                "operations": operations,
-                "listeners": me.getBatchListeners(),
-                "$destroyOwner": me,
-            } ) );
+            me.proxy.batch(
+                Ext.apply( options, {
+                    "operations": operations,
+                    "listeners": me.getBatchListeners(),
+                    "$destroyOwner": me,
+                } )
+            );
         }
         return me;
     },
@@ -102555,11 +102589,13 @@ Ext.define( "Ext.util.GroupCollection", {
                 groupKey = grouper.getGroupString( ( item = items[ i ] ) );
                 if ( !( entry = groups[ groupKey ] ) ) {
                     group = me.getGroup( source, item, grouper, groupers, createGroups );
-                    entries.push( ( groups[ groupKey ] = entry =
-                        {
-                            "group": group,
-                            "items": [],
-                        } ) );
+                    entries.push(
+                        ( groups[ groupKey ] = entry =
+                            {
+                                "group": group,
+                                "items": [],
+                            } )
+                    );
                 }
 
                 // Collect items to add/remove for each group
@@ -102681,13 +102717,15 @@ Ext.define( "Ext.util.GroupCollection", {
                 group.setLabel( null );
             }
             else {
-                group = Ext.create( Ext.apply(
-                    {
-                        "xclass": "Ext.util.Group",
-                        "groupConfig": me.getGroupConfig(),
-                    },
-                    me.getGroupConfig()
-                ) );
+                group = Ext.create(
+                    Ext.apply(
+                        {
+                            "xclass": "Ext.util.Group",
+                            "groupConfig": me.getGroupConfig(),
+                        },
+                        me.getGroupConfig()
+                    )
+                );
             }
             me.setAutoSort( false );
             group.setConfig( {
@@ -107267,12 +107305,14 @@ Ext.define( "Ext.util.KeyMap", {
             }
             return;
         }
-        me.bindings.push( Ext.apply(
-            {
-                "keyCode": me.processKeys( keyCode ),
-            },
-            binding
-        ) );
+        me.bindings.push(
+            Ext.apply(
+                {
+                    "keyCode": me.processKeys( keyCode ),
+                },
+                binding
+            )
+        );
     },
 
     /**
@@ -111585,10 +111625,12 @@ Ext.define( "Ext.Indicator", {
      */
     "doAdd": function () {
         var indicators = this.indicators;
-        indicators.push( this.element.createChild( {
-            "tag": "span",
-            "cls": this.itemCls,
-        } ) );
+        indicators.push(
+            this.element.createChild( {
+                "tag": "span",
+                "cls": this.itemCls,
+            } )
+        );
         return this;
     },
 
@@ -126728,14 +126770,16 @@ Ext.define( "Ext.data.BufferedStore", {
         }
 
         // Copy options into a new object so as not to mutate passed in objects
-        me.prefetch( Ext.applyIf(
-            {
-                "page": page,
-                "start": start,
-                "limit": pageSize,
-            },
-            options
-        ) );
+        me.prefetch(
+            Ext.applyIf(
+                {
+                    "page": page,
+                    "start": start,
+                    "limit": pageSize,
+                },
+                options
+            )
+        );
     },
 
     /**
@@ -138894,11 +138938,13 @@ Ext.define( "Ext.data.proxy.WebStorage", {
             }
         }
         if ( success ) {
-            operation.setResultSet( new Ext.data.ResultSet( {
-                "records": records,
-                "total": records.length,
-                "loaded": true,
-            } ) );
+            operation.setResultSet(
+                new Ext.data.ResultSet( {
+                    "records": records,
+                    "total": records.length,
+                    "loaded": true,
+                } )
+            );
             operation.setSuccessful( true );
         }
         else {
@@ -140569,11 +140615,13 @@ Ext.define( "Ext.data.validator.IPAddress", {
      * A matcher to check for valid IP address. This may be overridden.
      */
 
-    "matcher": new RegExp( "^(" + // ipv4
+    "matcher": new RegExp(
+        "^(" + // ipv4
             "((25[0-5]|2[0-4]\\d|[01]?\\d{1,2})\\.){3}(25[0-5]|2[0-4]\\d|[01]?\\d{1,2})" +
             "|" + // ipv6
             "((([0-9a-fA-F]{1,4}:){7}[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,7}:|([0-9a-fA-F]{1,4}:){1,6}:[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,5}(:[0-9a-fA-F]{1,4}){1,2}|([0-9a-fA-F]{1,4}:){1,4}(:[0-9a-fA-F]{1,4}){1,3}|([0-9a-fA-F]{1,4}:){1,3}(:[0-9a-fA-F]{1,4}){1,4}|([0-9a-fA-F]{1,4}:){1,2}(:[0-9a-fA-F]{1,4}){1,5}|[0-9a-fA-F]{1,4}:((:[0-9a-fA-F]{1,4}){1,6})|:((:[0-9a-fA-F]{1,4}){1,7}|:)|fe80:(:[0-9a-fA-F]{0,4}){0,4}%[0-9a-zA-Z]+|::(ffff(:0{1,4})?:)?((25[0-5]|(2[0-4]|1?\\d)?\\d).){3}(25[0-5]|(2[0-4]|1?\\d)?\\d)|([0-9a-fA-F]{1,4}:){1,4}:((25[0-5]|(2[0-4]|1?\\d)?\\d).){3}(25[0-5]|(2[0-4]|1?\\d)?\\d)))" +
-            ")$" ),
+            ")$"
+    ),
 } );
 
 /**
@@ -140711,7 +140759,8 @@ Ext.define( "Ext.data.validator.Phone", {
      * @cfg {RegExp} matcher
      * A matcher to check for simple phones. This may be overridden.
      */
-    "matcher": new RegExp( "^ *" + // optional country code
+    "matcher": new RegExp(
+        "^ *" + // optional country code
             "(?:" +
             "\\+?" + // maybe + prefix
             "(\\d{1,3})" + // optional separator
@@ -140731,7 +140780,8 @@ Ext.define( "Ext.data.validator.Phone", {
             ")" + // line number (4 digits)
             "(\\d{4})" + // optional extension
             "(?: *e?xt? *(\\d*))?" +
-            " *$" ),
+            " *$"
+    ),
 } );
 
 /**
@@ -142400,30 +142450,32 @@ Ext.define( "Ext.data.virtual.Store", {
             // has called directly, so this will be pretty rare.
             var me = this,
                 pageMapGeneration = me.pageMap.generation;
-            return me.loadInternal( Ext.apply(
-                {
-                    "page": page.number + 1,
+            return me.loadInternal(
+                Ext.apply(
+                    {
+                        "page": page.number + 1,
 
-                    // store loads are 1 based
-                    "internalCallback": function ( op ) {
-                        var resultSet = op.getResultSet(),
-                            rsRecords = [];
-                        if ( pageMapGeneration === me.pageMap.generation ) {
-                            if ( op.wasSuccessful() ) {
-                                me.readTotalCount( resultSet );
-                                me.attachSummaryData( resultSet );
+                        // store loads are 1 based
+                        "internalCallback": function ( op ) {
+                            var resultSet = op.getResultSet(),
+                                rsRecords = [];
+                            if ( pageMapGeneration === me.pageMap.generation ) {
+                                if ( op.wasSuccessful() ) {
+                                    me.readTotalCount( resultSet );
+                                    me.attachSummaryData( resultSet );
+                                }
+                                callback.call( scope || page, op );
+                                me.groupSummaryData = null;
+                                if ( resultSet ) {
+                                    rsRecords = resultSet.records;
+                                }
+                                me.fireEvent( "load", me, rsRecords, op.wasSuccessful(), op );
                             }
-                            callback.call( scope || page, op );
-                            me.groupSummaryData = null;
-                            if ( resultSet ) {
-                                rsRecords = resultSet.records;
-                            }
-                            me.fireEvent( "load", me, rsRecords, op.wasSuccessful(), op );
-                        }
+                        },
                     },
-                },
-                loadOptions
-            ) );
+                    loadOptions
+                )
+            );
         },
         "lockGroups": function ( grouper, page ) {
             var groups = this.getGroups(),
@@ -146953,13 +147005,15 @@ Ext.define( "Ext.drag.Item", {
                 me.elListeners = null;
             }
             if ( element ) {
-                me.elListeners = element.on( Ext.apply(
-                    {
-                        "scope": me,
-                        "destroyable": true,
-                    },
-                    me.getElListeners()
-                ) );
+                me.elListeners = element.on(
+                    Ext.apply(
+                        {
+                            "scope": me,
+                            "destroyable": true,
+                        },
+                        me.getElListeners()
+                    )
+                );
             }
         },
     },
@@ -152297,13 +152351,15 @@ Ext.define(
                 Ext.destroy( me.storeListeners );
             }
             if ( store ) {
-                me.storeListeners = store.on( Ext.apply(
-                    {
-                        "scope": me,
-                        "destroyable": true,
-                    },
-                    me.getStoreEventListeners()
-                ) );
+                me.storeListeners = store.on(
+                    Ext.apply(
+                        {
+                            "scope": me,
+                            "destroyable": true,
+                        },
+                        me.getStoreEventListeners()
+                    )
+                );
                 me.refreshData();
             }
         },
@@ -152940,13 +152996,15 @@ Ext.define( "Ext.grid.plugin.BaseFilterBar", {
         }
         if ( grid ) {
             if ( listeners ) {
-                me.listenersGrid = grid.on( Ext.apply(
-                    {
-                        "scope": me,
-                        "destroyable": true,
-                    },
-                    listeners
-                ) );
+                me.listenersGrid = grid.on(
+                    Ext.apply(
+                        {
+                            "scope": me,
+                            "destroyable": true,
+                        },
+                        listeners
+                    )
+                );
             }
             me.setStore( grid.getStore() );
             me.setupGridFunctions( grid );
@@ -152957,13 +153015,15 @@ Ext.define( "Ext.grid.plugin.BaseFilterBar", {
         var me = this;
         Ext.destroy( me.listenersStore );
         if ( store ) {
-            me.listenersStore = store.on( Ext.apply(
-                {
-                    "scope": me,
-                    "destroyable": me,
-                },
-                me.getStoreListeners()
-            ) );
+            me.listenersStore = store.on(
+                Ext.apply(
+                    {
+                        "scope": me,
+                        "destroyable": me,
+                    },
+                    me.getStoreListeners()
+                )
+            );
         }
     },
     "createFilterBar": Ext.emptyFn,
@@ -153122,13 +153182,15 @@ Ext.define( "Ext.grid.plugin.BaseGroupingPanel", {
                 me.onAfterGridRendered();
             }
             else {
-                me.listenersGrid = grid.on( Ext.apply(
-                    {
-                        "scope": me,
-                        "destroyable": true,
-                    },
-                    me.getGridListeners()
-                ) );
+                me.listenersGrid = grid.on(
+                    Ext.apply(
+                        {
+                            "scope": me,
+                            "destroyable": true,
+                        },
+                        me.getGridListeners()
+                    )
+                );
             }
         }
     },
@@ -153222,13 +153284,15 @@ Ext.define( "Ext.grid.plugin.BaseSummaries", {
         var me = this;
         me.gListeners = Ext.destroy( me.gListeners );
         if ( grid ) {
-            me.gListeners = grid.on( Ext.apply(
-                {
-                    "scope": me,
-                    "destroyable": true,
-                },
-                me.getGridListeners()
-            ) );
+            me.gListeners = grid.on(
+                Ext.apply(
+                    {
+                        "scope": me,
+                        "destroyable": true,
+                    },
+                    me.getGridListeners()
+                )
+            );
         }
     },
     "updateContextMenu": function ( newMenu, oldMenu ) {
@@ -154166,19 +154230,21 @@ Ext.define(
                 // The collapsed state is now in effect, so itemContainer is hidden.
                 itemContainer.dom.style.display = "block";
                 me.collapsingForExpand = collapsingForExpand;
-                me.collapsing = this.runAnimation( Ext.merge(
-                    {
-                        "from": {
-                            "height": height,
+                me.collapsing = this.runAnimation(
+                    Ext.merge(
+                        {
+                            "from": {
+                                "height": height,
+                            },
+                            "to": {
+                                "height": 0,
+                            },
+                            "callback": me.nodeCollapseDone,
+                            "scope": me,
                         },
-                        "to": {
-                            "height": 0,
-                        },
-                        "callback": me.nodeCollapseDone,
-                        "scope": me,
-                    },
-                    animation
-                ) );
+                        animation
+                    )
+                );
             }
         },
         "nodeCollapseDone": function ( animation ) {
@@ -154207,16 +154273,18 @@ Ext.define(
                 // The expanded state is in effect, so itemContainer is visible again.
                 height = itemContainer.getHeight();
                 itemContainer.setHeight( 0 );
-                me.expanding = me.runAnimation( Ext.merge(
-                    {
-                        "to": {
-                            "height": height,
+                me.expanding = me.runAnimation(
+                    Ext.merge(
+                        {
+                            "to": {
+                                "height": height,
+                            },
+                            "callback": me.nodeExpandDone,
+                            "scope": me,
                         },
-                        "callback": me.nodeExpandDone,
-                        "scope": me,
-                    },
-                    animation
-                ) );
+                        animation
+                    )
+                );
             }
         },
         "nodeExpandDone": function () {
@@ -157329,14 +157397,16 @@ Ext.define( "Ext.plugin.AbstractClipboard", {
             me.finishInit( comp );
         }
         else if ( listeners ) {
-            me.renderListener = comp.on( Ext.apply(
-                {
-                    "scope": me,
-                    "destroyable": true,
-                    "single": true,
-                },
-                listeners
-            ) );
+            me.renderListener = comp.on(
+                Ext.apply(
+                    {
+                        "scope": me,
+                        "destroyable": true,
+                        "single": true,
+                    },
+                    listeners
+                )
+            );
         }
     },
     "onCmpReady": function () {
@@ -163761,7 +163831,8 @@ Ext.define(
 
                 // Create an Ext.dom.Fly instance on our prototype unless we've already been through
                 // here. Attach it to the passed HTMLElement/Ext.Element
-                ( this.el || ( this.self.prototype.el = new Ext.dom.Fly() ) ).attach( el ).getStyle( [ "font-size", "font-size-adjust", "font-style", "font-weight", "font-family", "font-kerning", "font-stretch", "line-height", "text-transform", "text-decoration", "letter-spacing", "word-break" ] ) );
+                ( this.el || ( this.self.prototype.el = new Ext.dom.Fly() ) ).attach( el ).getStyle( [ "font-size", "font-size-adjust", "font-style", "font-weight", "font-family", "font-kerning", "font-stretch", "line-height", "text-transform", "text-decoration", "letter-spacing", "word-break" ] )
+            );
         },
 
         /**
@@ -169189,14 +169260,16 @@ Ext.define( "Ext.panel.Resizable", {
             if ( resizable === true ) {
                 resizable = {};
             }
-            resizable = Ext.create( Ext.apply(
-                {
-                    "xclass": this.defaultResizerCls,
-                    "target": this,
-                    "ui": this.getUi(),
-                },
-                resizable
-            ) );
+            resizable = Ext.create(
+                Ext.apply(
+                    {
+                        "xclass": this.defaultResizerCls,
+                        "target": this,
+                        "ui": this.getUi(),
+                    },
+                    resizable
+                )
+            );
         }
         return resizable;
     },
@@ -173259,17 +173332,19 @@ Ext.define( "Ext.layout.overflow.Scroller", {
                 repeat = me.getRepeatInterval(),
                 repeater;
             if ( repeat ) {
-                repeater = new Ext.util.ClickRepeater( Ext.apply(
-                    {
-                        "target": tool,
-                        "preventDefault": true,
-                        "listeners": {
-                            "click": clickFn,
-                            "scope": me,
+                repeater = new Ext.util.ClickRepeater(
+                    Ext.apply(
+                        {
+                            "target": tool,
+                            "preventDefault": true,
+                            "listeners": {
+                                "click": clickFn,
+                                "scope": me,
+                            },
                         },
-                    },
-                    repeat
-                ) );
+                        repeat
+                    )
+                );
                 me.repeaters.push( repeater );
             }
             else {
@@ -173809,12 +173884,14 @@ Ext.define( "Ext.BreadcrumbBar", {
                 "scope": me,
             },
             menu = me.getMenu();
-        button.setMenu( Ext.apply(
-            {
-                "items": me.getMenuItems( button.breadcrumbNodeId ),
-            },
-            menu
-        ) );
+        button.setMenu(
+            Ext.apply(
+                {
+                    "items": me.getMenuItems( button.breadcrumbNodeId ),
+                },
+                menu
+            )
+        );
         menu = button.getMenu();
         menu.on( listener );
         return menu;
@@ -177219,19 +177296,21 @@ Ext.define( "Ext.field.trigger.Trigger", {
                 : null,
         } );
         if ( repeat ) {
-            me.repeater = new Ext.util.ClickRepeater( Ext.apply(
-                {
-                    "target": me,
-                    "preventDefault": true,
-                    "listeners": {
-                        "mousedown": "onClickRepeaterTouchStart",
-                        "mouseup": "onClickRepeaterTouchEnd",
-                        "click": "onClickRepeaterClick",
-                        "scope": me,
+            me.repeater = new Ext.util.ClickRepeater(
+                Ext.apply(
+                    {
+                        "target": me,
+                        "preventDefault": true,
+                        "listeners": {
+                            "mousedown": "onClickRepeaterTouchStart",
+                            "mouseup": "onClickRepeaterTouchEnd",
+                            "click": "onClickRepeaterClick",
+                            "scope": me,
+                        },
                     },
-                },
-                repeat
-            ) );
+                    repeat
+                )
+            );
         }
         else {
             me.element.on( {
@@ -182651,10 +182730,12 @@ Ext.define( "Ext.Video", {
             Ext.fly( existingSources[ i ] ).destroy();
         }
         for ( i = 0; i < newLn; i++ ) {
-            media.appendChild( Ext.Element.create( {
-                "tag": "source",
-                "src": newUrl[ i ],
-            } ) );
+            media.appendChild(
+                Ext.Element.create( {
+                    "tag": "source",
+                    "src": newUrl[ i ],
+                } )
+            );
         }
         if ( me.isPlaying() ) {
             me.play();
@@ -183202,13 +183283,15 @@ Ext.define( "Ext.carousel.Carousel", {
         this.currentAxis = vertical
             ? "y"
             : "x";
-        this.setTouchAction( vertical
-            ? {
-                "panY": false,
-            }
-            : {
-                "panX": false,
-            } );
+        this.setTouchAction(
+            vertical
+                ? {
+                    "panY": false,
+                }
+                : {
+                    "panX": false,
+                }
+        );
         if ( indicator ) {
             indicator.setDirection( direction );
         }
@@ -183533,7 +183616,8 @@ Ext.define( "Ext.carousel.Carousel", {
                 .setRight(
 
                     // force the indicator to be floating
-                    right )
+                    right
+                )
                 .setBottom( bottom )
                 .setUi( me.getUi() )
                 .on( {
@@ -186658,16 +186742,18 @@ Ext.define( "Ext.dataview.selection.Model", {
             if ( selection ) {
 
                 var store = this.getStore();
-                selection = Ext.Factory.selection( Ext.apply(
-                    {
-                        "selectionModel": this,
-                        "type": store && store.isVirtualStore
-                            ? "rows"
-                            : "records",
-                        "selected": this.getSelected(),
-                    },
-                    selection
-                ) );
+                selection = Ext.Factory.selection(
+                    Ext.apply(
+                        {
+                            "selectionModel": this,
+                            "type": store && store.isVirtualStore
+                                ? "rows"
+                                : "records",
+                            "selected": this.getSelected(),
+                        },
+                        selection
+                    )
+                );
             }
             return selection;
         },
@@ -189586,12 +189672,14 @@ Ext.define( "Ext.dataview.Abstract", {
                         "type": navigationModel,
                     };
                 }
-                navigationModel = Ext.Factory.navmodel( Ext.apply(
-                    {
-                        "view": this,
-                    },
-                    navigationModel
-                ) );
+                navigationModel = Ext.Factory.navmodel(
+                    Ext.apply(
+                        {
+                            "view": this,
+                        },
+                        navigationModel
+                    )
+                );
             }
             return navigationModel;
         },
@@ -199626,9 +199714,11 @@ Ext.define( "Ext.dataview.NestedList", {
     },
     "updateData": function ( data ) {
         if ( !this.getStore() ) {
-            this.setStore( new Ext.data.TreeStore( {
-                "root": data,
-            } ) );
+            this.setStore(
+                new Ext.data.TreeStore( {
+                    "root": data,
+                } )
+            );
         }
     },
     "applyStore": function ( store ) {
@@ -199712,15 +199802,17 @@ Ext.define( "Ext.dataview.NestedList", {
             containerConfig = config.splitNavigation === true
                 ? {}
                 : config.splitNavigation;
-            this.$backButtonContainer = this.add( Ext.apply(
-                {
-                    "xtype": "toolbar",
-                    "docked": "bottom",
-                    "hidden": true,
-                    "ui": "dark",
-                },
-                containerConfig
-            ) );
+            this.$backButtonContainer = this.add(
+                Ext.apply(
+                    {
+                        "xtype": "toolbar",
+                        "docked": "bottom",
+                        "hidden": true,
+                        "ui": "dark",
+                    },
+                    containerConfig
+                )
+            );
         }
         return Ext.factory( config, Ext.TitleBar, this.getToolbar() );
     },
@@ -199999,38 +200091,40 @@ Ext.define( "Ext.dataview.NestedList", {
             } ),
             list;
         node.expand();
-        list = Ext.create( Ext.Object.merge(
-            {
-                "xtype": "list",
-                "pressedDelay": 250,
-                "autoDestroy": true,
-                "store": treeStore,
-                "onItemDisclosure": me.getOnItemDisclosure(),
-                "variableHeights": me.getVariableHeights(),
-                "emptyText": me.getEmptyText(),
-                "selectable": {
-                    "deselectable": me.getAllowDeselect(),
-                },
-                "listeners": {
-                    "scope": me,
-                    "childdoubletap": "onChildDoubleTap",
-                    "beforeselectionchange": "onBeforeSelect",
-                    "containertap": "onContainerTap",
-                    "select": "onSelect",
-                    "deselect": "onDeselect",
-                    "childtap": {
-                        "fn": "onChildTap",
-                        "priority": 1000,
+        list = Ext.create(
+            Ext.Object.merge(
+                {
+                    "xtype": "list",
+                    "pressedDelay": 250,
+                    "autoDestroy": true,
+                    "store": treeStore,
+                    "onItemDisclosure": me.getOnItemDisclosure(),
+                    "variableHeights": me.getVariableHeights(),
+                    "emptyText": me.getEmptyText(),
+                    "selectable": {
+                        "deselectable": me.getAllowDeselect(),
                     },
-                    "childtouchstart": {
-                        "fn": "onChildInteraction",
-                        "priority": 1000,
+                    "listeners": {
+                        "scope": me,
+                        "childdoubletap": "onChildDoubleTap",
+                        "beforeselectionchange": "onBeforeSelect",
+                        "containertap": "onContainerTap",
+                        "select": "onSelect",
+                        "deselect": "onDeselect",
+                        "childtap": {
+                            "fn": "onChildTap",
+                            "priority": 1000,
+                        },
+                        "childtouchstart": {
+                            "fn": "onChildInteraction",
+                            "priority": 1000,
+                        },
                     },
+                    "itemTpl": '<span<tpl if="leaf == true"> class="x-list-item-leaf"</tpl>>' + me.getItemTextTpl( node ) + "</span>",
                 },
-                "itemTpl": '<span<tpl if="leaf == true"> class="x-list-item-leaf"</tpl>>' + me.getItemTextTpl( node ) + "</span>",
-            },
-            me.getListConfig()
-        ) );
+                me.getListConfig()
+            )
+        );
         me.relayEvents( list, [ "activate" ] );
         return list;
     },
@@ -202454,10 +202548,12 @@ Ext.define( "Ext.dataview.plugin.ItemTip", {
                 viewModel.setParent( parentViewModel );
             }
             else {
-                me.setViewModel( Ext.Factory.viewModel( {
-                    "parent": parentViewModel,
-                    "data": {},
-                } ) );
+                me.setViewModel(
+                    Ext.Factory.viewModel( {
+                        "parent": parentViewModel,
+                        "data": {},
+                    } )
+                );
             }
             me.callParent( [ binds, currentBindings ] );
         },
@@ -202811,9 +202907,11 @@ Ext.define( "Ext.dataview.plugin.ListPaging", {
             me.setLoading( false );
 
             // if we've reached the end of the data set, switch to the noMoreRecordsText
-            loadCmp.setHtml( me.getLoadTpl().apply( {
-                "message": message,
-            } ) );
+            loadCmp.setHtml(
+                me.getLoadTpl().apply( {
+                    "message": message,
+                } )
+            );
             loadCmp.setDisabled( full );
             if ( me.currentScrollToTopOnRefresh !== undefined ) {
                 list.setScrollToTopOnRefresh( me.currentScrollToTopOnRefresh );
@@ -204552,12 +204650,14 @@ Ext.define( "Ext.field.Manager", {
      * passed to {@link #method-getValues}
      */
     "getSubmitValues": function ( options ) {
-        return this.getValues( Ext.applyIf(
-            {
-                "serialize": true,
-            },
-            options
-        ) );
+        return this.getValues(
+            Ext.applyIf(
+                {
+                    "serialize": true,
+                },
+                options
+            )
+        );
     },
 
     /**
@@ -210634,15 +210734,17 @@ Ext.define( "Ext.field.ComboBox", {
             filters = store.getFilters(),
 
             // Decide if, and how we are going to query the store
-            queryPlan = me.beforeFilter( Ext.apply(
-                {
-                    "filterGeneration": filter.generation,
-                    "lastQuery": lastQuery || {},
-                    "combo": me,
-                    "cancel": false,
-                },
-                query
-            ) ),
+            queryPlan = me.beforeFilter(
+                Ext.apply(
+                    {
+                        "filterGeneration": filter.generation,
+                        "lastQuery": lastQuery || {},
+                        "combo": me,
+                        "cancel": false,
+                    },
+                    query
+                )
+            ),
             picker,
             source,
             valueCollection,
@@ -211676,10 +211778,12 @@ Ext.define( "Ext.picker.Date", {
         // We need to create 29, 30 and 31
         if ( daysInMonth > slotCount ) {
             for ( i = slotCount; i < daysInMonth; i++ ) {
-                addDays.push( dayStore.createModel( {
-                    "text": i + 1,
-                    "value": i + 1,
-                } ) );
+                addDays.push(
+                    dayStore.createModel( {
+                        "text": i + 1,
+                        "value": i + 1,
+                    } )
+                );
             }
             spliceArgs = [ slotCount, 0, addDays ];
         }
@@ -211983,22 +212087,24 @@ Ext.define( "Ext.layout.Carousel", {
             Ext.destroy( me.activeAnim );
             deferred = new Ext.Deferred();
             ret = deferred.promise;
-            me.activeAnim = Ext.Animator.run( Ext.apply(
-                {
-                    "element": target,
-                    "to": {
-                        "transform": {
-                            "translateX": basis * direction + "%",
+            me.activeAnim = Ext.Animator.run(
+                Ext.apply(
+                    {
+                        "element": target,
+                        "to": {
+                            "transform": {
+                                "translateX": basis * direction + "%",
+                            },
+                        },
+                        "callback": function () {
+                            me.orderItems( items );
+                            deferred.resolve();
+                            me.activeAnim = null;
                         },
                     },
-                    "callback": function () {
-                        me.orderItems( items );
-                        deferred.resolve();
-                        me.activeAnim = null;
-                    },
-                },
-                animate
-            ) );
+                    animate
+                )
+            );
         }
         me.visibleItems = visibleItems = [];
         for ( i = 0, len = items.length; i < len; i++ ) {
@@ -216062,9 +216168,11 @@ Ext.define(
                     separator = me.getDecimals() === 0
                         ? null
                         : me.getDecimalSeparator();
-                me.setParseValidator( Ext.create( "Ext.data.validator.Number", {
-                    "decimalSeparator": separator,
-                } ) );
+                me.setParseValidator(
+                    Ext.create( "Ext.data.validator.Number", {
+                        "decimalSeparator": separator,
+                    } )
+                );
                 me.validate();
             },
         },
@@ -216653,46 +216761,48 @@ Ext.define( "Ext.field.Panel", {
         else if ( url ) {
 
             // Copying unspecified options as is and then passed to Ajax request
-            return Ext.Ajax.request( Ext.applyIf(
-                {
-                    "url": url,
-                    "timeout": ( options.timeout || me.getTimeout() ) * 1000,
-                    "method": options.method || "GET",
-                    "autoAbort": options.autoAbort,
-                    "success": null,
-                    "failure": null,
-                    "headers": Ext.apply(
-                        {
-                            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-                        },
-                        options.headers || {}
-                    ),
-                    "callback": function ( callbackOptions, success, response ) {
-                        var responseText = response.responseText,
-                            statusResult = Ext.data.request.Ajax.parseStatus( response.status, response );
-                        me.setMasked( false );
-                        if ( success ) {
-                            if ( statusResult && responseText.length === 0 ) {
-                                success = true;
-                            }
-                            else {
-                                response = Ext.decode( responseText );
-                                success = !!response.success;
-                            }
+            return Ext.Ajax.request(
+                Ext.applyIf(
+                    {
+                        "url": url,
+                        "timeout": ( options.timeout || me.getTimeout() ) * 1000,
+                        "method": options.method || "GET",
+                        "autoAbort": options.autoAbort,
+                        "success": null,
+                        "failure": null,
+                        "headers": Ext.apply(
+                            {
+                                "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+                            },
+                            options.headers || {}
+                        ),
+                        "callback": function ( callbackOptions, success, response ) {
+                            var responseText = response.responseText,
+                                statusResult = Ext.data.request.Ajax.parseStatus( response.status, response );
+                            me.setMasked( false );
                             if ( success ) {
-                                successFn( response, response.data );
+                                if ( statusResult && responseText.length === 0 ) {
+                                    success = true;
+                                }
+                                else {
+                                    response = Ext.decode( responseText );
+                                    success = !!response.success;
+                                }
+                                if ( success ) {
+                                    successFn( response, response.data );
+                                }
+                                else {
+                                    failureFn( response, response.data );
+                                }
                             }
                             else {
-                                failureFn( response, response.data );
+                                failureFn( response, responseText );
                             }
-                        }
-                        else {
-                            failureFn( response, responseText );
-                        }
+                        },
                     },
-                },
-                options
-            ) );
+                    options
+                )
+            );
         }
     },
 
@@ -220549,14 +220659,16 @@ Ext.define( "Ext.panel.TimeView", {
         }
         header.hoursEl.setText( displayValue );
         if ( mode === "hour" ) {
-            me.setClockHand( Ext.apply(
-                {
-                    "value": value,
-                    "type": "hour",
-                    "meridiem": me.getMeridiem(),
-                },
-                options
-            ) );
+            me.setClockHand(
+                Ext.apply(
+                    {
+                        "value": value,
+                        "type": "hour",
+                        "meridiem": me.getMeridiem(),
+                    },
+                    options
+                )
+            );
         }
         me.setValue( value * 60 + minutes );
     },
@@ -220567,13 +220679,15 @@ Ext.define( "Ext.panel.TimeView", {
             hours = me.getHours();
         header.minutesEl.setText( Ext.String.leftPad( value, 2, "0" ) );
         if ( mode === "minute" ) {
-            me.setClockHand( Ext.apply(
-                {
-                    "value": value,
-                    "type": "minute",
-                },
-                options
-            ) );
+            me.setClockHand(
+                Ext.apply(
+                    {
+                        "value": value,
+                        "type": "minute",
+                    },
+                    options
+                )
+            );
         }
         me.setValue( hours * 60 + value );
     },
@@ -231521,14 +231635,18 @@ Ext.define( "Ext.grid.selection.Cells", {
                 view = me.view,
                 columns = view.getVisibleColumns();
             me.clear();
-            me.setRangeStart( new Ext.grid.Location( view, {
-                "record": 0,
-                "column": 0,
-            } ) );
-            me.setRangeEnd( new Ext.grid.Location( view, {
-                "record": view.store.last(),
-                "column": columns[ columns.length - 1 ],
-            } ) );
+            me.setRangeStart(
+                new Ext.grid.Location( view, {
+                    "record": 0,
+                    "column": 0,
+                } )
+            );
+            me.setRangeEnd(
+                new Ext.grid.Location( view, {
+                    "record": view.store.last(),
+                    "column": columns[ columns.length - 1 ],
+                } )
+            );
         },
 
         /**
@@ -234718,11 +234836,13 @@ Ext.define(
 
                             // First shift
                             if ( !sel.getRangeSize() ) {
-                                sel.setRangeStart( navigateEvent.from ||
+                                sel.setRangeStart(
+                                    navigateEvent.from ||
                                         new Ext.grid.Location( me.getView(), {
                                             "record": 0,
                                             "column": 0,
-                                        } ) );
+                                        } )
+                                );
                             }
                             sel.setRangeEnd( location );
                             adding = count < sel.getCount();
@@ -235747,16 +235867,18 @@ Ext.define( "Ext.grid.plugin.HeaderReorder", {
             if ( me.activateOnLongPress ) {
                 dragZone.activateOnLongPress = me.activateOnLongPress;
             }
-            me.dragZone = new Ext.grid.HeaderDragZone( Ext.apply(
-                {
-                    "element": headerCt.bodyElement,
-                    "handle": me.handle,
-                    "groups": me.groups,
-                    "view": view,
-                    "constrain": Ext.getBody(),
-                },
-                dragZone
-            ) );
+            me.dragZone = new Ext.grid.HeaderDragZone(
+                Ext.apply(
+                    {
+                        "element": headerCt.bodyElement,
+                        "handle": me.handle,
+                        "groups": me.groups,
+                        "view": view,
+                        "constrain": Ext.getBody(),
+                    },
+                    dragZone
+                )
+            );
         }
         if ( me.enableDrop ) {
             me.dropZone = new Ext.grid.HeaderDropZone( {
@@ -237352,14 +237474,16 @@ Ext.define(
             "applyRowNumbers": function ( rowNumbers ) {
                 var me = this;
                 if ( rowNumbers ) {
-                    rowNumbers = me.rowNumbererColumn = Ext.create( Ext.apply(
-                        {
-                            "xtype": "rownumberer",
-                            "weight": -1000,
-                            "editRenderer": me.renderEmpty,
-                        },
-                        rowNumbers
-                    ) );
+                    rowNumbers = me.rowNumbererColumn = Ext.create(
+                        Ext.apply(
+                            {
+                                "xtype": "rownumberer",
+                                "weight": -1000,
+                                "editRenderer": me.renderEmpty,
+                            },
+                            rowNumbers
+                        )
+                    );
                 }
                 return rowNumbers;
             },
@@ -239406,16 +239530,18 @@ Ext.define( "Ext.grid.grouped.selection.Model", {
             }
             if ( selection ) {
                 store = this.getStore();
-                selection = Ext.Factory.selection( Ext.apply(
-                    {
-                        "selectionModel": this,
-                        "type": "grouped" + ( store && store.isVirtualStore
-                            ? "rows"
-                            : "records" ),
-                        "selected": this.getSelected(),
-                    },
-                    selection
-                ) );
+                selection = Ext.Factory.selection(
+                    Ext.apply(
+                        {
+                            "selectionModel": this,
+                            "type": "grouped" + ( store && store.isVirtualStore
+                                ? "rows"
+                                : "records" ),
+                            "selected": this.getSelected(),
+                        },
+                        selection
+                    )
+                );
             }
             return selection;
         },
@@ -240143,15 +240269,17 @@ Ext.define( "Ext.grid.TreeGrouped", {
         var me = this,
             store = me.getStore(),
             groupers = store && store.getGroupers( false );
-        me.groupingColumn = me.registerColumn( Ext.merge(
-            {
-                "groupHeaderTpl": me.getGroupHeaderTpl(),
-                "groupSummaryTpl": me.getGroupSummaryTpl(),
-                "summaryTpl": me.getSummaryTpl(),
-                "hidden": !( groupers && groupers.length ),
-            },
-            me.getGroupsColumn()
-        ) );
+        me.groupingColumn = me.registerColumn(
+            Ext.merge(
+                {
+                    "groupHeaderTpl": me.getGroupHeaderTpl(),
+                    "groupSummaryTpl": me.getGroupSummaryTpl(),
+                    "summaryTpl": me.getSummaryTpl(),
+                    "hidden": !( groupers && groupers.length ),
+                },
+                me.getGroupsColumn()
+            )
+        );
         me.callParent();
     },
 
@@ -241620,13 +241748,15 @@ Ext.define( "Ext.grid.filters.menu.List", {
                 // If the grid has a store, listen to its changes.
                 store = me.grid.getStore();
                 if ( store ) {
-                    me.storeListeners = store.on( Ext.apply(
-                        {
-                            "scope": me,
-                            "destroyable": true,
-                        },
-                        me.getStoreListenersConfig()
-                    ) );
+                    me.storeListeners = store.on(
+                        Ext.apply(
+                            {
+                                "scope": me,
+                                "destroyable": true,
+                            },
+                            me.getStoreListenersConfig()
+                        )
+                    );
 
                     // If the grid's store is already loaded, then populate the combobox.
                     if ( store.isLoaded() ) {
@@ -241685,13 +241815,15 @@ Ext.define( "Ext.grid.filters.menu.List", {
             Ext.destroy( me.storeListeners );
         }
         if ( newStore ) {
-            me.storeListeners = newStore.on( Ext.apply(
-                {
-                    "scope": me,
-                    "destroyable": true,
-                },
-                me.getStoreListenersConfig()
-            ) );
+            me.storeListeners = newStore.on(
+                Ext.apply(
+                    {
+                        "scope": me,
+                        "destroyable": true,
+                    },
+                    me.getStoreListenersConfig()
+                )
+            );
 
             // If the grid's store is already loaded, then populate the combobox.
             if ( newStore.isLoaded() ) {
@@ -243731,13 +243863,15 @@ Ext.define(
                     disabled = !!( grid.isDefaultPartner && grid.getVisibleColumns().length === 1 );
                     for ( i = 0; i < len; ++i ) {
                         region = regions[ i ];
-                        items.push( Ext.applyIf(
-                            {
-                                "disabled": disabled || region === current,
-                                "handler": this.handleChangeRegion.bind( this, region, column ),
-                            },
-                            region.getMenuItem()
-                        ) );
+                        items.push(
+                            Ext.applyIf(
+                                {
+                                    "disabled": disabled || region === current,
+                                    "handler": this.handleChangeRegion.bind( this, region, column ),
+                                },
+                                region.getMenuItem()
+                            )
+                        );
                     }
                     menu.add( items );
                 }
@@ -245140,10 +245274,12 @@ Ext.define( "Ext.grid.plugin.CellEditing", {
 
     // for compatibility
     "startEdit": function ( record, column ) {
-        this.activateCell( new Ext.grid.Location( this.getGrid(), {
-            "record": record,
-            "column": column,
-        } ) );
+        this.activateCell(
+            new Ext.grid.Location( this.getGrid(), {
+                "record": record,
+                "column": column,
+            } )
+        );
     },
     "destroy": function () {
         var grid = this.getGrid();
@@ -245248,10 +245384,12 @@ Ext.define( "Ext.grid.plugin.Clipboard", {
                 record = location.record;
                 if ( lastRecord !== record ) {
                     lastRecord = record;
-                    ret.push( ( row = {
-                        "model": record.self,
-                        "fields": [],
-                    } ) );
+                    ret.push(
+                        ( row = {
+                            "model": record.self,
+                            "fields": [],
+                        } )
+                    );
                 }
                 dataIndex = location.column.getDataIndex();
                 row.fields.push( {
@@ -247007,13 +247145,15 @@ Ext.define(
                     disabled = true;
                 }
                 Ext.Object.each( regionMenus, function ( region ) {
-                    items.push( Ext.applyIf(
-                        {
-                            "disabled": disabled || region === current,
-                            "handler": me.handleChangedRegion.bind( me, region, column ),
-                        },
-                        regionMenus[ region ].menuItem
-                    ) );
+                    items.push(
+                        Ext.applyIf(
+                            {
+                                "disabled": disabled || region === current,
+                                "handler": me.handleChangedRegion.bind( me, region, column ),
+                            },
+                            regionMenus[ region ].menuItem
+                        )
+                    );
                 } );
                 menu.add( items );
             },
@@ -247769,19 +247909,21 @@ Ext.define( "Ext.grid.plugin.RowDragDrop", {
             if ( me.activateOnLongPress ) {
                 dragZone.activateOnLongPress = me.activateOnLongPress;
             }
-            me.dragZone = new Ext.grid.GridDragZone( Ext.apply(
-                {
-                    "element": view.bodyElement,
-                    "view": view,
-                    "dragText": me.dragText,
-                    "handle": me.handle,
-                    "groups": me.groups,
-                    "scrollAmount": me.scrollAmount,
-                    "containerScroll": me.containerScroll,
-                    "constrain": Ext.getBody(),
-                },
-                dragZone
-            ) );
+            me.dragZone = new Ext.grid.GridDragZone(
+                Ext.apply(
+                    {
+                        "element": view.bodyElement,
+                        "view": view,
+                        "dragText": me.dragText,
+                        "handle": me.handle,
+                        "groups": me.groups,
+                        "scrollAmount": me.scrollAmount,
+                        "containerScroll": me.containerScroll,
+                        "constrain": Ext.getBody(),
+                    },
+                    dragZone
+                )
+            );
         }
         if ( me.enableDrop ) {
             me.dropZone = new Ext.grid.GridDropZone( {
@@ -248702,12 +248844,14 @@ Ext.define( "Ext.grid.plugin.Summaries", {
     "updateRow": function ( row, oldRow ) {
         Ext.destroy( oldRow );
         if ( row && row.element ) {
-            row.element.on( Ext.apply(
-                {
-                    "scope": this,
-                },
-                this.getSummaryRowListeners()
-            ) );
+            row.element.on(
+                Ext.apply(
+                    {
+                        "scope": this,
+                    },
+                    this.getSummaryRowListeners()
+                )
+            );
         }
     },
     "updateStore": function ( store, oldStore ) {
@@ -248742,10 +248886,12 @@ Ext.define( "Ext.grid.plugin.Summaries", {
             me.setSummaryPosition( grid.getSummaryPosition() );
             grid.addCls( Ext.baseCSSPrefix + "grid-has-summaryrow" );
             if ( listeners ) {
-                me.listenersHeader = grid.getHeaderContainer().on( Ext.apply( listeners, {
-                    "scope": me,
-                    "destroyable": true,
-                } ) );
+                me.listenersHeader = grid.getHeaderContainer().on(
+                    Ext.apply( listeners, {
+                        "scope": me,
+                        "destroyable": true,
+                    } )
+                );
             }
             me.parseSummariesFromColumns( grid, grid.getColumns() );
         }
@@ -250369,12 +250515,14 @@ Ext.define( "Ext.grid.plugin.filterbar.filters.Base", {
                     "operator": me.getOperator(),
                     "operators": me.getOperators(),
                 } );
-                field.on( Ext.apply(
-                    {
-                        "scope": me,
-                    },
-                    me.getFieldListeners()
-                ) );
+                field.on(
+                    Ext.apply(
+                        {
+                            "scope": me,
+                        },
+                        me.getFieldListeners()
+                    )
+                );
             }
         }
     },
@@ -250912,32 +251060,34 @@ Ext.define( "Ext.grid.plugin.filterbar.FilterBar", {
             header = grid.getHeaderContainer(),
             pos = grid.indexOf( header ) || 0;
         if ( grid.initialized ) {
-            me.setBar( grid.insert( pos + 1, {
-                "xtype": "fieldpanel",
-                "hidden": me.getHidden(),
-                "cls": [ me.filterBarCls, Ext.baseCSSPrefix + "headercontainer" ],
-                "docked": "top",
+            me.setBar(
+                grid.insert( pos + 1, {
+                    "xtype": "fieldpanel",
+                    "hidden": me.getHidden(),
+                    "cls": [ me.filterBarCls, Ext.baseCSSPrefix + "headercontainer" ],
+                    "docked": "top",
 
-                // the column header container has a weight of 100 so we want
-                // to dock it after that.
-                "weight": 110,
-                "weighted": true,
-                "autoSize": null,
-                "manageBorders": true,
-                "layout": {
-                    "type": "hbox",
-                    "align": "stretch",
-                },
-                "scrollable": {
-                    "type": "virtual",
-                    "x": false,
-                    "y": false,
-                    "indicators": {
+                    // the column header container has a weight of 100 so we want
+                    // to dock it after that.
+                    "weight": 110,
+                    "weighted": true,
+                    "autoSize": null,
+                    "manageBorders": true,
+                    "layout": {
+                        "type": "hbox",
+                        "align": "stretch",
+                    },
+                    "scrollable": {
+                        "type": "virtual",
                         "x": false,
                         "y": false,
+                        "indicators": {
+                            "x": false,
+                            "y": false,
+                        },
                     },
-                },
-            } ) );
+                } )
+            );
         }
     },
     "onGridInitialized": function () {
@@ -250952,10 +251102,12 @@ Ext.define( "Ext.grid.plugin.filterbar.FilterBar", {
         me.callParent( [ grid, oldGrid ] );
         me.listenersHeader = Ext.destroy( me.listenersHeader );
         if ( grid && listeners ) {
-            me.listenersHeader = grid.getHeaderContainer().on( Ext.apply( listeners, {
-                "scope": me,
-                "destroyable": true,
-            } ) );
+            me.listenersHeader = grid.getHeaderContainer().on(
+                Ext.apply( listeners, {
+                    "scope": me,
+                    "destroyable": true,
+                } )
+            );
         }
     },
     "updateBar": function ( bar ) {
@@ -252232,16 +252384,18 @@ Ext.define( "Ext.grid.rowedit.Editor", {
                 : 0 );
         },
         "trackGrid": function ( grid, config ) {
-            this.add( Ext.apply(
-                {
+            this.add(
+                Ext.apply(
+                    {
 
-                    // xtype: roweditorbar
-                    "grid": grid,
-                    "plugin": this.plugin,
-                    "record": this.getRecord(),
-                },
-                config
-            ) );
+                        // xtype: roweditorbar
+                        "grid": grid,
+                        "plugin": this.plugin,
+                        "record": this.getRecord(),
+                    },
+                    config
+                )
+            );
         },
         "unanimated": function () {
             var me = this,
@@ -255263,14 +255417,16 @@ Ext.define( "Ext.panel.Collapser", {
                 cfg = me.getTool();
             if ( header && cfg ) {
                 if ( !tool ) {
-                    me.collapsibleTool = tool = target.addTool( Ext.apply(
-                        {
-                            "handler": me.onToggleToolTap,
-                            "scope": me,
-                            "$internal": true,
-                        },
-                        cfg
-                    ) )[ 0 ];
+                    me.collapsibleTool = tool = target.addTool(
+                        Ext.apply(
+                            {
+                                "handler": me.onToggleToolTap,
+                                "scope": me,
+                                "$internal": true,
+                            },
+                            cfg
+                        )
+                    )[ 0 ];
                 }
                 tool.setType( collapsed
                     ? types[ pos ][ 1 ]

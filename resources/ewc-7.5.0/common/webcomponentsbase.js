@@ -249,11 +249,13 @@ export default class WebComponentsBaseComponent extends HTMLElement {
         me.ext = me.A.ext;
         me.ext.childouterHTML = me.outerHTML;
 
-        me.dispatchEvent( new CustomEvent( "created", {
-            "detail": {
-                "cmp": me.A.ext,
-            },
-        } ) );
+        me.dispatchEvent(
+            new CustomEvent( "created", {
+                "detail": {
+                    "cmp": me.A.ext,
+                },
+            } )
+        );
 
         this.doChildren( this );
 
@@ -428,16 +430,18 @@ export default class WebComponentsBaseComponent extends HTMLElement {
             me.cmp = me.A.ext;
             me.ext = me.A.ext;
             WebComponentsBaseComponent.elementsprior.forEach( element => {
-                element.dispatchEvent( new CustomEvent( "ready", {
-                    "detail": {
-                        "cmp": element.A.ext,
+                element.dispatchEvent(
+                    new CustomEvent( "ready", {
+                        "detail": {
+                            "cmp": element.A.ext,
 
-                        // allCmp: allExt,
-                        // ext: element.A.ext,
-                        // allExt: allExt,
-                        "cmpObj": cmpObj,
-                    },
-                } ) );
+                            // allCmp: allExt,
+                            // ext: element.A.ext,
+                            // allExt: allExt,
+                            "cmpObj": cmpObj,
+                        },
+                    } )
+                );
             } );
         }
     }

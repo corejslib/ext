@@ -11,7 +11,6 @@ import {
 import WebComponentsBaseComponent from "./common/webcomponentsbase";
 
 export class ExtRouter extends WebComponentsBaseComponent {
-
     // prettier-ignore
     get hidden () {
         return this.getAttribute( "hidden" );

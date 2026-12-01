@@ -4351,12 +4351,14 @@ Ext.define(
                 "target": new Modifier.Target( {
                     "sprite": me,
                 } ),
-                "animation": new Modifier.Animation( Ext.apply(
-                    {
-                        "sprite": me,
-                    },
-                    animation
-                ) ),
+                "animation": new Modifier.Animation(
+                    Ext.apply(
+                        {
+                            "sprite": me,
+                        },
+                        animation
+                    )
+                ),
             };
 
             // Link modifiers.
@@ -4413,9 +4415,11 @@ Ext.define(
          */
         "setAnimation": function ( config ) {
             if ( !this.isConfiguring ) {
-                this.modifiers.animation.setConfig( config || {
-                    "duration": 0,
-                } );
+                this.modifiers.animation.setConfig(
+                    config || {
+                        "duration": 0,
+                    }
+                );
             }
         },
         "initializeAttributes": function () {
@@ -11578,9 +11582,11 @@ Ext.define( "Ext.draw.engine.Svg", {
         // on a Unicode string will cause a Character Out Of Range exception if a character
         // exceeds the range of a 8-bit ASCII-encoded character. More information:
         // https://developer.mozilla.org/en/docs/Web/API/WindowBase64/Base64_encoding_and_decoding
-        return btoa( encodeURIComponent( str ).replace( /%([0-9A-F]{2})/gv, function ( match, p1 ) {
-            return String.fromCharCode( "0x" + p1 );
-        } ) );
+        return btoa(
+            encodeURIComponent( str ).replace( /%([0-9A-F]{2})/gv, function ( match, p1 ) {
+                return String.fromCharCode( "0x" + p1 );
+            } )
+        );
     },
     "flatten": function ( size, surfaces ) {
         var svg = '<?xml version="1.0" standalone="yes"?>';
