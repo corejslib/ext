@@ -8176,7 +8176,6 @@ Ext.define( "Ext.draw.sprite.Instancing", {
             return result;
         }
         template.attr = instances[ index ];
-
         // TODO This is clearly a bug, fix it
         // eslint-disable-next-line no-undef
         result = template.isVisible( point, options );

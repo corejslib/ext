@@ -175,7 +175,6 @@
     width: 100%;
     text-align: center;
 }
-.x-froala .second-toolbar,
 .x-froala.fr-box.fr-basic .fr-wrapper {
     background-color: #fafafa;
     background-color: var(--background-color);
@@ -187,131 +186,97 @@
     color: #111;
     color: var(--color);
 }
-.x-froala .fr-modal.fr-top,
-.x-froala .fr-popup.fr-top,
-.x-froala .fr-toolbar.fr-top,
 .x-froala .second-toolbar {
     -webkit-border-radius: 0;
     -moz-border-radius: 0;
     -ms-border-radius: 0;
     -o-border-radius: 0;
     border-radius: 0;
+    background-color: #fafafa;
+    background-color: var(--background-color);
 }
-.x-froala .fr-modal,
-.x-froala .fr-popup,
-.x-froala .fr-toolbar {
-    background-color: #f5f5f5;
-    background-color: var(--alt-background-color);
+.x-froala .second-toolbar,
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) {
     border-color: #e0e0e0;
     border-color: var(--reverse-border-color);
     border-style: solid;
+}
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) {
+    background-color: #f5f5f5;
+    background-color: var(--alt-background-color);
     color: #111;
     color: var(--color);
 }
-.x-froala .fr-modal .fr-newline,
-.x-froala .fr-popup .fr-newline,
-.x-froala .fr-toolbar .fr-newline {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-newline {
     background: #e0e0e0;
     background: var(--reverse-alt-border-color);
     height: 2px;
 }
-.x-froala .fr-modal .fr-more-toolbar,
-.x-froala .fr-modal .fr-more-toolbar.fr-expanded,
-.x-froala .fr-popup .fr-more-toolbar,
-.x-froala .fr-popup .fr-more-toolbar.fr-expanded,
-.x-froala .fr-toolbar .fr-more-toolbar,
-.x-froala .fr-toolbar .fr-more-toolbar.fr-expanded {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-more-toolbar,
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-more-toolbar.fr-expanded {
     background-color: #f5f5f5;
     background-color: var(--alt-background-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn,
-.x-froala .fr-modal .fr-command.fr-btn i,
-.x-froala .fr-modal .fr-dropdown-content .fr-command i,
-.x-froala .fr-popup .fr-command.fr-btn,
-.x-froala .fr-popup .fr-command.fr-btn i,
-.x-froala .fr-popup .fr-dropdown-content .fr-command i,
-.x-froala .fr-toolbar .fr-command.fr-btn,
-.x-froala .fr-toolbar .fr-command.fr-btn i,
-.x-froala .fr-toolbar .fr-dropdown-content .fr-command i {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn,
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn i,
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-dropdown-content .fr-command i {
     color: #2196f3;
     color: var(--base-color);
     font-size: 13px;
 }
-.x-froala .fr-modal .fr-command.fr-btn.fr-btn-hover:not(.fr-table-cell),
-.x-froala .fr-modal .fr-command.fr-btn.fr-expanded:not(.fr-table-cell),
-.x-froala .fr-modal .fr-command.fr-btn:not(.fr-table-cell):focus,
-.x-froala .fr-popup .fr-command.fr-btn.fr-btn-hover:not(.fr-table-cell),
-.x-froala .fr-popup .fr-command.fr-btn.fr-expanded:not(.fr-table-cell),
-.x-froala .fr-popup .fr-command.fr-btn:not(.fr-table-cell):focus,
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-btn-hover:not(.fr-table-cell),
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-expanded:not(.fr-table-cell),
-.x-froala .fr-toolbar .fr-command.fr-btn:not(.fr-table-cell):focus {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-btn-hover:not(.fr-table-cell),
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-expanded:not(.fr-table-cell),
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn:not(.fr-table-cell):focus {
     background: #eee;
     background: var(--hovered-background-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn.fr-open:not(:hover):not(:focus):not(:active),
-.x-froala .fr-popup .fr-command.fr-btn.fr-open:not(:hover):not(:focus):not(:active),
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-open:not(:hover):not(:focus):not(:active) {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-open:not(:hover):not(:focus):not(:active) {
     background: #f5f5f5;
     background: var(--alt-background-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn.fr-dropdown:after,
-.x-froala .fr-popup .fr-command.fr-btn.fr-dropdown:after,
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-dropdown:after {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-dropdown:after {
     border-top-color: #2196f3;
     border-top-color: var(--base-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn.fr-dropdown.fr-active,
-.x-froala .fr-modal .fr-command.fr-btn.fr-dropdown.fr-active:hover,
-.x-froala .fr-popup .fr-command.fr-btn.fr-dropdown.fr-active,
-.x-froala .fr-popup .fr-command.fr-btn.fr-dropdown.fr-active:hover,
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-dropdown.fr-active,
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-dropdown.fr-active:hover {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-dropdown.fr-active,
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-dropdown.fr-active:hover {
     background: #eee;
     background: var(--hovered-background-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn.fr-dropdown.fr-active:after,
-.x-froala .fr-popup .fr-command.fr-btn.fr-dropdown.fr-active:after,
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-dropdown.fr-active:after {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-dropdown.fr-active:after {
     border-bottom-color: #2196f3;
     border-bottom-color: var(--base-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn + .fr-dropdown-menu,
-.x-froala .fr-popup .fr-command.fr-btn + .fr-dropdown-menu,
-.x-froala .fr-toolbar .fr-command.fr-btn + .fr-dropdown-menu {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn + .fr-dropdown-menu {
     background: #fafafa;
     background: var(--background-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li a.fr-active,
-.x-froala .fr-modal .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li a:hover,
-.x-froala .fr-popup .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li a.fr-active,
-.x-froala .fr-popup .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li a:hover,
-.x-froala .fr-toolbar .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li a.fr-active,
-.x-froala .fr-toolbar .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li a:hover {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li :is(a.fr-active, a:hover) {
     background: #eee;
     background: var(--hovered-background-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn:hover,
-.x-froala .fr-popup .fr-command.fr-btn:hover,
-.x-froala .fr-toolbar .fr-command.fr-btn:hover {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn:hover {
     background: rgba(17, 17, 17, 0.075);
+}
+.x-froala :is(.fr-modal.fr-top, .fr-popup.fr-top, .fr-toolbar.fr-top) {
+    -webkit-border-radius: 0;
+    -moz-border-radius: 0;
+    -ms-border-radius: 0;
+    -o-border-radius: 0;
+    border-radius: 0;
 }
 .x-button-alt.x-button-confirm,
 .x-button-alt.x-button-confirm .x-icon-el,
 .x-button-alt.x-button-confirm.x-hovered,
 .x-button-alt.x-button-confirm.x-hovered .x-icon-el,
 .x-button-alt.x-button-confirm.x-pressed,
-.x-button-alt.x-button-confirm.x-pressed .x-icon-el,
 .x-button-alt.x-button-confirm.x-pressing,
-.x-button-alt.x-button-confirm.x-pressing .x-icon-el,
 .x-button-alt.x-button-decline,
 .x-button-alt.x-button-decline .x-icon-el,
 .x-button-alt.x-button-decline.x-hovered,
 .x-button-alt.x-button-decline.x-hovered .x-icon-el,
 .x-button-alt.x-button-decline.x-pressed,
-.x-button-alt.x-button-decline.x-pressed .x-icon-el,
 .x-button-alt.x-button-decline.x-pressing,
-.x-button-alt.x-button-decline.x-pressing .x-icon-el,
 .x-keyboard-mode .x-button-alt.x-button-confirm.x-focused,
 .x-keyboard-mode .x-button-alt.x-button-confirm.x-focused .x-icon-el,
 .x-keyboard-mode .x-button-alt.x-button-decline.x-focused,
@@ -326,44 +291,40 @@
 .x-splitButton-alt.x-splitButton-confirm .x-arrow-el,
 .x-splitButton-alt.x-splitButton-confirm .x-hovered,
 .x-splitButton-alt.x-splitButton-confirm .x-icon-el,
-.x-splitButton-alt.x-splitButton-confirm .x-pressed,
-.x-splitButton-alt.x-splitButton-confirm .x-pressing,
+.x-splitButton-alt.x-splitButton-confirm :is(.x-pressed, .x-pressing),
 .x-splitButton-alt.x-splitButton-confirm.x-arrow-align-right .x-splitArrow-el,
 .x-splitButton-alt.x-splitButton-confirm.x-hovered,
 .x-splitButton-alt.x-splitButton-confirm.x-hovered .x-icon-el,
 .x-splitButton-alt.x-splitButton-confirm.x-pressed,
-.x-splitButton-alt.x-splitButton-confirm.x-pressed .x-icon-el,
 .x-splitButton-alt.x-splitButton-confirm.x-pressing,
-.x-splitButton-alt.x-splitButton-confirm.x-pressing .x-icon-el,
 .x-splitButton-alt.x-splitButton-decline,
 .x-splitButton-alt.x-splitButton-decline .x-arrow-el,
 .x-splitButton-alt.x-splitButton-decline .x-hovered,
 .x-splitButton-alt.x-splitButton-decline .x-icon-el,
-.x-splitButton-alt.x-splitButton-decline .x-pressed,
-.x-splitButton-alt.x-splitButton-decline .x-pressing,
+.x-splitButton-alt.x-splitButton-decline :is(.x-pressed, .x-pressing),
 .x-splitButton-alt.x-splitButton-decline.x-arrow-align-right .x-splitArrow-el,
 .x-splitButton-alt.x-splitButton-decline.x-hovered,
 .x-splitButton-alt.x-splitButton-decline.x-hovered .x-icon-el,
 .x-splitButton-alt.x-splitButton-decline.x-pressed,
-.x-splitButton-alt.x-splitButton-decline.x-pressed .x-icon-el,
 .x-splitButton-alt.x-splitButton-decline.x-pressing,
-.x-splitButton-alt.x-splitButton-decline.x-pressing .x-icon-el {
+:is(.x-button-alt.x-button-confirm.x-pressed, .x-button-alt.x-button-confirm.x-pressing) .x-icon-el,
+:is(.x-button-alt.x-button-decline.x-pressed, .x-button-alt.x-button-decline.x-pressing) .x-icon-el,
+:is(.x-splitButton-alt.x-splitButton-confirm.x-pressed, .x-splitButton-alt.x-splitButton-confirm.x-pressing) .x-icon-el,
+:is(.x-splitButton-alt.x-splitButton-decline.x-pressed, .x-splitButton-alt.x-splitButton-decline.x-pressing) .x-icon-el {
     color: #fff;
     color: var(--base-foreground-color);
 }
 .x-button-alt.x-button-decline .x-inner-el,
 .x-button-alt.x-button-decline.x-hovered .x-inner-el,
-.x-button-alt.x-button-decline.x-pressed .x-inner-el,
-.x-button-alt.x-button-decline.x-pressing .x-inner-el,
-.x-keyboard-mode .x-button-alt.x-button-decline.x-focused .x-inner-el {
+.x-keyboard-mode .x-button-alt.x-button-decline.x-focused .x-inner-el,
+:is(.x-button-alt.x-button-decline.x-pressed, .x-button-alt.x-button-decline.x-pressing) .x-inner-el {
     background-color: #c62828;
     background-color: var(--alert-color);
 }
 .x-button-alt.x-button-confirm .x-inner-el,
 .x-button-alt.x-button-confirm.x-hovered .x-inner-el,
-.x-button-alt.x-button-confirm.x-pressed .x-inner-el,
-.x-button-alt.x-button-confirm.x-pressing .x-inner-el,
-.x-keyboard-mode .x-button-alt.x-button-confirm.x-focused .x-inner-el {
+.x-keyboard-mode .x-button-alt.x-button-confirm.x-focused .x-inner-el,
+:is(.x-button-alt.x-button-confirm.x-pressed, .x-button-alt.x-button-confirm.x-pressing) .x-inner-el {
     background-color: #7cb342;
     background-color: var(--confirm-color);
 }
@@ -377,9 +338,7 @@
 .x-button .x-icon-el.fa-7x,
 .x-button .x-icon-el.fa-8x,
 .x-button .x-icon-el.fa-9x,
-.x-button .x-icon-el.fa-lg,
-.x-button .x-icon-el.fa-sm,
-.x-button .x-icon-el.fa-xs {
+.x-button :is(.x-icon-el.fa-lg, .x-icon-el.fa-sm, .x-icon-el.fa-xs) {
     width: 100%;
     height: 100%;
 }
@@ -459,39 +418,32 @@
 .x-splitButton-alt.x-splitButton-decline .x-hovered.x-splitArrow-el,
 .x-splitButton-alt.x-splitButton-decline .x-hovered.x-splitBody-el,
 .x-splitButton-alt.x-splitButton-decline .x-hovered.x-splitInner-el,
-.x-splitButton-alt.x-splitButton-decline .x-pressed.x-splitArrow-el,
-.x-splitButton-alt.x-splitButton-decline .x-pressed.x-splitBody-el,
-.x-splitButton-alt.x-splitButton-decline .x-pressed.x-splitInner-el,
-.x-splitButton-alt.x-splitButton-decline .x-pressing.x-splitArrow-el,
-.x-splitButton-alt.x-splitButton-decline .x-pressing.x-splitBody-el,
-.x-splitButton-alt.x-splitButton-decline .x-pressing.x-splitInner-el,
-.x-splitButton-alt.x-splitButton-decline .x-splitBody-el {
+.x-splitButton-alt.x-splitButton-decline .x-splitBody-el,
+.x-splitButton-alt.x-splitButton-decline :is(.x-pressed.x-splitArrow-el, .x-pressing.x-splitArrow-el),
+.x-splitButton-alt.x-splitButton-decline :is(.x-pressed.x-splitBody-el, .x-pressing.x-splitBody-el),
+.x-splitButton-alt.x-splitButton-decline :is(.x-pressed.x-splitInner-el, .x-pressing.x-splitInner-el) {
     background-color: #c62828;
     background-color: var(--alert-color);
 }
 .x-splitButton-alt.x-splitButton-confirm.x-arrow-align-right .x-splitArrow-el,
 .x-splitButton-alt.x-splitButton-confirm.x-arrow-align-right .x-splitArrow-el.x-focused,
 .x-splitButton-alt.x-splitButton-confirm.x-arrow-align-right .x-splitArrow-el.x-hovered,
-.x-splitButton-alt.x-splitButton-confirm.x-arrow-align-right .x-splitArrow-el.x-pressed,
-.x-splitButton-alt.x-splitButton-confirm.x-arrow-align-right .x-splitArrow-el.x-pressing,
+.x-splitButton-alt.x-splitButton-confirm.x-arrow-align-right :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing),
 .x-splitButton-alt.x-splitButton-decline.x-arrow-align-right .x-splitArrow-el,
 .x-splitButton-alt.x-splitButton-decline.x-arrow-align-right .x-splitArrow-el.x-focused,
 .x-splitButton-alt.x-splitButton-decline.x-arrow-align-right .x-splitArrow-el.x-hovered,
-.x-splitButton-alt.x-splitButton-decline.x-arrow-align-right .x-splitArrow-el.x-pressed,
-.x-splitButton-alt.x-splitButton-decline.x-arrow-align-right .x-splitArrow-el.x-pressing {
+.x-splitButton-alt.x-splitButton-decline.x-arrow-align-right :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     border-left: 1px solid #fff;
     border-left: 1px solid var(--base-foreground-color);
 }
 .x-splitButton-alt.x-splitButton-confirm.x-arrow-align-bottom .x-splitArrow-el,
 .x-splitButton-alt.x-splitButton-confirm.x-arrow-align-bottom .x-splitArrow-el.x-focused,
 .x-splitButton-alt.x-splitButton-confirm.x-arrow-align-bottom .x-splitArrow-el.x-hovered,
-.x-splitButton-alt.x-splitButton-confirm.x-arrow-align-bottom .x-splitArrow-el.x-pressed,
-.x-splitButton-alt.x-splitButton-confirm.x-arrow-align-bottom .x-splitArrow-el.x-pressing,
+.x-splitButton-alt.x-splitButton-confirm.x-arrow-align-bottom :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing),
 .x-splitButton-alt.x-splitButton-decline.x-arrow-align-bottom .x-splitArrow-el,
 .x-splitButton-alt.x-splitButton-decline.x-arrow-align-bottom .x-splitArrow-el.x-focused,
 .x-splitButton-alt.x-splitButton-decline.x-arrow-align-bottom .x-splitArrow-el.x-hovered,
-.x-splitButton-alt.x-splitButton-decline.x-arrow-align-bottom .x-splitArrow-el.x-pressed,
-.x-splitButton-alt.x-splitButton-decline.x-arrow-align-bottom .x-splitArrow-el.x-pressing {
+.x-splitButton-alt.x-splitButton-decline.x-arrow-align-bottom :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     border-top: 1px solid #fff;
     border-top: 1px solid var(--base-foreground-color);
 }
@@ -501,13 +453,10 @@
 .x-splitButton-alt.x-splitButton-confirm .x-hovered.x-splitArrow-el,
 .x-splitButton-alt.x-splitButton-confirm .x-hovered.x-splitBody-el,
 .x-splitButton-alt.x-splitButton-confirm .x-hovered.x-splitInner-el,
-.x-splitButton-alt.x-splitButton-confirm .x-pressed.x-splitArrow-el,
-.x-splitButton-alt.x-splitButton-confirm .x-pressed.x-splitBody-el,
-.x-splitButton-alt.x-splitButton-confirm .x-pressed.x-splitInner-el,
-.x-splitButton-alt.x-splitButton-confirm .x-pressing.x-splitArrow-el,
-.x-splitButton-alt.x-splitButton-confirm .x-pressing.x-splitBody-el,
-.x-splitButton-alt.x-splitButton-confirm .x-pressing.x-splitInner-el,
-.x-splitButton-alt.x-splitButton-confirm .x-splitBody-el {
+.x-splitButton-alt.x-splitButton-confirm .x-splitBody-el,
+.x-splitButton-alt.x-splitButton-confirm :is(.x-pressed.x-splitArrow-el, .x-pressing.x-splitArrow-el),
+.x-splitButton-alt.x-splitButton-confirm :is(.x-pressed.x-splitBody-el, .x-pressing.x-splitBody-el),
+.x-splitButton-alt.x-splitButton-confirm :is(.x-pressed.x-splitInner-el, .x-pressing.x-splitInner-el) {
     background-color: #7cb342;
     background-color: var(--confirm-color);
 }
@@ -555,6 +504,7 @@
     height: 100%;
     overflow: hidden;
 }
+.x-paint-monitor,
 .x-size-change-detector > * {
     visibility: hidden;
 }
@@ -592,7 +542,6 @@
 .x-paint-monitor {
     width: 0 !important;
     height: 0 !important;
-    visibility: hidden;
 }
 .x-paint-monitor.cssanimation {
     -webkit-animation-duration: 1e-7s;
@@ -640,12 +589,8 @@
 .x-hidden-visibility {
     visibility: hidden !important;
 }
-.x-pressed .x-ripple-transition,
-.x-pressed .x-ripple-transition .x-arrow-el,
-.x-pressed .x-ripple-transition .x-icon-el,
-.x-pressing .x-ripple-transition,
-.x-pressing .x-ripple-transition .x-arrow-el,
-.x-pressing .x-ripple-transition .x-icon-el {
+:is(.x-pressed, .x-pressing) .x-ripple-transition,
+:is(.x-pressed, .x-pressing) .x-ripple-transition :is(.x-arrow-el, .x-icon-el) {
     transition:
         background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1) 0.2s,
         color 0.15s cubic-bezier(0.4, 0, 0.2, 1) 0.2s;
@@ -675,25 +620,20 @@
 .x-ripple-container {
     overflow: hidden;
     position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    right: 0;
+    inset: 0;
     pointer-events: none;
 }
 .x-ripple-wrapper {
     z-index: 1000;
 }
-.x-button-fab .x-ripple-container,
-.x-button-round .x-ripple-container,
-.x-splitButton-fab .x-ripple-container,
-.x-splitButton-round .x-ripple-container {
+:is(.x-button-fab, .x-button-round) .x-ripple-container,
+:is(.x-splitButton-fab, .x-splitButton-round) .x-ripple-container {
     border-radius: 1e4px;
 }
 .x-ripple {
     position: absolute;
     border-radius: 50%;
-    background-color: rgba(17, 17, 17, 0.4);
+    background-color: #1116;
     -webkit-transform: scale(1);
     transform: scale(1);
     opacity: 0.4;
@@ -779,18 +719,16 @@
     position: relative;
 }
 .x-progress,
-.x-progress-text {
+.x-progress-bar,
+.x-progress-text,
+.x-treelist {
     overflow: hidden;
 }
 .x-progress-bar {
     height: 100%;
     width: 0;
-    overflow: hidden;
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
 }
 .x-touch-action-pan-y {
     overflow-x: hidden !important;
@@ -812,7 +750,6 @@
 }
 .x-treelist {
     background-position: 22px 0;
-    overflow: hidden;
     padding: 0;
 }
 .x-treelist-container,
@@ -864,8 +801,7 @@
 .x-treelist-item-icon {
     display: block;
 }
-.x-treelist-item-floated > * > * > .x-treelist-item-expander,
-.x-treelist-item-floated > * > * > .x-treelist-item-icon {
+.x-treelist-item-floated > * > * > :is(.x-treelist-item-expander, .x-treelist-item-icon) {
     display: none;
 }
 .x-treelist-expander-first .x-treelist-item-expander {
@@ -891,7 +827,7 @@
 }
 .x-treelist-item-loading .x-treelist-item-icon {
     background-image: url(resources/images/tree/loading.gif);
-    color: transparent;
+    color: #0000;
 }
 .x-treelist-item-icon,
 .x-treelist-item-tool {
@@ -1000,7 +936,7 @@
     transition: color 0.5s;
 }
 .x-treelist-row-over {
-    background-color: rgba(0, 0, 0, 0.03);
+    background-color: #00000008;
     background-color: var(--overlay-color);
 }
 .x-treelist-expander-first .x-treelist-item-icon {
@@ -1064,19 +1000,16 @@
 .x-treelist-nav .x-treelist-item-tool:before {
     line-height: 44px;
 }
-.x-treelist-nav .x-treelist-item-expander,
-.x-treelist-nav .x-treelist-item-icon,
-.x-treelist-nav .x-treelist-item-tool {
+.x-treelist-nav :is(.x-treelist-item-expander, .x-treelist-item-icon, .x-treelist-item-tool) {
     text-align: center;
     background-repeat: no-repeat;
     background-position: 0;
 }
 .x-treelist-nav .x-treelist-item-loading .x-treelist-item-icon {
     background-image: url(resources/images/tree/loading.gif);
-    color: transparent;
+    color: #0000;
 }
-.x-treelist-nav .x-treelist-item-icon,
-.x-treelist-nav .x-treelist-item-tool {
+.x-treelist-nav :is(.x-treelist-item-icon, .x-treelist-item-tool) {
     color: #515151;
     font-size: 18px;
     width: 24px;
@@ -1325,10 +1258,7 @@
 }
 .x-float-wrap {
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     pointer-events: none;
     overflow: visible;
 }
@@ -1581,8 +1511,8 @@ html.x-fixed-viewport {
 }
 .x-floated,
 .x-shadow {
-    -webkit-box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
-    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+    -webkit-box-shadow: 2px 2px 8px #0006;
+    box-shadow: 2px 2px 8px #0006;
 }
 .x-no-shadow {
     -webkit-box-shadow: none !important;
@@ -1593,10 +1523,7 @@ html.x-fixed-viewport {
 }
 .x-center {
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1657,20 +1584,20 @@ html.x-fixed-viewport {
 .x-noborder-r,
 .x-noborder-rb,
 .x-noborder-rbl,
-.x-noborder-rl {
+.x-noborder-rl,
+.x-noborder-tr,
+.x-noborder-trb,
+.x-noborder-trl {
     border-right-width: 0 !important;
 }
 .x-noborder-t,
 .x-noborder-tb,
 .x-noborder-tbl,
-.x-noborder-tl {
-    border-top-width: 0 !important;
-}
+.x-noborder-tl,
 .x-noborder-tr,
 .x-noborder-trb,
 .x-noborder-trl {
     border-top-width: 0 !important;
-    border-right-width: 0 !important;
 }
 .x-noborder-trbl {
     border-width: 0 !important;
@@ -1712,10 +1639,7 @@ html.x-fixed-viewport {
 }
 .x-body-sizer-el > .x-container-body-el {
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
 }
 .x-ie11 .x-container.x-max-height-wrapped {
     flex-direction: row;
@@ -1846,8 +1770,7 @@ html.x-fixed-viewport {
 .x-button.x-has-text .x-text-el {
     display: block;
 }
-.x-button.x-icon-align-bottom .x-text-el,
-.x-button.x-icon-align-top .x-text-el {
+:is(.x-button.x-icon-align-bottom, .x-button.x-icon-align-top) .x-text-el {
     max-width: 100%;
 }
 .x-button .x-arrow-el {
@@ -1875,10 +1798,7 @@ html.x-fixed-viewport {
     cursor: pointer;
     z-index: 3;
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     width: 100%;
     height: 100%;
     border: 0;
@@ -1925,17 +1845,11 @@ html.x-fixed-viewport {
     content: "";
     pointer-events: none;
     position: absolute;
-    top: -1px;
-    right: -1px;
-    bottom: -1px;
-    left: -1px;
+    inset: -1px;
 }
 .x-button:before {
     position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
+    inset: 0;
     opacity: 0;
 }
 .x-button.x-pressed:before,
@@ -2006,8 +1920,7 @@ html.x-fixed-viewport {
 .x-layout-box-item {
     flex-shrink: 0;
 }
-.x-ie11 .x-layout-box.x-pack-center,
-.x-ie11 .x-layout-box.x-pack-end {
+.x-ie11 :is(.x-layout-box.x-pack-center, .x-layout-box.x-pack-end) {
     justify-content: flex-start;
 }
 .x-ie11 .x-layout-box.x-pack-center:after,
@@ -2075,8 +1988,7 @@ html.x-fixed-viewport {
 .x-align-right > .x-tool-zone.x-tail {
     margin-right: 0;
 }
-.x-align-center > .x-tool-zone.x-head,
-.x-align-right > .x-tool-zone.x-head {
+:is(.x-align-center, .x-align-right) > .x-tool-zone.x-head {
     margin-left: auto;
 }
 .x-panel.x-header-position-top,
@@ -2098,7 +2010,7 @@ html.x-fixed-viewport {
 .x-panel > .x-anchor-el {
     position: absolute;
     z-index: 1000;
-    box-sizing: content-box;
+    box-sizing: initial;
 }
 .x-panel > .x-anchor-el .x-pointer-el {
     position: absolute;
@@ -2129,26 +2041,23 @@ html.x-fixed-viewport {
 .x-mask {
     min-width: 8.5em;
     position: absolute;
-    top: 0;
-    left: 0;
-    bottom: 0;
-    right: 0;
+    inset: 0;
     height: 100%;
     z-index: 10;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(0, 0, 0, 0.3) 50% no-repeat;
+    background: #0000004d 50% no-repeat;
 }
 .x-mask.x-mask-gray {
-    background-color: rgba(0, 0, 0, 0.5);
+    background-color: #00000080;
 }
 .x-mask.x-mask-transparent {
-    background-color: transparent;
+    background-color: initial;
 }
 .x-mask .x-mask-inner {
     position: relative;
-    background: rgba(0, 0, 0, 0.25);
+    background: #00000040;
     color: #fff;
     text-align: center;
     padding: 0.4em;
@@ -2346,8 +2255,7 @@ html.x-fixed-viewport {
 .x-splitButton.x-has-text .x-text-el {
     display: block;
 }
-.x-splitButton.x-icon-align-bottom .x-text-el,
-.x-splitButton.x-icon-align-top .x-text-el {
+:is(.x-splitButton.x-icon-align-bottom, .x-splitButton.x-icon-align-top) .x-text-el {
     max-width: 100%;
 }
 .x-splitButton .x-arrow-el {
@@ -2364,10 +2272,7 @@ html.x-fixed-viewport {
     cursor: pointer;
     z-index: 3;
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     width: 100%;
     height: 100%;
     border: 0;
@@ -2414,17 +2319,11 @@ html.x-fixed-viewport {
     content: "";
     pointer-events: none;
     position: absolute;
-    top: -1px;
-    right: -1px;
-    bottom: -1px;
-    left: -1px;
+    inset: -1px;
 }
 .x-splitButton:before {
     position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
+    inset: 0;
     opacity: 0;
 }
 .x-splitButton.x-pressed:before,
@@ -2449,7 +2348,8 @@ html.x-fixed-viewport {
 .x-boxscroller.x-tool-align-stretch.x-horizontal > .x-tool {
     height: auto !important;
 }
-.x-boxscroller.x-tool-align-stretch.x-vertical > .x-tool {
+.x-boxscroller.x-tool-align-stretch.x-vertical > .x-tool,
+.x-field.x-label-align-vertical > .x-label-el {
     width: auto !important;
 }
 .x-boxscroller.x-tool-align-stretch > .x-tool {
@@ -2458,7 +2358,7 @@ html.x-fixed-viewport {
 .x-boxscroller-body {
     align-items: flex-start;
     flex: 1 1 auto;
-    box-sizing: content-box;
+    box-sizing: initial;
 }
 .x-boxscroller-body > .x-body-el {
     flex: none;
@@ -2519,9 +2419,6 @@ html.x-fixed-viewport {
 .x-field.x-label-align-bottom {
     flex-direction: column-reverse;
 }
-.x-field.x-label-align-vertical > .x-label-el {
-    width: auto !important;
-}
 .x-field.x-no-label-wrap > .x-label-el {
     overflow: hidden;
     white-space: nowrap;
@@ -2556,12 +2453,14 @@ html.x-fixed-viewport {
 .x-field.x-label-align-right > .x-body-wrap-el {
     flex-direction: row-reverse;
 }
-.x-field.x-error-target-under > .x-body-wrap-el {
+.x-emptytext,
+.x-field.x-error-target-under > .x-body-wrap-el,
+.x-field > * > .x-body-el,
+.x-listitem {
     flex-direction: column;
 }
 .x-field > * > .x-body-el {
     position: relative;
-    flex-direction: column;
     justify-content: center;
 }
 .x-field.x-body-align-start > * > .x-body-el {
@@ -2638,10 +2537,7 @@ html.x-fixed-viewport {
     width: auto;
     height: auto;
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
 }
 .x-trigger {
     display: flex;
@@ -2681,14 +2577,14 @@ div.x-trigger.x-grouped {
     transform: scaleX(1);
 }
 .x-textfield .x-input-el {
-    background-color: transparent;
+    background-color: initial;
     color: inherit;
     outline: none;
     border: 0;
     margin: 0;
     width: 0;
     flex: 1 1 auto;
-    box-sizing: content-box;
+    box-sizing: initial;
 }
 .x-textfield .x-input-el::-ms-clear {
     display: none;
@@ -2702,12 +2598,12 @@ div.x-trigger.x-grouped {
 .x-textfield.x-text-align-right .x-input-el {
     text-align: right;
 }
-.x-textfield .x-after-input-el,
-.x-textfield .x-before-input-el {
+.x-emptytext,
+.x-listitem,
+.x-textfield :is(.x-after-input-el, .x-before-input-el) {
     display: flex;
 }
-.x-ie11 .x-textfield .x-after-input-el,
-.x-ie11 .x-textfield .x-before-input-el {
+.x-ie11 .x-textfield :is(.x-after-input-el, .x-before-input-el) {
     flex: none;
 }
 .x-chrome .x-textfield .x-input-el:-webkit-autofill,
@@ -2798,8 +2694,6 @@ div.x-trigger.x-grouped {
 }
 .x-emptytext {
     pointer-events: none;
-    display: flex;
-    flex-direction: column;
     justify-content: center;
 }
 .x-dataview-item {
@@ -2820,14 +2714,11 @@ div.x-trigger.x-grouped {
     overflow: hidden;
     white-space: nowrap;
 }
-.x-itemheader > .x-body-el,
-.x-itemheader > .x-tool-dock,
+.x-itemheader > :is(.x-body-el, .x-tool-dock),
 .x-listitem:not(.x-pinned) {
     min-width: 100%;
 }
 .x-listitem {
-    display: flex;
-    flex-direction: column;
     overflow: hidden;
     z-index: 0;
 }
@@ -2918,12 +2809,10 @@ div.x-trigger.x-grouped {
 :not(.x-show-selection) > .x-boundlistitem .x-selected-icon {
     display: none;
 }
-.x-multi-select .x-boundlistitem.x-selected .x-selected-icon,
-.x-show-selection .x-boundlistitem.x-selected .x-selected-icon {
+:is(.x-multi-select, .x-show-selection) .x-boundlistitem.x-selected .x-selected-icon {
     visibility: visible;
 }
-.x-dataview.x-inline .x-dataitem,
-.x-dataview.x-inline .x-dataview-item {
+.x-dataview.x-inline :is(.x-dataitem, .x-dataview-item) {
     display: inline-block;
     vertical-align: top;
 }
@@ -2968,10 +2857,7 @@ div.x-trigger.x-grouped {
 .x-listswiperaccordion {
     position: absolute;
     height: auto;
-    left: 0;
-    bottom: 0;
-    top: 0;
-    right: 0;
+    inset: 0;
     z-index: 0;
 }
 .x-listswiperaccordion-wrapper {
@@ -3017,10 +2903,7 @@ div.x-trigger.x-grouped {
 .x-listswiperaccordion-wrapper-right:before {
     content: "";
     position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    right: 0;
+    inset: 0;
     z-index: 2;
     pointer-events: none;
 }
@@ -3046,7 +2929,7 @@ div.x-trigger.x-grouped {
     padding: 0 !important;
     min-width: 0 !important;
     border-width: 0 !important;
-    border-color: transparent;
+    border-color: #0000;
     opacity: 0;
 }
 .x-listswiperaccordion-collapsed .x-listswiperaccordion-multiple.x-listswiperaccordion-wrapper-left .x-listswiperaction:first-child,
@@ -3072,7 +2955,7 @@ div.x-trigger.x-grouped {
     opacity: 1;
 }
 .x-listswiperaccordion.x-undo .x-listswiperaccordion-wrapper {
-    background-color: transparent !important;
+    background-color: initial !important;
     opacity: 0 !important;
     pointer-events: none;
     transition:
@@ -3100,10 +2983,7 @@ div.x-trigger.x-grouped {
 }
 .x-listswiperstepper {
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     display: flex;
     flex-direction: row;
     transition:
@@ -3130,7 +3010,9 @@ div.x-trigger.x-grouped {
     width: 0;
     flex: 1;
 }
-.x-listswiperstepper-inner-el > .x-innerhtml {
+.x-containerfield > * > * > .x-container.x-widthed,
+.x-listswiperstepper-inner-el > .x-innerhtml,
+:is(.x-checkcolumn.x-checkbox-align-bottom, .x-checkcolumn.x-checkbox-align-top) .x-title-el {
     max-width: 100%;
 }
 .x-listswiperstepper-text {
@@ -3144,6 +3026,7 @@ div.x-trigger.x-grouped {
 .x-listpaging .x-message {
     cursor: pointer;
 }
+.x-ie .x-picker-item,
 .x-listpaging.x-disabled .x-message {
     cursor: default;
 }
@@ -3214,7 +3097,7 @@ div.x-trigger.x-grouped {
     border-radius: 999px;
     width: 25px;
     height: 25px;
-    border-color: #000 #000 transparent;
+    border-color: #000 #000 #0000;
     border-style: solid;
     border-width: 3px;
 }
@@ -3240,16 +3123,14 @@ div.x-trigger.x-grouped {
     height: 25px;
     animation: x-pullrefreshspinner-sporadic-rotate 5.25s cubic-bezier(0.35, 0, 0.25, 1) infinite;
 }
-.x-pullrefreshspinner-spinner-main .x-pullrefreshspinner-spinner-left,
-.x-pullrefreshspinner-spinner-main .x-pullrefreshspinner-spinner-right {
+.x-pullrefreshspinner-spinner-main :is(.x-pullrefreshspinner-spinner-left, .x-pullrefreshspinner-spinner-right) {
     position: absolute;
     top: 0;
     overflow: hidden;
     height: 25px;
     width: 13px;
 }
-.x-pullrefreshspinner-spinner-main .x-pullrefreshspinner-spinner-left .x-pullrefreshspinner-half-circle,
-.x-pullrefreshspinner-spinner-main .x-pullrefreshspinner-spinner-right .x-pullrefreshspinner-half-circle {
+.x-pullrefreshspinner-spinner-main :is(.x-pullrefreshspinner-spinner-left, .x-pullrefreshspinner-spinner-right) .x-pullrefreshspinner-half-circle {
     animation-iteration-count: infinite;
     animation-duration: 1.3125s;
     animation-timing-function: cubic-bezier(0.35, 0, 0.25, 1);
@@ -3259,7 +3140,7 @@ div.x-trigger.x-grouped {
 }
 .x-pullrefreshspinner-spinner-main .x-pullrefreshspinner-spinner-left .x-pullrefreshspinner-half-circle {
     left: 0;
-    border-right-color: transparent;
+    border-right-color: #0000;
     animation-name: x-pullrefreshspinner-left-wobble;
 }
 .x-pullrefreshspinner-spinner-main .x-pullrefreshspinner-spinner-right {
@@ -3267,7 +3148,7 @@ div.x-trigger.x-grouped {
 }
 .x-pullrefreshspinner-spinner-main .x-pullrefreshspinner-spinner-right .x-pullrefreshspinner-half-circle {
     right: 0;
-    border-left-color: transparent;
+    border-left-color: #0000;
     animation-name: x-pullrefreshspinner-right-wobble;
 }
 .x-pullrefreshspinner-spinner-wrapper {
@@ -3368,11 +3249,6 @@ div.x-trigger.x-grouped {
 .x-safari .x-paneltitle.x-icon-align-vertical.x-vertical .x-text-el {
     max-height: 100%;
 }
-.x-checkcolumn.x-checkbox-align-bottom .x-title-el,
-.x-checkcolumn.x-checkbox-align-top .x-title-el,
-.x-containerfield > * > * > .x-container.x-widthed {
-    max-width: 100%;
-}
 .x-containerfield > * > .x-body-el {
     justify-content: flex-start;
 }
@@ -3410,10 +3286,7 @@ div.x-trigger.x-grouped {
 }
 .x-picker-mask {
     position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
+    inset: 0;
     z-index: 3;
     display: flex;
     align-items: stretch;
@@ -3442,12 +3315,9 @@ div.x-trigger.x-grouped {
     overflow: hidden;
     text-overflow: ellipsis;
 }
-.x-ie .x-picker-item {
-    cursor: default;
-}
 .x-ie .x-picker-item:before {
     content: ". .";
-    color: transparent;
+    color: #0000;
     position: absolute;
     left: 0;
     word-spacing: 3e3px;
@@ -3548,9 +3418,7 @@ div.x-trigger.x-grouped {
 .x-paneltitle.x-vertical {
     flex-direction: column;
 }
-.x-paneltitle.x-vertical .x-text-el,
-.x-tab.x-tab-rotate-left .x-text-el,
-.x-tab.x-tab-rotate-right .x-text-el {
+.x-paneltitle.x-vertical .x-text-el {
     -ms-writing-mode: tb-lr;
     -webkit-writing-mode: vertical-lr;
     writing-mode: vertical-lr;
@@ -3586,8 +3454,7 @@ div.x-trigger.x-grouped {
 .x-paneltitle.x-rotate-270.x-rotate-icon .x-icon-el:before {
     transform: rotate(270deg);
 }
-.x-paneltitle.x-rotate-270 .x-text-el,
-.x-tab.x-tab-rotate-left .x-text-el {
+.x-paneltitle.x-rotate-270 .x-text-el {
     transform: rotate(180deg);
 }
 .x-paneltitle.x-icon-align-top.x-rotate-90 .x-body-el {
@@ -3691,10 +3558,7 @@ div.x-trigger.x-grouped {
 }
 .x-slider .x-thumb-wrap-el {
     position: absolute;
-    top: 0;
-    left: 0;
-    bottom: 0;
-    right: 0;
+    inset: 0;
 }
 .x-slider .x-fill-el {
     position: absolute;
@@ -3702,6 +3566,7 @@ div.x-trigger.x-grouped {
     left: 0;
     border-right-width: 0 !important;
 }
+.x-managed-borders > .x-docked-right,
 .x-slider .x-fill-el:not(:first-child) {
     border-left-width: 0 !important;
 }
@@ -3713,20 +3578,16 @@ div.x-trigger.x-grouped {
     border-bottom-right-radius: 0 !important;
 }
 .x-sliderfield,
-.x-sliderfield .x-body-el,
-.x-sliderfield .x-body-wrap-el {
+.x-sliderfield :is(.x-body-el, .x-body-wrap-el) {
     overflow: visible;
 }
 .x-sliderfield .x-disabled > .x-body-wrap-el {
     opacity: 1;
 }
-.x-sliderfield .x-box-el,
-.x-sliderfield .x-box-wrap-el {
+.x-sliderfield :is(.x-box-el, .x-box-wrap-el) {
     align-items: stretch;
 }
-.x-sliderfield .x-box-el,
-.x-sliderfield .x-box-wrap-el,
-.x-sliderfield .x-slider {
+.x-sliderfield :is(.x-box-el, .x-box-wrap-el, .x-slider) {
     flex: 1 1 auto;
 }
 .x-spinnerfield input::-webkit-inner-spin-button,
@@ -3763,10 +3624,7 @@ div.x-trigger.x-grouped {
     width: auto;
     height: auto;
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
 }
 .x-gridcell {
     display: table-cell;
@@ -3838,8 +3696,7 @@ div.x-trigger.x-grouped {
 .x-gridcolumn.x-align-right > .x-header-el {
     justify-content: flex-end;
 }
-.x-gridcolumn.x-group > .x-header-el > .x-title-wrap-el,
-.x-gridcolumn.x-group > .x-header-el > .x-tool-dock {
+.x-gridcolumn.x-group > .x-header-el > :is(.x-title-wrap-el, .x-tool-dock) {
     width: 0;
     min-width: 100%;
 }
@@ -3971,7 +3828,7 @@ div.x-trigger.x-grouped {
     right: -5px;
     bottom: 0;
     width: 10px;
-    background-color: transparent;
+    background-color: initial;
     z-index: 1;
     cursor: col-resize;
     display: none;
@@ -4016,8 +3873,7 @@ div.x-trigger.x-grouped {
 .x-gridcell-nogroup .x-grid-group-icon {
     display: none;
 }
-.x-grid-group-header .x-body-el,
-.x-grid-group-header .x-text-el {
+.x-grid-group-header :is(.x-body-el, .x-text-el) {
     display: flex;
 }
 .x-grid-group-icon {
@@ -4050,8 +3906,7 @@ div.x-trigger.x-grouped {
     content: "expand_more";
     font-family: Material Icons;
 }
-.x-grid-group .x-expandercell .x-icon-el,
-.x-summaryrow .x-expandercell .x-icon-el {
+:is(.x-grid-group, .x-summaryrow) .x-expandercell .x-icon-el {
     display: none;
 }
 .x-gridcolumn.x-grid-filters-filtered-column > .x-header-el {
@@ -4070,10 +3925,7 @@ div.x-trigger.x-grouped {
 }
 .x-body-sizer-el > * > .x-layout-fit-item {
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
 }
 .x-grid-group-column {
     cursor: pointer;
@@ -4149,8 +4001,7 @@ div.x-trigger.x-grouped {
 .x-summaryrow {
     white-space: nowrap;
 }
-.x-summaryrow .x-cells-el,
-.x-summaryrow .x-cells-el-right-spacer {
+.x-summaryrow :is(.x-cells-el, .x-cells-el-right-spacer) {
     display: inline-table;
     vertical-align: middle;
 }
@@ -4191,7 +4042,7 @@ div.x-trigger.x-grouped {
     font-feature-settings: "liga";
     font-size: 12px;
     font-family: ExtJS;
-    color: rgba(17, 17, 17, 0.54);
+    color: #1111118a;
     color: var(--highlight-color);
 }
 .x-menuitem .x-operator-nlike:before,
@@ -4297,10 +4148,10 @@ div.x-trigger.x-grouped {
     background-color: inherit;
 }
 .x-roweditor-button-ct-above .x-roweditor-button-ct > * > .x-panel-body-el {
-    border-bottom-color: transparent !important;
+    border-bottom-color: #0000 !important;
 }
 .x-roweditor-button-ct-below .x-roweditor-button-ct > * > .x-panel-body-el {
-    border-top-color: transparent !important;
+    border-top-color: #0000 !important;
 }
 .x-roweditorgap {
     height: 1px;
@@ -4314,7 +4165,8 @@ div.x-trigger.x-grouped {
 .x-layout-center > .x-innerhtml {
     margin: auto;
 }
-.x-layout-center-item.x-widthed {
+.x-layout-center-item.x-widthed,
+.x-panelheader {
     flex-shrink: 0;
 }
 .x-layout-float > .x-layout-float-item {
@@ -4325,7 +4177,7 @@ div.x-trigger.x-grouped {
 }
 .x-layout-form {
     display: table;
-    border-collapse: separate;
+    border-collapse: initial;
     width: 100%;
 }
 .x-layout-form.x-has-label-width {
@@ -4334,8 +4186,7 @@ div.x-trigger.x-grouped {
 .x-layout-form .x-colgroup-el {
     display: table-column-group;
 }
-.x-layout-form .x-body-column-el,
-.x-layout-form .x-label-column-el {
+.x-layout-form :is(.x-body-column-el, .x-label-column-el) {
     display: table-column;
 }
 .x-layout-form-item.x-field {
@@ -4361,7 +4212,7 @@ div.x-trigger.x-grouped {
     height: 100%;
 }
 .x-layout-form-item.x-field > .x-body-wrap-el > .x-body-el > .x-input-wrap-el.x-webkit-border-box-bug {
-    box-sizing: content-box;
+    box-sizing: initial;
 }
 .x-layout-form-item.x-field > .x-body-wrap-el > .x-error-el {
     display: table-cell;
@@ -4601,6 +4452,12 @@ div.x-trigger.x-grouped {
 .x-tab.x-closable .x-close-icon-el {
     display: flex;
 }
+.x-tab.x-tab-rotate-left .x-text-el {
+    -ms-writing-mode: tb-lr;
+    -webkit-writing-mode: vertical-lr;
+    writing-mode: vertical-lr;
+    transform: rotate(180deg);
+}
 .x-tab.x-tab-rotate-left .x-icon-el {
     transform: rotate(270deg);
 }
@@ -4608,6 +4465,9 @@ div.x-trigger.x-grouped {
     left: 0;
 }
 .x-tab.x-tab-rotate-right .x-text-el {
+    -ms-writing-mode: tb-lr;
+    -webkit-writing-mode: vertical-lr;
+    writing-mode: vertical-lr;
     margin-right: 8px;
 }
 .x-tab.x-tab-rotate-right .x-icon-el {
@@ -4688,44 +4548,44 @@ div.x-trigger.x-grouped {
     margin-left: -0.05em;
 }
 .x-loading-spinner > span.x-loading-top {
-    background-color: hsla(0, 0%, 66.7%, 0.99);
+    background-color: #aaaaaafc;
     -webkit-transform: rotate(0deg);
     transform: rotate(0deg);
 }
 .x-loading-spinner > span.x-loading-top:after {
-    background-color: hsla(0, 0%, 66.7%, 0.9);
+    background-color: #aaaaaae6;
 }
 .x-loading-spinner > span.x-loading-left:before {
-    background-color: hsla(0, 0%, 66.7%, 0.8);
+    background-color: #aaac;
 }
 .x-loading-spinner > span.x-loading-left {
-    background-color: hsla(0, 0%, 66.7%, 0.7);
+    background-color: #aaaaaab3;
 }
 .x-loading-spinner > span.x-loading-left:after {
-    background-color: hsla(0, 0%, 66.7%, 0.6);
+    background-color: #aaa9;
 }
 .x-loading-spinner > span.x-loading-bottom:before {
-    background-color: hsla(0, 0%, 66.7%, 0.5);
+    background-color: #aaaaaa80;
 }
 .x-loading-spinner > span.x-loading-bottom {
-    background-color: hsla(0, 0%, 66.7%, 0.4);
+    background-color: #aaa6;
 }
 .x-loading-spinner > span.x-loading-bottom:after {
-    background-color: hsla(0, 0%, 66.7%, 0.35);
+    background-color: #aaaaaa59;
 }
 .x-loading-spinner > span.x-loading-right:before {
-    background-color: hsla(0, 0%, 66.7%, 0.3);
+    background-color: #aaaaaa4d;
 }
 .x-loading-spinner > span.x-loading-right {
-    background-color: hsla(0, 0%, 66.7%, 0.25);
+    background-color: #aaaaaa40;
     -webkit-transform: rotate(90deg);
     transform: rotate(90deg);
 }
 .x-loading-spinner > span.x-loading-right:after {
-    background-color: hsla(0, 0%, 66.7%, 0.2);
+    background-color: #aaa3;
 }
 .x-loading-spinner > span.x-loading-top:before {
-    background-color: hsla(0, 0%, 66.7%, 0.15);
+    background-color: #aaaaaa26;
 }
 .x-loading-spinner > span.x-loading-bottom {
     -webkit-transform: rotate(180deg);
@@ -4788,9 +4648,6 @@ div.x-trigger.x-grouped {
 .x-managed-borders > .x-docked-left {
     border-right-width: 0 !important;
 }
-.x-managed-borders > .x-docked-right {
-    border-left-width: 0 !important;
-}
 .x-indicator span {
     width: 10px;
     height: 10px;
@@ -4824,7 +4681,7 @@ div.x-trigger.x-grouped {
     -ms-border-radius: 50%;
     -o-border-radius: 50%;
     border-radius: 50%;
-    background-color: hsla(0, 0%, 100%, 0.38);
+    background-color: #ffffff61;
     background-color: var(--reverse-disabled-color);
     background-image: none;
 }
@@ -4850,7 +4707,7 @@ div.x-trigger.x-grouped {
     -ms-border-radius: 50%;
     -o-border-radius: 50%;
     border-radius: 50%;
-    background-color: rgba(17, 17, 17, 0.38);
+    background-color: #11111161;
     background-color: var(--disabled-color);
     background-image: none;
 }
@@ -4886,8 +4743,8 @@ div.x-trigger.x-grouped {
 }
 .x-button .x-inner-el {
     padding: 8px;
-    border-color: transparent;
-    background-color: transparent;
+    border-color: #0000;
+    background-color: initial;
     background-image: none;
     border-radius: 2px;
 }
@@ -4974,7 +4831,7 @@ div.x-trigger.x-grouped {
 .x-button .x-badge-el {
     color: #222;
     color: var(--accent-foreground-color);
-    border-color: transparent;
+    border-color: #0000;
     border-radius: 32px;
     min-width: 24px;
     top: -10px;
@@ -5003,21 +4860,17 @@ div.x-trigger.x-grouped {
     border-radius: 2px;
 }
 .x-button.x-pressed,
-.x-button.x-pressed .x-arrow-el,
-.x-button.x-pressed .x-icon-el,
 .x-button.x-pressing,
-.x-button.x-pressing .x-arrow-el,
-.x-button.x-pressing .x-icon-el,
 .x-keyboard-mode .x-button.x-focused,
 .x-keyboard-mode .x-button.x-focused .x-arrow-el,
-.x-keyboard-mode .x-button.x-focused .x-icon-el {
+.x-keyboard-mode .x-button.x-focused .x-icon-el,
+:is(.x-button.x-pressed, .x-button.x-pressing) .x-arrow-el,
+:is(.x-button.x-pressed, .x-button.x-pressing) .x-icon-el {
     color: #fafafa;
     color: var(--background-color);
 }
-.x-button.x-pressed .x-inner-el,
-.x-button.x-pressing .x-inner-el,
-.x-keyboard-mode .x-button.x-pressed .x-inner-el,
-.x-keyboard-mode .x-button.x-pressing .x-inner-el {
+.x-keyboard-mode :is(.x-button.x-pressed, .x-button.x-pressing) .x-inner-el,
+:is(.x-button.x-pressed, .x-button.x-pressing) .x-inner-el {
     border-color: #43a6f5;
     background-color: #6ab8f7;
     background-color: var(--base-pressed-color);
@@ -5032,7 +4885,7 @@ div.x-trigger.x-grouped {
 .x-button.x-disabled,
 .x-button.x-disabled .x-arrow-el,
 .x-button.x-disabled .x-icon-el {
-    color: rgba(0, 0, 0, 0.26);
+    color: #00000042;
 }
 .x-button-alt,
 .x-button-alt .x-arrow-el,
@@ -5041,8 +4894,8 @@ div.x-trigger.x-grouped {
     color: var(--base-foreground-color);
 }
 .x-button-alt .x-inner-el {
-    border-color: transparent;
-    background-color: transparent;
+    border-color: #0000;
+    background-color: initial;
     background-image: none;
 }
 .x-button-alt.x-hovered .x-inner-el {
@@ -5051,24 +4904,20 @@ div.x-trigger.x-grouped {
     background-image: none;
 }
 .x-button-alt.x-pressed,
-.x-button-alt.x-pressed .x-arrow-el,
-.x-button-alt.x-pressed .x-icon-el,
 .x-button-alt.x-pressing,
-.x-button-alt.x-pressing .x-arrow-el,
-.x-button-alt.x-pressing .x-icon-el {
+:is(.x-button-alt.x-pressed, .x-button-alt.x-pressing) .x-arrow-el,
+:is(.x-button-alt.x-pressed, .x-button-alt.x-pressing) .x-icon-el {
     color: #fff;
 }
-.x-button-alt.x-pressed .x-inner-el,
-.x-button-alt.x-pressing .x-inner-el,
-.x-keyboard-mode .x-button-alt.x-pressed .x-inner-el,
-.x-keyboard-mode .x-button-alt.x-pressing .x-inner-el {
-    border-color: transparent;
-    background-color: transparent;
+.x-keyboard-mode :is(.x-button-alt.x-pressed, .x-button-alt.x-pressing) .x-inner-el,
+:is(.x-button-alt.x-pressed, .x-button-alt.x-pressing) .x-inner-el {
+    border-color: #0000;
+    background-color: initial;
     background-image: none;
 }
 .x-button-alt.x-disabled .x-inner-el {
-    border-color: rgba(0, 0, 0, 0.12);
-    background-color: rgba(0, 0, 0, 0.12);
+    border-color: #0000001f;
+    background-color: #0000001f;
     background-image: none;
 }
 .x-button-action,
@@ -5090,26 +4939,22 @@ div.x-trigger.x-grouped {
     background-image: none;
 }
 .x-button-action.x-pressed,
-.x-button-action.x-pressed .x-arrow-el,
-.x-button-action.x-pressed .x-icon-el,
 .x-button-action.x-pressing,
-.x-button-action.x-pressing .x-arrow-el,
-.x-button-action.x-pressing .x-icon-el {
-    color: rgba(17, 17, 17, 0.54);
+:is(.x-button-action.x-pressed, .x-button-action.x-pressing) .x-arrow-el,
+:is(.x-button-action.x-pressed, .x-button-action.x-pressing) .x-icon-el {
+    color: #1111118a;
     color: var(--highlight-color);
 }
-.x-button-action.x-pressed .x-inner-el,
-.x-button-action.x-pressing .x-inner-el,
-.x-keyboard-mode .x-button-action.x-pressed .x-inner-el,
-.x-keyboard-mode .x-button-action.x-pressing .x-inner-el {
+.x-keyboard-mode :is(.x-button-action.x-pressed, .x-button-action.x-pressing) .x-inner-el,
+:is(.x-button-action.x-pressed, .x-button-action.x-pressing) .x-inner-el {
     border-color: #43a6f5;
     background-color: #6ab8f7;
     background-color: var(--base-pressed-color);
     background-image: none;
 }
 .x-button-action.x-disabled .x-inner-el {
-    border-color: rgba(0, 0, 0, 0.12);
-    background-color: rgba(0, 0, 0, 0.12);
+    border-color: #0000001f;
+    background-color: #0000001f;
     background-image: none;
 }
 .x-button-confirm,
@@ -5125,19 +4970,15 @@ div.x-trigger.x-grouped {
     background-image: none;
 }
 .x-button-confirm.x-pressed,
-.x-button-confirm.x-pressed .x-arrow-el,
-.x-button-confirm.x-pressed .x-icon-el,
 .x-button-confirm.x-pressing,
-.x-button-confirm.x-pressing .x-arrow-el,
-.x-button-confirm.x-pressing .x-icon-el {
+:is(.x-button-confirm.x-pressed, .x-button-confirm.x-pressing) .x-arrow-el,
+:is(.x-button-confirm.x-pressed, .x-button-confirm.x-pressing) .x-icon-el {
     color: #fff;
     color: var(--base-foreground-color);
 }
-.x-button-confirm.x-pressed .x-inner-el,
-.x-button-confirm.x-pressing .x-inner-el,
 .x-keyboard-mode .x-button-confirm.x-focused .x-inner-el,
-.x-keyboard-mode .x-button-confirm.x-pressed .x-inner-el,
-.x-keyboard-mode .x-button-confirm.x-pressing .x-inner-el {
+.x-keyboard-mode :is(.x-button-confirm.x-pressed, .x-button-confirm.x-pressing) .x-inner-el,
+:is(.x-button-confirm.x-pressed, .x-button-confirm.x-pressing) .x-inner-el {
     border-color: #679537;
     background-color: #7cb342;
     background-color: var(--confirm-color);
@@ -5161,19 +5002,15 @@ div.x-trigger.x-grouped {
     background-image: none;
 }
 .x-button-decline.x-pressed,
-.x-button-decline.x-pressed .x-arrow-el,
-.x-button-decline.x-pressed .x-icon-el,
 .x-button-decline.x-pressing,
-.x-button-decline.x-pressing .x-arrow-el,
-.x-button-decline.x-pressing .x-icon-el {
+:is(.x-button-decline.x-pressed, .x-button-decline.x-pressing) .x-arrow-el,
+:is(.x-button-decline.x-pressed, .x-button-decline.x-pressing) .x-icon-el {
     color: #fff;
     color: var(--base-foreground-color);
 }
-.x-button-decline.x-pressed .x-inner-el,
-.x-button-decline.x-pressing .x-inner-el,
 .x-keyboard-mode .x-button-decline.x-focused .x-inner-el,
-.x-keyboard-mode .x-button-decline.x-pressed .x-inner-el,
-.x-keyboard-mode .x-button-decline.x-pressing .x-inner-el {
+.x-keyboard-mode :is(.x-button-decline.x-pressed, .x-button-decline.x-pressing) .x-inner-el,
+:is(.x-button-decline.x-pressed, .x-button-decline.x-pressing) .x-inner-el {
     border-color: #a42121;
     background-color: #c62828;
     background-color: var(--alert-color);
@@ -5183,23 +5020,19 @@ div.x-trigger.x-grouped {
 .x-button-flat .x-arrow-el,
 .x-button-flat .x-icon-el,
 .x-button-flat.x-pressed,
-.x-button-flat.x-pressed .x-arrow-el,
-.x-button-flat.x-pressed .x-icon-el,
 .x-button-flat.x-pressing,
-.x-button-flat.x-pressing .x-arrow-el,
-.x-button-flat.x-pressing .x-icon-el,
 .x-button-plain,
 .x-button-plain .x-arrow-el,
 .x-button-plain .x-icon-el,
 .x-button-plain.x-pressed,
-.x-button-plain.x-pressed .x-arrow-el,
-.x-button-plain.x-pressed .x-icon-el,
 .x-button-plain.x-pressing,
-.x-button-plain.x-pressing .x-arrow-el,
-.x-button-plain.x-pressing .x-icon-el,
 .x-keyboard-mode .x-button-decline.x-focused,
 .x-keyboard-mode .x-button-decline.x-focused .x-arrow-el,
-.x-keyboard-mode .x-button-decline.x-focused .x-icon-el {
+.x-keyboard-mode .x-button-decline.x-focused .x-icon-el,
+:is(.x-button-flat.x-pressed, .x-button-flat.x-pressing) .x-arrow-el,
+:is(.x-button-flat.x-pressed, .x-button-flat.x-pressing) .x-icon-el,
+:is(.x-button-plain.x-pressed, .x-button-plain.x-pressing) .x-arrow-el,
+:is(.x-button-plain.x-pressed, .x-button-plain.x-pressing) .x-icon-el {
     color: #fff;
 }
 .x-button-round {
@@ -5236,45 +5069,39 @@ div.x-trigger.x-grouped {
 }
 .x-button-flat .x-inner-el,
 .x-button-flat.x-hovered .x-inner-el,
-.x-button-flat.x-pressed .x-inner-el,
-.x-button-flat.x-pressing .x-inner-el,
 .x-button-plain .x-inner-el,
 .x-button-plain.x-hovered .x-inner-el,
-.x-button-plain.x-pressed .x-inner-el,
-.x-button-plain.x-pressing .x-inner-el,
-.x-keyboard-mode .x-button-flat.x-pressed .x-inner-el,
-.x-keyboard-mode .x-button-flat.x-pressing .x-inner-el,
-.x-keyboard-mode .x-button-plain.x-pressed .x-inner-el,
-.x-keyboard-mode .x-button-plain.x-pressing .x-inner-el {
-    border-color: transparent;
-    background-color: transparent;
+.x-keyboard-mode :is(.x-button-flat.x-pressed, .x-button-flat.x-pressing) .x-inner-el,
+.x-keyboard-mode :is(.x-button-plain.x-pressed, .x-button-plain.x-pressing) .x-inner-el,
+:is(.x-button-flat.x-pressed, .x-button-flat.x-pressing) .x-inner-el,
+:is(.x-button-plain.x-pressed, .x-button-plain.x-pressing) .x-inner-el {
+    border-color: #0000;
+    background-color: initial;
     background-image: none;
 }
 .x-button-raised {
-    box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.2);
+    box-shadow: 1px 2px 5px #0003;
 }
 .x-button-raised:before {
     content: "";
-    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 5px 10px #0000004d;
     transition: opacity 0.15s;
 }
 .x-button-raised.x-disabled {
     box-shadow: none;
 }
 .x-button-raised.x-disabled .x-inner-el {
-    border-color: rgba(0, 0, 0, 0.12);
-    background-color: rgba(0, 0, 0, 0.12);
+    border-color: #0000001f;
+    background-color: #0000001f;
     background-image: none;
 }
 .x-button-segmented,
 .x-button-segmented .x-arrow-el,
 .x-button-segmented .x-icon-el,
 .x-button-segmented.x-pressed,
-.x-button-segmented.x-pressed .x-arrow-el,
-.x-button-segmented.x-pressed .x-icon-el,
 .x-button-segmented.x-pressing,
-.x-button-segmented.x-pressing .x-arrow-el,
-.x-button-segmented.x-pressing .x-icon-el {
+:is(.x-button-segmented.x-pressed, .x-button-segmented.x-pressing) .x-arrow-el,
+:is(.x-button-segmented.x-pressed, .x-button-segmented.x-pressing) .x-icon-el {
     color: #fff;
     color: var(--base-foreground-color);
 }
@@ -5288,18 +5115,14 @@ div.x-trigger.x-grouped {
     border-color: #1562ae;
 }
 .x-button-segmented.x-hovered .x-inner-el,
-.x-button-segmented.x-pressed.x-hovered .x-inner-el,
-.x-button-segmented.x-pressing.x-hovered .x-inner-el,
-.x-keyboard-mode .x-button-segmented.x-pressed.x-hovered .x-inner-el,
-.x-keyboard-mode .x-button-segmented.x-pressing.x-hovered .x-inner-el {
+.x-keyboard-mode :is(.x-button-segmented.x-pressed.x-hovered, .x-button-segmented.x-pressing.x-hovered) .x-inner-el,
+:is(.x-button-segmented.x-pressed.x-hovered, .x-button-segmented.x-pressing.x-hovered) .x-inner-el {
     background-color: #1976d2;
     background-color: var(--base-dark-color);
     background-image: none;
 }
-.x-button-segmented.x-pressed .x-inner-el,
-.x-button-segmented.x-pressing .x-inner-el,
-.x-keyboard-mode .x-button-segmented.x-pressed .x-inner-el,
-.x-keyboard-mode .x-button-segmented.x-pressing .x-inner-el {
+.x-keyboard-mode :is(.x-button-segmented.x-pressed, .x-button-segmented.x-pressing) .x-inner-el,
+:is(.x-button-segmented.x-pressed, .x-button-segmented.x-pressing) .x-inner-el {
     border-color: #43a6f5;
     background-color: #6ab8f7;
     background-color: var(--base-pressed-color);
@@ -5324,8 +5147,8 @@ div.x-trigger.x-grouped {
     color: #111;
     color: var(--color);
     box-shadow:
-        2px 2px 5px rgba(0, 0, 0, 0.12),
-        2px 2px 5px rgba(0, 0, 0, 0.08);
+        2px 2px 5px #0000001f,
+        2px 2px 5px #00000014;
 }
 .x-big .x-toolbar {
     font-size: 18px;
@@ -5371,7 +5194,7 @@ div.x-trigger.x-grouped {
     box-shadow: none;
 }
 .x-toolbar-footer .x-title {
-    color: rgba(17, 17, 17, 0.54);
+    color: #1111118a;
     color: var(--highlight-color);
 }
 .x-tool {
@@ -5765,7 +5588,6 @@ div.x-trigger.x-grouped {
     border-width: 1px !important;
 }
 .x-panelheader {
-    flex-shrink: 0;
     background-color: #2196f3;
     background-color: var(--base-color);
     background-image: none;
@@ -5933,8 +5755,7 @@ div.x-trigger.x-grouped {
     color: var(--color);
 }
 .x-keyboard-mode .x-dialogtool.x-focused,
-.x-keyboard-mode .x-paneltool-light.x-focused,
-.x-keyboard-mode .x-tooltiptool.x-focused {
+.x-keyboard-mode .x-paneltool-light.x-focused {
     outline-color: #2196f3;
     outline-color: var(--base-color);
 }
@@ -6082,10 +5903,7 @@ div.x-trigger.x-grouped {
 .x-keyboard-mode .x-menuitem.x-focused .x-body-el:after {
     content: "";
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     pointer-events: none;
     border: 1px solid #2196f3;
     border: 1px solid var(--base-color);
@@ -6272,8 +6090,8 @@ div.x-trigger.x-grouped {
     border-radius: 2px;
 }
 .x-splitButton .x-splitBody-el {
-    border-color: transparent;
-    background-color: transparent;
+    border-color: #0000;
+    background-color: initial;
     background-image: none;
     border-radius: 2px;
 }
@@ -6304,8 +6122,7 @@ div.x-trigger.x-grouped {
     border-top-right-radius: 2px;
 }
 .x-splitButton.x-arrow-align-right .x-splitArrow-el.x-focused,
-.x-splitButton.x-arrow-align-right .x-splitArrow-el.x-pressed,
-.x-splitButton.x-arrow-align-right .x-splitArrow-el.x-pressing {
+.x-splitButton.x-arrow-align-right :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fafafa;
     color: var(--background-color);
     border-left: 1px solid #2196f3;
@@ -6335,8 +6152,7 @@ div.x-trigger.x-grouped {
     border-top: 1px solid var(--base-color);
 }
 .x-splitButton.x-arrow-align-bottom .x-splitArrow-el.x-focused,
-.x-splitButton.x-arrow-align-bottom .x-splitArrow-el.x-pressed,
-.x-splitButton.x-arrow-align-bottom .x-splitArrow-el.x-pressing {
+.x-splitButton.x-arrow-align-bottom :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fafafa;
     color: var(--background-color);
     border-top: 1px solid #2196f3;
@@ -6429,24 +6245,18 @@ div.x-trigger.x-grouped {
 .x-keyboard-mode .x-splitButton .x-focused,
 .x-keyboard-mode .x-splitButton .x-focused .x-arrow-el,
 .x-keyboard-mode .x-splitButton .x-focused .x-icon-el,
-.x-splitButton .x-pressed,
-.x-splitButton .x-pressed .x-arrow-el,
-.x-splitButton .x-pressed .x-icon-el,
-.x-splitButton .x-pressing,
-.x-splitButton .x-pressing .x-arrow-el,
-.x-splitButton .x-pressing .x-icon-el {
+.x-splitButton :is(.x-pressed, .x-pressing),
+.x-splitButton :is(.x-pressed, .x-pressing) .x-arrow-el,
+.x-splitButton :is(.x-pressed, .x-pressing) .x-icon-el {
     color: #fafafa;
     color: var(--background-color);
 }
 .x-keyboard-mode .x-splitButton .x-focused.x-splitArrow-el,
 .x-keyboard-mode .x-splitButton .x-focused.x-splitBody-el,
 .x-keyboard-mode .x-splitButton .x-focused.x-splitInner-el,
-.x-splitButton .x-pressed.x-splitArrow-el,
-.x-splitButton .x-pressed.x-splitBody-el,
-.x-splitButton .x-pressed.x-splitInner-el,
-.x-splitButton .x-pressing.x-splitArrow-el,
-.x-splitButton .x-pressing.x-splitBody-el,
-.x-splitButton .x-pressing.x-splitInner-el {
+.x-splitButton :is(.x-pressed.x-splitArrow-el, .x-pressing.x-splitArrow-el),
+.x-splitButton :is(.x-pressed.x-splitBody-el, .x-pressing.x-splitBody-el),
+.x-splitButton :is(.x-pressed.x-splitInner-el, .x-pressing.x-splitInner-el) {
     border-color: #43a6f5;
     background-color: #6ab8f7;
     background-color: var(--base-pressed-color);
@@ -6455,21 +6265,21 @@ div.x-trigger.x-grouped {
 .x-splitButton.x-disabled .x-arrow-el,
 .x-splitButton.x-disabled .x-icon-el,
 .x-splitButton.x-disabled .x-splitBody-el {
-    color: rgba(0, 0, 0, 0.26);
+    color: #00000042;
 }
 .x-splitButton.x-disabled.x-arrow-align-right .x-splitArrow-el {
-    border-left: 1px solid rgba(0, 0, 0, 0.26);
+    border-left: 1px solid #00000042;
 }
 .x-splitButton.x-disabled.x-arrow-align-bottom .x-splitArrow-el {
-    border-top: 1px solid rgba(0, 0, 0, 0.26);
+    border-top: 1px solid #00000042;
 }
 .x-splitButton-alt {
     color: #fff;
     color: var(--base-foreground-color);
 }
 .x-splitButton-alt .x-splitBody-el {
-    border-color: transparent;
-    background-color: transparent;
+    border-color: #0000;
+    background-color: initial;
     background-image: none;
 }
 .x-splitButton-alt .x-splitInner-el {
@@ -6486,8 +6296,7 @@ div.x-trigger.x-grouped {
     border-left: 1px solid #fff;
     border-left: 1px solid var(--base-foreground-color);
 }
-.x-splitButton-alt.x-arrow-align-right .x-splitArrow-el.x-pressed,
-.x-splitButton-alt.x-arrow-align-right .x-splitArrow-el.x-pressing {
+.x-splitButton-alt.x-arrow-align-right :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fff;
     border-left: 1px solid #fff;
     border-left: 1px solid var(--base-foreground-color);
@@ -6505,8 +6314,7 @@ div.x-trigger.x-grouped {
     border-top: 1px solid #fff;
     border-top: 1px solid var(--base-foreground-color);
 }
-.x-splitButton-alt.x-arrow-align-bottom .x-splitArrow-el.x-pressed,
-.x-splitButton-alt.x-arrow-align-bottom .x-splitArrow-el.x-pressing {
+.x-splitButton-alt.x-arrow-align-bottom :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fff;
     border-top: 1px solid #fff;
     border-top: 1px solid var(--base-foreground-color);
@@ -6531,27 +6339,21 @@ div.x-trigger.x-grouped {
 .x-splitButton-alt .x-hovered.x-splitArrow-el,
 .x-splitButton-alt .x-hovered.x-splitBody-el,
 .x-splitButton-alt .x-hovered.x-splitInner-el,
-.x-splitButton-alt .x-pressed.x-splitArrow-el,
-.x-splitButton-alt .x-pressed.x-splitBody-el,
-.x-splitButton-alt .x-pressed.x-splitInner-el,
-.x-splitButton-alt .x-pressing.x-splitArrow-el,
-.x-splitButton-alt .x-pressing.x-splitBody-el,
-.x-splitButton-alt .x-pressing.x-splitInner-el {
-    border-color: transparent;
-    background-color: transparent;
+.x-splitButton-alt :is(.x-pressed.x-splitArrow-el, .x-pressing.x-splitArrow-el),
+.x-splitButton-alt :is(.x-pressed.x-splitBody-el, .x-pressing.x-splitBody-el),
+.x-splitButton-alt :is(.x-pressed.x-splitInner-el, .x-pressing.x-splitInner-el) {
+    border-color: #0000;
+    background-color: initial;
     background-image: none;
 }
-.x-splitButton-alt .x-pressed,
-.x-splitButton-alt .x-pressed .x-arrow-el,
-.x-splitButton-alt .x-pressed .x-icon-el,
-.x-splitButton-alt .x-pressing,
-.x-splitButton-alt .x-pressing .x-arrow-el,
-.x-splitButton-alt .x-pressing .x-icon-el {
+.x-splitButton-alt :is(.x-pressed, .x-pressing),
+.x-splitButton-alt :is(.x-pressed, .x-pressing) .x-arrow-el,
+.x-splitButton-alt :is(.x-pressed, .x-pressing) .x-icon-el {
     color: #fff;
 }
 .x-splitButton-alt.x-disabled .x-splitBody-el {
-    border-color: rgba(0, 0, 0, 0.12);
-    background-color: rgba(0, 0, 0, 0.12);
+    border-color: #0000001f;
+    background-color: #0000001f;
     background-image: none;
 }
 .x-splitButton-action {
@@ -6578,8 +6380,7 @@ div.x-trigger.x-grouped {
     border-left: 1px solid #fff;
     border-left: 1px solid var(--base-foreground-color);
 }
-.x-splitButton-action.x-arrow-align-right .x-splitArrow-el.x-pressed,
-.x-splitButton-action.x-arrow-align-right .x-splitArrow-el.x-pressing {
+.x-splitButton-action.x-arrow-align-right :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fff;
     border-left: 1px solid #fff;
     border-left: 1px solid var(--base-foreground-color);
@@ -6597,8 +6398,7 @@ div.x-trigger.x-grouped {
     border-top: 1px solid #fff;
     border-top: 1px solid var(--base-foreground-color);
 }
-.x-splitButton-action.x-arrow-align-bottom .x-splitArrow-el.x-pressed,
-.x-splitButton-action.x-arrow-align-bottom .x-splitArrow-el.x-pressing {
+.x-splitButton-action.x-arrow-align-bottom :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fff;
     border-top: 1px solid #fff;
     border-top: 1px solid var(--base-foreground-color);
@@ -6615,27 +6415,21 @@ div.x-trigger.x-grouped {
     background-color: #0d87e9;
     background-image: none;
 }
-.x-splitButton-action .x-pressed,
-.x-splitButton-action .x-pressed .x-arrow-el,
-.x-splitButton-action .x-pressed .x-icon-el,
-.x-splitButton-action .x-pressing,
-.x-splitButton-action .x-pressing .x-arrow-el,
-.x-splitButton-action .x-pressing .x-icon-el {
+.x-splitButton-action :is(.x-pressed, .x-pressing),
+.x-splitButton-action :is(.x-pressed, .x-pressing) .x-arrow-el,
+.x-splitButton-action :is(.x-pressed, .x-pressing) .x-icon-el {
     color: #fff;
 }
-.x-splitButton-action .x-pressed.x-splitArrow-el,
-.x-splitButton-action .x-pressed.x-splitBody-el,
-.x-splitButton-action .x-pressed.x-splitInner-el,
-.x-splitButton-action .x-pressing.x-splitArrow-el,
-.x-splitButton-action .x-pressing.x-splitBody-el,
-.x-splitButton-action .x-pressing.x-splitInner-el {
+.x-splitButton-action :is(.x-pressed.x-splitArrow-el, .x-pressing.x-splitArrow-el),
+.x-splitButton-action :is(.x-pressed.x-splitBody-el, .x-pressing.x-splitBody-el),
+.x-splitButton-action :is(.x-pressed.x-splitInner-el, .x-pressing.x-splitInner-el) {
     border-color: #0960a5;
     background-color: #0b76cc;
     background-image: none;
 }
 .x-splitButton-action.x-disabled .x-splitBody-el {
-    border-color: rgba(0, 0, 0, 0.12);
-    background-color: rgba(0, 0, 0, 0.12);
+    border-color: #0000001f;
+    background-color: #0000001f;
     background-image: none;
 }
 .x-splitButton-confirm {
@@ -6659,8 +6453,7 @@ div.x-trigger.x-grouped {
 .x-splitButton-confirm.x-arrow-align-right .x-splitArrow-el.x-focused {
     color: #fff;
 }
-.x-splitButton-confirm.x-arrow-align-right .x-splitArrow-el.x-pressed,
-.x-splitButton-confirm.x-arrow-align-right .x-splitArrow-el.x-pressing {
+.x-splitButton-confirm.x-arrow-align-right :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fff;
     color: var(--base-foreground-color);
     border-left: 1px solid #7cb342;
@@ -6674,17 +6467,15 @@ div.x-trigger.x-grouped {
     width: 100%;
 }
 .x-splitButton-confirm.x-arrow-align-bottom .x-splitArrow-el,
+.x-splitButton-confirm.x-arrow-align-bottom .x-splitArrow-el.x-focused,
 .x-splitButton-confirm.x-arrow-align-bottom .x-splitArrow-el.x-hovered {
     border-top: 1px solid #7cb342;
     border-top: 1px solid var(--confirm-color);
 }
 .x-splitButton-confirm.x-arrow-align-bottom .x-splitArrow-el.x-focused {
     color: #fff;
-    border-top: 1px solid #7cb342;
-    border-top: 1px solid var(--confirm-color);
 }
-.x-splitButton-confirm.x-arrow-align-bottom .x-splitArrow-el.x-pressed,
-.x-splitButton-confirm.x-arrow-align-bottom .x-splitArrow-el.x-pressing {
+.x-splitButton-confirm.x-arrow-align-bottom :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fff;
     color: var(--base-foreground-color);
     border-top: 1px solid #7cb342;
@@ -6695,24 +6486,18 @@ div.x-trigger.x-grouped {
     color: #7cb342;
     color: var(--confirm-color);
 }
-.x-splitButton-confirm .x-pressed,
-.x-splitButton-confirm .x-pressed .x-arrow-el,
-.x-splitButton-confirm .x-pressed .x-icon-el,
-.x-splitButton-confirm .x-pressing,
-.x-splitButton-confirm .x-pressing .x-arrow-el,
-.x-splitButton-confirm .x-pressing .x-icon-el {
+.x-splitButton-confirm :is(.x-pressed, .x-pressing),
+.x-splitButton-confirm :is(.x-pressed, .x-pressing) .x-arrow-el,
+.x-splitButton-confirm :is(.x-pressed, .x-pressing) .x-icon-el {
     color: #fff;
     color: var(--base-foreground-color);
 }
 .x-keyboard-mode .x-splitButton-confirm .x-focused.x-splitArrow-el,
 .x-keyboard-mode .x-splitButton-confirm .x-focused.x-splitBody-el,
 .x-keyboard-mode .x-splitButton-confirm .x-focused.x-splitInner-el,
-.x-splitButton-confirm .x-pressed.x-splitArrow-el,
-.x-splitButton-confirm .x-pressed.x-splitBody-el,
-.x-splitButton-confirm .x-pressed.x-splitInner-el,
-.x-splitButton-confirm .x-pressing.x-splitArrow-el,
-.x-splitButton-confirm .x-pressing.x-splitBody-el,
-.x-splitButton-confirm .x-pressing.x-splitInner-el {
+.x-splitButton-confirm :is(.x-pressed.x-splitArrow-el, .x-pressing.x-splitArrow-el),
+.x-splitButton-confirm :is(.x-pressed.x-splitBody-el, .x-pressing.x-splitBody-el),
+.x-splitButton-confirm :is(.x-pressed.x-splitInner-el, .x-pressing.x-splitInner-el) {
     border-color: #679537;
     background-color: #7cb342;
     background-color: var(--confirm-color);
@@ -6744,8 +6529,7 @@ div.x-trigger.x-grouped {
 .x-splitButton-decline.x-arrow-align-right .x-splitArrow-el.x-focused {
     color: #fff;
 }
-.x-splitButton-decline.x-arrow-align-right .x-splitArrow-el.x-pressed,
-.x-splitButton-decline.x-arrow-align-right .x-splitArrow-el.x-pressing {
+.x-splitButton-decline.x-arrow-align-right :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fff;
     color: var(--base-foreground-color);
     border-left: 1px solid #c62828;
@@ -6768,8 +6552,7 @@ div.x-trigger.x-grouped {
     border-top: 1px solid #c62828;
     border-top: 1px solid var(--alert-color);
 }
-.x-splitButton-decline.x-arrow-align-bottom .x-splitArrow-el.x-pressed,
-.x-splitButton-decline.x-arrow-align-bottom .x-splitArrow-el.x-pressing {
+.x-splitButton-decline.x-arrow-align-bottom :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fff;
     color: var(--base-foreground-color);
     border-top: 1px solid #c62828;
@@ -6780,24 +6563,18 @@ div.x-trigger.x-grouped {
     color: #c62828;
     color: var(--alert-color);
 }
-.x-splitButton-decline .x-pressed,
-.x-splitButton-decline .x-pressed .x-arrow-el,
-.x-splitButton-decline .x-pressed .x-icon-el,
-.x-splitButton-decline .x-pressing,
-.x-splitButton-decline .x-pressing .x-arrow-el,
-.x-splitButton-decline .x-pressing .x-icon-el {
+.x-splitButton-decline :is(.x-pressed, .x-pressing),
+.x-splitButton-decline :is(.x-pressed, .x-pressing) .x-arrow-el,
+.x-splitButton-decline :is(.x-pressed, .x-pressing) .x-icon-el {
     color: #fff;
     color: var(--base-foreground-color);
 }
 .x-keyboard-mode .x-splitButton-decline .x-focused.x-splitArrow-el,
 .x-keyboard-mode .x-splitButton-decline .x-focused.x-splitBody-el,
 .x-keyboard-mode .x-splitButton-decline .x-focused.x-splitInner-el,
-.x-splitButton-decline .x-pressed.x-splitArrow-el,
-.x-splitButton-decline .x-pressed.x-splitBody-el,
-.x-splitButton-decline .x-pressed.x-splitInner-el,
-.x-splitButton-decline .x-pressing.x-splitArrow-el,
-.x-splitButton-decline .x-pressing.x-splitBody-el,
-.x-splitButton-decline .x-pressing.x-splitInner-el {
+.x-splitButton-decline :is(.x-pressed.x-splitArrow-el, .x-pressing.x-splitArrow-el),
+.x-splitButton-decline :is(.x-pressed.x-splitBody-el, .x-pressing.x-splitBody-el),
+.x-splitButton-decline :is(.x-pressed.x-splitInner-el, .x-pressing.x-splitInner-el) {
     border-color: #a42121;
     background-color: #c62828;
     background-color: var(--alert-color);
@@ -6921,8 +6698,8 @@ div.x-trigger.x-grouped {
 }
 .x-splitButton-flat .x-splitBody-el {
     border-width: 0;
-    border-color: transparent;
-    background-color: transparent;
+    border-color: #0000;
+    background-color: initial;
     background-image: none;
 }
 .x-splitButton-flat .x-splitInner-el {
@@ -6938,8 +6715,7 @@ div.x-trigger.x-grouped {
 .x-splitButton-flat.x-arrow-align-right .x-splitArrow-el.x-hovered {
     border-left: 1px solid #fff;
 }
-.x-splitButton-flat.x-arrow-align-right .x-splitArrow-el.x-pressed,
-.x-splitButton-flat.x-arrow-align-right .x-splitArrow-el.x-pressing {
+.x-splitButton-flat.x-arrow-align-right :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fff;
     border-left: 1px solid #fff;
 }
@@ -6955,34 +6731,27 @@ div.x-trigger.x-grouped {
 .x-splitButton-flat.x-arrow-align-bottom .x-splitArrow-el.x-hovered {
     border-top: 1px solid #fff;
 }
-.x-splitButton-flat.x-arrow-align-bottom .x-splitArrow-el.x-pressed,
-.x-splitButton-flat.x-arrow-align-bottom .x-splitArrow-el.x-pressing {
+.x-splitButton-flat.x-arrow-align-bottom :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fff;
     border-top: 1px solid #fff;
 }
 .x-splitButton-flat .x-arrow-el,
 .x-splitButton-flat .x-icon-el,
-.x-splitButton-flat .x-pressed,
-.x-splitButton-flat .x-pressed .x-arrow-el,
-.x-splitButton-flat .x-pressed .x-icon-el,
-.x-splitButton-flat .x-pressing,
-.x-splitButton-flat .x-pressing .x-arrow-el,
-.x-splitButton-flat .x-pressing .x-icon-el,
+.x-splitButton-flat :is(.x-pressed, .x-pressing),
+.x-splitButton-flat :is(.x-pressed, .x-pressing) .x-arrow-el,
+.x-splitButton-flat :is(.x-pressed, .x-pressing) .x-icon-el,
 .x-splitButton-plain {
     color: #fff;
 }
 .x-splitButton-flat .x-hovered.x-splitArrow-el,
 .x-splitButton-flat .x-hovered.x-splitBody-el,
 .x-splitButton-flat .x-hovered.x-splitInner-el,
-.x-splitButton-flat .x-pressed.x-splitArrow-el,
-.x-splitButton-flat .x-pressed.x-splitBody-el,
-.x-splitButton-flat .x-pressed.x-splitInner-el,
-.x-splitButton-flat .x-pressing.x-splitArrow-el,
-.x-splitButton-flat .x-pressing.x-splitBody-el,
-.x-splitButton-flat .x-pressing.x-splitInner-el,
+.x-splitButton-flat :is(.x-pressed.x-splitArrow-el, .x-pressing.x-splitArrow-el),
+.x-splitButton-flat :is(.x-pressed.x-splitBody-el, .x-pressing.x-splitBody-el),
+.x-splitButton-flat :is(.x-pressed.x-splitInner-el, .x-pressing.x-splitInner-el),
 .x-splitButton-plain .x-splitBody-el {
-    border-color: transparent;
-    background-color: transparent;
+    border-color: #0000;
+    background-color: initial;
     background-image: none;
 }
 .x-splitButton-plain .x-splitBody-el {
@@ -7001,8 +6770,7 @@ div.x-trigger.x-grouped {
 .x-splitButton-plain.x-arrow-align-right .x-splitArrow-el.x-hovered {
     border-left: 1px solid #fff;
 }
-.x-splitButton-plain.x-arrow-align-right .x-splitArrow-el.x-pressed,
-.x-splitButton-plain.x-arrow-align-right .x-splitArrow-el.x-pressing {
+.x-splitButton-plain.x-arrow-align-right :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fff;
     border-left: 1px solid #fff;
 }
@@ -7018,36 +6786,29 @@ div.x-trigger.x-grouped {
 .x-splitButton-plain.x-arrow-align-bottom .x-splitArrow-el.x-hovered {
     border-top: 1px solid #fff;
 }
-.x-splitButton-plain.x-arrow-align-bottom .x-splitArrow-el.x-pressed,
-.x-splitButton-plain.x-arrow-align-bottom .x-splitArrow-el.x-pressing {
+.x-splitButton-plain.x-arrow-align-bottom :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fff;
     border-top: 1px solid #fff;
 }
 .x-splitButton-plain .x-arrow-el,
 .x-splitButton-plain .x-icon-el,
-.x-splitButton-plain .x-pressed,
-.x-splitButton-plain .x-pressed .x-arrow-el,
-.x-splitButton-plain .x-pressed .x-icon-el,
-.x-splitButton-plain .x-pressing,
-.x-splitButton-plain .x-pressing .x-arrow-el,
-.x-splitButton-plain .x-pressing .x-icon-el {
+.x-splitButton-plain :is(.x-pressed, .x-pressing),
+.x-splitButton-plain :is(.x-pressed, .x-pressing) .x-arrow-el,
+.x-splitButton-plain :is(.x-pressed, .x-pressing) .x-icon-el {
     color: #fff;
 }
 .x-splitButton-plain .x-hovered.x-splitArrow-el,
 .x-splitButton-plain .x-hovered.x-splitBody-el,
 .x-splitButton-plain .x-hovered.x-splitInner-el,
-.x-splitButton-plain .x-pressed.x-splitArrow-el,
-.x-splitButton-plain .x-pressed.x-splitBody-el,
-.x-splitButton-plain .x-pressed.x-splitInner-el,
-.x-splitButton-plain .x-pressing.x-splitArrow-el,
-.x-splitButton-plain .x-pressing.x-splitBody-el,
-.x-splitButton-plain .x-pressing.x-splitInner-el {
-    border-color: transparent;
-    background-color: transparent;
+.x-splitButton-plain :is(.x-pressed.x-splitArrow-el, .x-pressing.x-splitArrow-el),
+.x-splitButton-plain :is(.x-pressed.x-splitBody-el, .x-pressing.x-splitBody-el),
+.x-splitButton-plain :is(.x-pressed.x-splitInner-el, .x-pressing.x-splitInner-el) {
+    border-color: #0000;
+    background-color: initial;
     background-image: none;
 }
 .x-splitButton-raised {
-    box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.2);
+    box-shadow: 1px 2px 5px #0003;
 }
 .x-splitButton-raised .x-splitInner-el {
     padding: 14px;
@@ -7066,15 +6827,15 @@ div.x-trigger.x-grouped {
 }
 .x-splitButton-raised:before {
     content: "";
-    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 5px 10px #0000004d;
     transition: opacity 0.15s;
 }
 .x-splitButton-raised.x-disabled {
     box-shadow: none;
 }
 .x-splitButton-raised.x-disabled .x-splitBody-el {
-    border-color: rgba(0, 0, 0, 0.12);
-    background-color: rgba(0, 0, 0, 0.12);
+    border-color: #0000001f;
+    background-color: #0000001f;
     background-image: none;
 }
 .x-splitButton-segmented {
@@ -7101,8 +6862,7 @@ div.x-trigger.x-grouped {
     border-left: 1px solid #fff;
     border-left: 1px solid var(--base-foreground-color);
 }
-.x-splitButton-segmented.x-arrow-align-right .x-splitArrow-el.x-pressed,
-.x-splitButton-segmented.x-arrow-align-right .x-splitArrow-el.x-pressing {
+.x-splitButton-segmented.x-arrow-align-right :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fafafa;
     color: var(--background-color);
     border-left: 1px solid #fff;
@@ -7121,8 +6881,7 @@ div.x-trigger.x-grouped {
     border-top: 1px solid #fff;
     border-top: 1px solid var(--base-foreground-color);
 }
-.x-splitButton-segmented.x-arrow-align-bottom .x-splitArrow-el.x-pressed,
-.x-splitButton-segmented.x-arrow-align-bottom .x-splitArrow-el.x-pressing {
+.x-splitButton-segmented.x-arrow-align-bottom :is(.x-splitArrow-el.x-pressed, .x-splitArrow-el.x-pressing) {
     color: #fafafa;
     color: var(--background-color);
     border-top: 1px solid #fff;
@@ -7140,28 +6899,21 @@ div.x-trigger.x-grouped {
     background-color: #4dabf5;
     background-image: none;
 }
-.x-splitButton-segmented .x-pressed,
-.x-splitButton-segmented .x-pressed .x-arrow-el,
-.x-splitButton-segmented .x-pressed .x-icon-el,
-.x-splitButton-segmented .x-pressing,
-.x-splitButton-segmented .x-pressing .x-arrow-el,
-.x-splitButton-segmented .x-pressing .x-icon-el {
+.x-splitButton-segmented :is(.x-pressed, .x-pressing),
+.x-splitButton-segmented :is(.x-pressed, .x-pressing) .x-arrow-el,
+.x-splitButton-segmented :is(.x-pressed, .x-pressing) .x-icon-el {
     color: #fafafa;
     color: var(--background-color);
 }
-.x-splitButton-segmented .x-pressed.x-splitArrow-el,
-.x-splitButton-segmented .x-pressed.x-splitBody-el,
-.x-splitButton-segmented .x-pressed.x-splitInner-el,
-.x-splitButton-segmented .x-pressing.x-splitArrow-el,
-.x-splitButton-segmented .x-pressing.x-splitBody-el,
-.x-splitButton-segmented .x-pressing.x-splitInner-el {
+.x-splitButton-segmented :is(.x-pressed.x-splitArrow-el, .x-pressing.x-splitArrow-el),
+.x-splitButton-segmented :is(.x-pressed.x-splitBody-el, .x-pressing.x-splitBody-el),
+.x-splitButton-segmented :is(.x-pressed.x-splitInner-el, .x-pressing.x-splitInner-el) {
     border-color: #0c82df;
     background-color: #2196f3;
     background-color: var(--base-color);
     background-image: none;
 }
-.x-big .x-breadcrumbbar-items.x-button .x-icon-el:before,
-.x-big .x-breadcrumbbar-items.x-splitButton .x-icon-el:before {
+.x-big :is(.x-breadcrumbbar-items.x-button, .x-breadcrumbbar-items.x-splitButton) .x-icon-el:before {
     font-size: 16px;
 }
 .x-breadcrumbbar .x-breadcrumbbar-body-el {
@@ -7174,8 +6926,7 @@ div.x-trigger.x-grouped {
 .x-breadcrumbbar .x-breadcrumbbar-items {
     margin: 0 4px;
 }
-.x-breadcrumbbar .x-breadcrumbbar-items.x-button .x-icon-el,
-.x-breadcrumbbar .x-breadcrumbbar-items.x-splitButton .x-icon-el {
+.x-breadcrumbbar :is(.x-breadcrumbbar-items.x-button, .x-breadcrumbbar-items.x-splitButton) .x-icon-el {
     width: 18px;
 }
 .x-breadcrumbbar .x-breadcrumbbar-items.x-splitButton .x-splitInner-el {
@@ -7183,7 +6934,7 @@ div.x-trigger.x-grouped {
 }
 .x-breadcrumbbar .x-breadcrumbbar-items.x-splitButton .x-splitArrow-el {
     padding: 8px 5px;
-    border-color: transparent;
+    border-color: #0000;
     margin-left: 6px;
 }
 .x-breadcrumbbar .x-breadcrumbbar-items.x-button .x-inner-el {
@@ -7303,7 +7054,7 @@ div.x-trigger.x-grouped {
 }
 .x-chip.x-selected .x-close-el {
     color: #fff;
-    background-color: rgba(0, 0, 0, 0.2);
+    background-color: #0003;
 }
 .x-chip:hover .x-close-el {
     color: #444;
@@ -7311,7 +7062,7 @@ div.x-trigger.x-grouped {
 }
 .x-chip.x-selected:hover .x-close-el {
     color: #444;
-    background-color: hsla(0, 0%, 100%, 0.2);
+    background-color: #fff3;
 }
 .x-chip.x-closable .x-text-el {
     margin-right: 0;
@@ -7330,37 +7081,35 @@ div.x-trigger.x-grouped {
     background-color: #3892d4;
 }
 .x-keyboard-mode .x-chip.x-focused:after {
-    border-radius: 13px;
-}
-.x-big .x-keyboard-mode .x-chip.x-focused:after,
-.x-keyboard-mode .x-chip.x-focused:after {
     content: "";
     position: absolute;
-    top: 1px;
-    right: 1px;
-    bottom: 1px;
-    left: 1px;
+    inset: 1px;
     pointer-events: none;
     border: 1px solid #3892d4;
+    border-radius: 13px;
 }
 .x-big .x-keyboard-mode .x-chip.x-focused:after {
+    content: "";
+    position: absolute;
+    inset: 1px;
+    pointer-events: none;
+    border: 1px solid #3892d4;
     border-radius: 16px;
 }
 .x-keyboard-mode .x-chip.x-selected.x-focused:after {
-    border-radius: 13px;
-}
-.x-big .x-keyboard-mode .x-chip.x-selected.x-focused:after,
-.x-keyboard-mode .x-chip.x-selected.x-focused:after {
     content: "";
     position: absolute;
-    top: 1px;
-    right: 1px;
-    bottom: 1px;
-    left: 1px;
+    inset: 1px;
     pointer-events: none;
     border: 1px solid #e6e6e6;
+    border-radius: 13px;
 }
 .x-big .x-keyboard-mode .x-chip.x-selected.x-focused:after {
+    content: "";
+    position: absolute;
+    inset: 1px;
+    pointer-events: none;
+    border: 1px solid #e6e6e6;
     border-radius: 16px;
 }
 .x-selectfield .x-chipview {
@@ -7396,7 +7145,7 @@ div.x-trigger.x-grouped {
     padding: var(--content-padding);
     background-color: #fafafa;
     background-color: var(--background-color);
-    color: rgba(17, 17, 17, 0.54);
+    color: #1111118a;
     color: var(--highlight-color);
 }
 .x-dialog-boxscroller > .x-boxscroller-body > .x-body-el {
@@ -7463,7 +7212,7 @@ div.x-trigger.x-grouped {
     min-width: 300px;
 }
 .x-field > .x-label-el {
-    color: rgba(17, 17, 17, 0.54);
+    color: #1111118a;
     color: var(--highlight-color);
     padding: 7px 10px 7px 0;
     font:
@@ -7488,7 +7237,7 @@ div.x-trigger.x-grouped {
     color: var(--base-color);
 }
 .x-field.x-disabled > .x-label-el {
-    color: rgba(17, 17, 17, 0.38);
+    color: #11111161;
     color: var(--disabled-color);
 }
 .x-field.x-required > .x-label-el:after {
@@ -7568,8 +7317,7 @@ div.x-trigger.x-grouped {
 .x-field:not(.x-field-solo).x-layout-vbox-item:last-child {
     padding-bottom: 0;
 }
-.x-ripple-wrapper + .x-field.x-layout-auto-item,
-.x-ripple-wrapper + .x-field.x-layout-vbox-item {
+.x-ripple-wrapper + :is(.x-field.x-layout-auto-item, .x-field.x-layout-vbox-item) {
     margin-top: 0 !important;
 }
 .x-trigger {
@@ -7579,7 +7327,7 @@ div.x-trigger.x-grouped {
     width: 36px;
 }
 .x-trigger .x-icon-el {
-    color: rgba(17, 17, 17, 0.54);
+    color: #1111118a;
     color: var(--highlight-color);
     width: 20px;
     height: 20px;
@@ -7596,7 +7344,7 @@ div.x-trigger.x-grouped {
     font-size: 30px;
 }
 .x-trigger.x-interactive:hover .x-icon-el {
-    color: rgba(17, 17, 17, 0.38);
+    color: #11111161;
     color: var(--disabled-color);
 }
 .x-trigger.x-interactive:active .x-icon-el {
@@ -7625,7 +7373,7 @@ div.x-trigger.x-grouped {
 .x-trigger-alt .x-icon-el,
 .x-trigger-alt.x-interactive:active .x-icon-el,
 .x-trigger-alt.x-interactive:hover .x-icon-el {
-    color: hsla(0, 0%, 100%, 0.6);
+    color: #fff9;
 }
 .x-trigger-faded {
     width: 40px;
@@ -7639,7 +7387,7 @@ div.x-trigger.x-grouped {
 .x-trigger-solo .x-icon-el,
 .x-trigger-solo.x-interactive:active .x-icon-el,
 .x-trigger-solo.x-interactive:hover .x-icon-el {
-    color: rgba(0, 0, 0, 0.4);
+    color: #0006;
 }
 .x-big .x-trigger-solo,
 .x-trigger-solo {
@@ -7655,7 +7403,7 @@ div.x-trigger.x-grouped {
     width: 200px;
 }
 .x-textfield .x-input-wrap-el {
-    background-color: transparent;
+    background-color: initial;
     color: #111;
     color: var(--color);
 }
@@ -7672,15 +7420,15 @@ div.x-trigger.x-grouped {
     line-height: 20px;
 }
 .x-textfield .x-input-el::-webkit-input-placeholder {
-    color: rgba(17, 17, 17, 0.38);
+    color: #11111161;
     color: var(--disabled-color);
 }
 .x-textfield .x-input-el::-moz-placeholder {
-    color: rgba(17, 17, 17, 0.38);
+    color: #11111161;
     color: var(--disabled-color);
 }
 .x-textfield .x-input-el:-ms-input-placeholder {
-    color: rgba(17, 17, 17, 0.38);
+    color: #11111161;
     color: var(--disabled-color);
 }
 .x-textfield .x-underline-el {
@@ -7709,7 +7457,7 @@ div.x-trigger.x-grouped {
     border-color: var(--alert-color);
 }
 .x-textfield.x-disabled .x-input-wrap-el {
-    color: rgba(17, 17, 17, 0.38);
+    color: #11111161;
     color: var(--disabled-color);
 }
 .x-textfield-celleditor .x-input-el {
@@ -7734,23 +7482,23 @@ div.x-trigger.x-grouped {
 }
 .x-textfield-alt .x-input-wrap-el {
     border-width: 0;
-    background-color: hsla(0, 0%, 100%, 0.2);
-    color: hsla(0, 0%, 100%, 0.6);
+    background-color: #fff3;
+    color: #fff9;
 }
-.x-textfield-alt .x-input-el {
-    padding: 7px 7px 7px 0;
-}
-.x-big .x-textfield-alt .x-input-el {
+.x-big .x-textfield-alt .x-input-el,
+.x-big .x-textfield-faded .x-input-el,
+.x-textfield-alt .x-input-el,
+.x-textfield-faded .x-input-el {
     padding: 7px 7px 7px 0;
 }
 .x-textfield-alt .x-input-el::-webkit-input-placeholder {
-    color: hsla(0, 0%, 100%, 0.6);
+    color: #fff9;
 }
 .x-textfield-alt .x-input-el::-moz-placeholder {
-    color: hsla(0, 0%, 100%, 0.6);
+    color: #fff9;
 }
 .x-textfield-alt .x-input-el:-ms-input-placeholder {
-    color: hsla(0, 0%, 100%, 0.6);
+    color: #fff9;
 }
 .x-textfield-alt .x-underline-el,
 .x-textfield-alt.x-focused .x-underline-el:before,
@@ -7764,8 +7512,8 @@ div.x-trigger.x-grouped {
     height: 0;
 }
 .x-textfield-alt.x-focused .x-input-wrap-el {
-    background-color: hsla(0, 0%, 100%, 0.15);
-    color: hsla(0, 0%, 100%, 0.6);
+    background-color: #ffffff26;
+    color: #fff9;
 }
 .x-textfield-alt.x-focused .x-input-el::-webkit-input-placeholder {
     color: #fff;
@@ -7778,27 +7526,21 @@ div.x-trigger.x-grouped {
 }
 .x-textfield-faded .x-input-wrap-el {
     border-width: 0;
-    background-color: rgba(0, 0, 0, 0.1);
-    color: rgba(0, 0, 0, 0.4);
-}
-.x-textfield-faded .x-input-el {
-    padding: 7px 7px 7px 0;
-}
-.x-big .x-textfield-faded .x-input-el {
-    padding: 7px 7px 7px 0;
+    background-color: #0000001a;
+    color: #0006;
 }
 .x-textfield-faded .x-input-el::-webkit-input-placeholder {
-    color: rgba(0, 0, 0, 0.4);
+    color: #0006;
 }
 .x-textfield-faded .x-input-el::-moz-placeholder {
-    color: rgba(0, 0, 0, 0.4);
+    color: #0006;
 }
 .x-textfield-faded .x-input-el:-ms-input-placeholder {
-    color: rgba(0, 0, 0, 0.4);
+    color: #0006;
 }
 .x-textfield-faded.x-focused .x-input-wrap-el {
-    background-color: rgba(0, 0, 0, 0.15);
-    color: rgba(0, 0, 0, 0.4);
+    background-color: #00000026;
+    color: #0006;
 }
 .x-textfield-faded.x-focused .x-input-el::-webkit-input-placeholder {
     color: #333;
@@ -7812,25 +7554,23 @@ div.x-trigger.x-grouped {
 .x-textfield-solo .x-input-wrap-el {
     border-width: 0;
     background-color: #fff;
-    color: rgba(0, 0, 0, 0.4);
+    color: #0006;
 }
+.x-big .x-textfield-solo .x-input-el,
 .x-textfield-solo .x-input-el {
     padding: 10px 10px 10px 0;
 }
-.x-big .x-textfield-solo .x-input-el {
-    padding: 10px 10px 10px 0;
-}
 .x-textfield-solo .x-input-el::-webkit-input-placeholder {
-    color: rgba(0, 0, 0, 0.4);
+    color: #0006;
 }
 .x-textfield-solo .x-input-el::-moz-placeholder {
-    color: rgba(0, 0, 0, 0.4);
+    color: #0006;
 }
 .x-textfield-solo .x-input-el:-ms-input-placeholder {
-    color: rgba(0, 0, 0, 0.4);
+    color: #0006;
 }
 .x-textfield-solo.x-focused .x-input-wrap-el {
-    color: rgba(0, 0, 0, 0.4);
+    color: #0006;
 }
 .x-textareafield .x-body-wrap-el {
     height: 74px;
@@ -7927,8 +7667,8 @@ div.x-trigger.x-grouped {
     color: #fff;
     color: var(--base-foreground-color);
     box-shadow:
-        2px 2px 5px rgba(0, 0, 0, 0.12),
-        2px 2px 5px rgba(0, 0, 0, 0.08);
+        2px 2px 5px #0000001f,
+        2px 2px 5px #00000014;
 }
 .x-big .x-titlebar {
     font-size: 20px;
@@ -7969,14 +7709,14 @@ div.x-trigger.x-grouped {
 .x-toast {
     margin: 0;
     -webkit-box-shadow:
-        2px 2px 5px rgba(0, 0, 0, 0.12),
-        2px 2px 5px rgba(0, 0, 0, 0.08);
+        2px 2px 5px #0000001f,
+        2px 2px 5px #00000014;
     -moz-box-shadow:
-        2px 2px 5px rgba(0, 0, 0, 0.12),
-        2px 2px 5px rgba(0, 0, 0, 0.08);
+        2px 2px 5px #0000001f,
+        2px 2px 5px #00000014;
     box-shadow:
-        2px 2px 5px rgba(0, 0, 0, 0.12),
-        2px 2px 5px rgba(0, 0, 0, 0.08);
+        2px 2px 5px #0000001f,
+        2px 2px 5px #00000014;
 }
 .x-toast .x-toast-body-el {
     color: #fff;
@@ -7995,7 +7735,7 @@ div.x-trigger.x-grouped {
     padding: 8px;
 }
 .x-emptytext {
-    color: rgba(17, 17, 17, 0.54);
+    color: #1111118a;
     color: var(--highlight-color);
     font:
         400 14px/1.25 Roboto,
@@ -8041,10 +7781,7 @@ div.x-trigger.x-grouped {
 .x-keyboard-mode .x-itemheader.x-focused:after {
     content: "";
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     pointer-events: none;
     border: 1px solid #2196f3;
     border: 1px solid var(--base-color);
@@ -8090,10 +7827,10 @@ div.x-trigger.x-grouped {
     line-height: 20px;
 }
 .x-itemheader.x-pinned {
-    box-shadow: 0 8px 6px -6px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 8px 6px -6px #0003;
 }
 .x-itemheader.x-pinned-bottom {
-    box-shadow: 0 -6px 6px -4px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 -6px 6px -4px #0003;
 }
 .x-itemheader-body-el {
     padding: 12px;
@@ -8147,10 +7884,10 @@ div.x-trigger.x-grouped {
     color: var(--color);
 }
 .x-listitem.x-pinned {
-    box-shadow: 0 8px 6px -6px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 8px 6px -6px #0003;
 }
 .x-listitem.x-pinned-bottom {
-    box-shadow: 0 -6px 6px -4px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 -6px 6px -4px #0003;
 }
 .x-big .x-listitem {
     font-size: 14px;
@@ -8159,10 +7896,7 @@ div.x-trigger.x-grouped {
 .x-keyboard-mode .x-listitem.x-focused:after {
     content: "";
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     pointer-events: none;
     border: 1px solid #2196f3;
     border: 1px solid var(--base-color);
@@ -8192,7 +7926,7 @@ div.x-trigger.x-grouped {
 }
 .x-indexbar .x-body-el,
 .x-indexbar .x-body-el.x-pressed {
-    background-color: transparent;
+    background-color: initial;
 }
 .x-big .x-indexbar .x-body-el {
     font-size: 12px;
@@ -8220,9 +7954,8 @@ div.x-trigger.x-grouped {
     width: 100%;
     padding: 0 7px;
 }
-.x-list.x-indexed-vertical.x-indexed-no-autohide.x-indexed .x-itemheader-body-el > :last-child,
-.x-list.x-indexed-vertical.x-indexed-no-autohide.x-indexed .x-listitem-inner-el > :last-child,
-.x-list.x-indexed-vertical.x-indexed-no-autohide.x-indexed .x-listswiperitem-body-el {
+.x-list.x-indexed-vertical.x-indexed-no-autohide.x-indexed .x-listswiperitem-body-el,
+.x-list.x-indexed-vertical.x-indexed-no-autohide.x-indexed :is(.x-itemheader-body-el, .x-listitem-inner-el) > :last-child {
     margin-right: 22px;
 }
 .x-list.x-indexed-vertical.x-indexed-no-autohide.x-indexed .x-listitem-tool-dock > .x-listitem-inner-el > :last-child {
@@ -8272,7 +8005,7 @@ div.x-trigger.x-grouped {
     right: -7px;
 }
 .x-listswiper-shadow {
-    box-shadow: 0 0 7px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 7px #00000080;
 }
 .x-listswiperstepper {
     font:
@@ -8341,8 +8074,8 @@ div.x-trigger.x-grouped {
 }
 .x-button-listswiperstepper-trigger .x-inner-el {
     border-width: 0;
-    border-color: transparent;
-    background-color: transparent;
+    border-color: #0000;
+    background-color: initial;
     background-image: none;
 }
 .x-button-listswiperstepper-trigger.x-has-text .x-inner-el {
@@ -8380,24 +8113,20 @@ div.x-trigger.x-grouped {
 }
 .x-button-listswiperstepper-trigger .x-arrow-el,
 .x-button-listswiperstepper-trigger.x-pressed,
-.x-button-listswiperstepper-trigger.x-pressed .x-arrow-el,
-.x-button-listswiperstepper-trigger.x-pressed .x-icon-el,
 .x-button-listswiperstepper-trigger.x-pressing,
-.x-button-listswiperstepper-trigger.x-pressing .x-arrow-el,
-.x-button-listswiperstepper-trigger.x-pressing .x-icon-el {
+:is(.x-button-listswiperstepper-trigger.x-pressed, .x-button-listswiperstepper-trigger.x-pressing) .x-arrow-el,
+:is(.x-button-listswiperstepper-trigger.x-pressed, .x-button-listswiperstepper-trigger.x-pressing) .x-icon-el {
     color: #fff;
 }
 .x-button-listswiperstepper-trigger.x-hovered .x-inner-el {
-    border-color: transparent;
-    background-color: transparent;
+    border-color: #0000;
+    background-color: initial;
     background-image: none;
 }
-.x-button-listswiperstepper-trigger.x-pressed .x-inner-el,
-.x-button-listswiperstepper-trigger.x-pressing .x-inner-el,
-.x-keyboard-mode .x-button-listswiperstepper-trigger.x-pressed .x-inner-el,
-.x-keyboard-mode .x-button-listswiperstepper-trigger.x-pressing .x-inner-el {
-    border-color: rgba(0, 0, 0, 0.2);
-    background-color: rgba(0, 0, 0, 0.2);
+.x-keyboard-mode :is(.x-button-listswiperstepper-trigger.x-pressed, .x-button-listswiperstepper-trigger.x-pressing) .x-inner-el,
+:is(.x-button-listswiperstepper-trigger.x-pressed, .x-button-listswiperstepper-trigger.x-pressing) .x-inner-el {
+    border-color: #0003;
+    background-color: #0003;
     background-image: none;
 }
 .x-listswiperstepper-action.x-active {
@@ -8560,6 +8289,10 @@ div.x-trigger.x-grouped {
     color: #111;
     color: var(--color);
 }
+.x-keyboard-mode .x-tooltiptool.x-focused {
+    outline-color: #2196f3;
+    outline-color: var(--base-color);
+}
 .x-big .x-listpaging,
 .x-listpaging {
     padding: 13px 0;
@@ -8589,7 +8322,7 @@ div.x-trigger.x-grouped {
     min-height: 64px;
 }
 .x-pullrefreshbar.x-pullrefresh-overlay {
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 2px 4px #0003;
 }
 .x-pullrefreshbar .x-pullrefreshbar-loading-wrap {
     background-color: #fafafa;
@@ -8641,15 +8374,14 @@ div.x-trigger.x-grouped {
     border-radius: 50%;
 }
 .x-pullrefreshspinner .x-pullrefreshspinner-arrow-main {
-    border-color: #2196f3 #2196f3 transparent;
-    border-color: var(--base-color) var(--base-color) transparent;
+    border-color: #2196f3 #2196f3 #0000;
+    border-color: var(--base-color) var(--base-color) #0000;
 }
 .x-pullrefreshspinner .x-pullrefreshspinner-arrow-main:before {
-    border-color: #2196f3 transparent transparent transparent;
-    border-color: var(--base-color) transparent transparent transparent;
+    border-color: #2196f3 #0000 #0000 #0000;
+    border-color: var(--base-color) #0000 #0000 #0000;
 }
-.x-pullrefreshspinner .x-pullrefreshspinner-spinner-main .x-pullrefreshspinner-spinner-left .x-pullrefreshspinner-half-circle,
-.x-pullrefreshspinner .x-pullrefreshspinner-spinner-main .x-pullrefreshspinner-spinner-right .x-pullrefreshspinner-half-circle {
+.x-pullrefreshspinner .x-pullrefreshspinner-spinner-main :is(.x-pullrefreshspinner-spinner-left, .x-pullrefreshspinner-spinner-right) .x-pullrefreshspinner-half-circle {
     border-top-color: #2196f3;
     border-top-color: var(--base-color);
 }
@@ -8663,7 +8395,7 @@ div.x-trigger.x-grouped {
 }
 .x-checkboxfield .x-icon-el {
     font-family: Material Icons;
-    color: rgba(17, 17, 17, 0.54);
+    color: #1111118a;
     color: var(--highlight-color);
     width: 18px;
     height: 18px;
@@ -8692,11 +8424,11 @@ div.x-trigger.x-grouped {
     color: var(--base-color);
 }
 .x-checkboxfield.x-disabled .x-icon-el {
-    color: rgba(17, 17, 17, 0.38);
+    color: #11111161;
     color: var(--disabled-color);
 }
 .x-checkboxfield .x-box-label-el {
-    color: rgba(17, 17, 17, 0.54);
+    color: #1111118a;
     color: var(--highlight-color);
     padding: 7px 0 7px 5px;
     font:
@@ -8715,7 +8447,7 @@ div.x-trigger.x-grouped {
     padding: 12px 8px 12px 0;
 }
 .x-picker .x-dataview {
-    background: transparent;
+    background: #0000;
 }
 .x-picker-body-el {
     background-color: #fafafa;
@@ -8789,10 +8521,10 @@ div.x-trigger.x-grouped {
     font-size: 18px;
 }
 .x-listitem-yearpicker.x-hovered {
-    background-color: transparent;
+    background-color: initial;
 }
 .x-show-selection > .x-listitem-yearpicker.x-selected {
-    background-color: transparent;
+    background-color: initial;
     color: #2196f3;
     color: var(--base-color);
 }
@@ -8861,7 +8593,7 @@ div.x-trigger.x-grouped {
     border-radius: 100%;
 }
 .x-datepanel .x-dateview thead .x-cell {
-    background-color: transparent;
+    background-color: initial;
 }
 .x-datepanel .x-dateview thead .x-cell .x-inner {
     height: 40px;
@@ -8892,10 +8624,7 @@ div.x-trigger.x-grouped {
 .x-datepanel .x-dateview tbody .x-cell:not(.x-hide-focus):focus .x-inner:after {
     content: "";
     position: absolute;
-    top: 5px;
-    right: 5px;
-    bottom: 5px;
-    left: 5px;
+    inset: 5px;
     pointer-events: none;
     border: 1px solid #05365c;
     border-radius: 100%;
@@ -8903,20 +8632,14 @@ div.x-trigger.x-grouped {
 .x-big .x-datepanel .x-dateview tbody .x-cell:not(.x-hide-focus):focus .x-inner:after {
     content: "";
     position: absolute;
-    top: 1px;
-    right: 1px;
-    bottom: 1px;
-    left: 1px;
+    inset: 1px;
     pointer-events: none;
     border: 1px solid #05365c;
 }
 .x-datepanel .x-dateview tbody .x-cell.x-selected:not(.x-hide-focus):focus .x-inner:after {
     content: "";
     position: absolute;
-    top: 5px;
-    right: 5px;
-    bottom: 5px;
-    left: 5px;
+    inset: 5px;
     pointer-events: none;
     border: 1px solid #fff;
     border-radius: 100%;
@@ -8924,15 +8647,12 @@ div.x-trigger.x-grouped {
 .x-big .x-datepanel .x-dateview tbody .x-cell.x-selected:not(.x-hide-focus):focus .x-inner:after {
     content: "";
     position: absolute;
-    top: 1px;
-    right: 1px;
-    bottom: 1px;
-    left: 1px;
+    inset: 1px;
     pointer-events: none;
     border: 1px solid #fff;
 }
 .x-displayfield .x-body-el {
-    border-color: transparent;
+    border-color: #0000;
 }
 .x-displayfield .x-input-el {
     font:
@@ -8976,7 +8696,7 @@ div.x-trigger.x-grouped {
 }
 .x-radiofield .x-box-label-el,
 .x-sliderfield .x-box-label-el {
-    color: rgba(17, 17, 17, 0.54);
+    color: #1111118a;
     color: var(--highlight-color);
 }
 .x-searchtrigger .x-icon-el:before {
@@ -9065,7 +8785,7 @@ div.x-trigger.x-grouped {
     border-radius: 1px;
 }
 .x-slider.x-disabled .x-fill-el {
-    background-color: transparent;
+    background-color: initial;
 }
 .x-slider.x-slider-vertical .x-fill-el {
     width: 2px;
@@ -9185,14 +8905,12 @@ div.x-trigger.x-grouped {
     font-size: 68px;
     line-height: normal;
 }
-.x-analogtimeheader .x-meridiem-el,
-.x-analogtimeheader .x-time-el {
+.x-analogtimeheader :is(.x-meridiem-el, .x-time-el) {
     user-select: none;
     cursor: pointer;
     opacity: 0.7;
 }
-.x-analogtimeheader .x-meridiem-el.active,
-.x-analogtimeheader .x-time-el.active {
+.x-analogtimeheader :is(.x-meridiem-el.active, .x-time-el.active) {
     opacity: 1;
 }
 .x-analogtimeheader .x-time-el.x-minute-el {
@@ -9371,10 +9089,8 @@ div.x-trigger.x-grouped {
 .x-big .x-toggleslider {
     width: 45px;
 }
-.x-big .x-toggleslider .x-fill-el,
-.x-big .x-toggleslider .x-track-el,
-.x-toggleslider .x-fill-el,
-.x-toggleslider .x-track-el {
+.x-big .x-toggleslider :is(.x-fill-el, .x-track-el),
+.x-toggleslider :is(.x-fill-el, .x-track-el) {
     border-radius: 8px;
 }
 .x-toggleslider .x-fill-el {
@@ -9404,7 +9120,7 @@ div.x-trigger.x-grouped {
     border-radius: 0;
 }
 .x-form-fieldset .x-field {
-    background: transparent;
+    background: #0000;
 }
 .x-form-fieldset-title {
     font:
@@ -9420,7 +9136,7 @@ div.x-trigger.x-grouped {
         sans-serif;
 }
 .x-form-fieldset-instructions {
-    color: rgba(17, 17, 17, 0.54);
+    color: #1111118a;
     color: var(--highlight-color);
     text-align: left;
 }
@@ -9504,10 +9220,7 @@ div.x-trigger.x-grouped {
 .x-keyboard-mode .x-gridcell.x-focused:after {
     content: "";
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     pointer-events: none;
     border: 1px solid #2196f3;
     border: 1px solid var(--base-color);
@@ -9530,8 +9243,7 @@ div.x-trigger.x-grouped {
 .x-roweditorcell {
     padding: 12px;
 }
-.x-big .x-gridcell-body-el,
-.x-big .x-roweditorcell {
+.x-big :is(.x-gridcell-body-el, .x-roweditorcell) {
     padding: 14px 12px;
 }
 .x-big .x-gridcell-tool-dock,
@@ -9635,10 +9347,7 @@ div.x-trigger.x-grouped {
 .x-keyboard-mode .x-menucheckitem.x-focused .x-body-el:after {
     content: "";
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     pointer-events: none;
     border: 1px solid #2196f3;
     border: 1px solid var(--base-color);
@@ -9816,10 +9525,7 @@ div.x-trigger.x-grouped {
 .x-keyboard-mode .x-menuradioitem.x-focused .x-body-el:after {
     content: "";
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     pointer-events: none;
     border: 1px solid #2196f3;
     border: 1px solid var(--base-color);
@@ -9850,7 +9556,7 @@ div.x-trigger.x-grouped {
     padding: 14px 0;
 }
 .x-checkcell .x-checkbox-el {
-    color: rgba(17, 17, 17, 0.54);
+    color: #1111118a;
     color: var(--highlight-color);
     width: 18px;
     height: 18px;
@@ -9876,7 +9582,7 @@ div.x-trigger.x-grouped {
     content: "check_box";
 }
 .x-checkcell.x-disabled .x-checkbox-el {
-    color: rgba(17, 17, 17, 0.38);
+    color: #11111161;
     color: var(--disabled-color);
 }
 .x-checkcell .x-checkbox-el:focus {
@@ -9884,7 +9590,7 @@ div.x-trigger.x-grouped {
     color: var(--base-color);
 }
 .x-checkcolumn .x-checkbox-el {
-    color: rgba(17, 17, 17, 0.54);
+    color: #1111118a;
     color: var(--highlight-color);
     width: 18px;
     height: 18px;
@@ -9908,7 +9614,7 @@ div.x-trigger.x-grouped {
     content: "check_box";
 }
 .x-checkcolumn.x-disabled .x-checkbox-el {
-    color: rgba(17, 17, 17, 0.38);
+    color: #11111161;
     color: var(--disabled-color);
 }
 .x-checkcolumn .x-checkbox-el:focus {
@@ -10095,7 +9801,7 @@ div.x-trigger.x-grouped {
     z-index: 10;
     pointer-events: none;
     width: 1px;
-    border-color: transparent;
+    border-color: #0000;
     border-style: solid;
     border-width: 0;
     opacity: 1;
@@ -10132,26 +9838,21 @@ div.x-trigger.x-grouped {
     background-color: #fafafa;
     background-color: var(--background-color);
 }
-.x-css-locked-grid .x-gridrow.x-odd .x-cells-el,
-.x-css-locked-grid .x-gridrow.x-odd .x-gridcell {
+.x-css-locked-grid .x-gridrow.x-odd :is(.x-cells-el, .x-gridcell) {
     background-color: #f5f5f5;
 }
-.x-css-locked-grid .x-gridrow.x-hovered .x-cells-el,
-.x-css-locked-grid .x-gridrow.x-hovered .x-gridcell,
 .x-css-locked-grid .x-gridrow.x-hovered .x-gridcell.x-locked,
-.x-css-locked-grid .x-gridrow.x-odd.x-hovered .x-cells-el,
-.x-css-locked-grid .x-gridrow.x-odd.x-hovered .x-gridcell,
-.x-css-locked-grid .x-gridrow.x-odd.x-hovered .x-gridcell.x-locked {
+.x-css-locked-grid .x-gridrow.x-hovered :is(.x-cells-el, .x-gridcell),
+.x-css-locked-grid .x-gridrow.x-odd.x-hovered .x-gridcell.x-locked,
+.x-css-locked-grid .x-gridrow.x-odd.x-hovered :is(.x-cells-el, .x-gridcell) {
     background-color: #eee;
     background-color: var(--hovered-background-color);
     box-shadow: none;
 }
-.x-css-locked-grid .x-gridrow.x-odd.x-selected .x-cells-el,
-.x-css-locked-grid .x-gridrow.x-odd.x-selected .x-gridcell,
 .x-css-locked-grid .x-gridrow.x-odd.x-selected .x-gridcell.x-locked,
-.x-css-locked-grid .x-gridrow.x-selected .x-cells-el,
-.x-css-locked-grid .x-gridrow.x-selected .x-gridcell,
+.x-css-locked-grid .x-gridrow.x-odd.x-selected :is(.x-cells-el, .x-gridcell),
 .x-css-locked-grid .x-gridrow.x-selected .x-gridcell.x-locked,
+.x-css-locked-grid .x-gridrow.x-selected :is(.x-cells-el, .x-gridcell),
 .x-css-locked-grid .x-hovered.x-pressed .x-gridcell {
     background-color: #e0e0e0;
     background-color: var(--selected-background-color);
@@ -10196,11 +9897,7 @@ div.x-trigger.x-grouped {
     width: 16px;
     height: 16px;
 }
-.x-big .x-column-options-folder,
-.x-big .x-column-options-groupindicator,
-.x-big .x-column-options-leaf,
-.x-big .x-column-options-sortablehandle,
-.x-big .x-column-options-visibleindicator {
+.x-big :is(.x-column-options-folder, .x-column-options-groupindicator, .x-column-options-leaf, .x-column-options-sortablehandle, .x-column-options-visibleindicator) {
     width: 24px;
     height: 24px;
 }
@@ -10247,10 +9944,7 @@ div.x-trigger.x-grouped {
 .x-column-options-leaf:before {
     content: "description";
 }
-.x-column-options-hidden .x-column-options-folder.x-icon-el,
-.x-column-options-hidden .x-column-options-leaf.x-icon-el,
-.x-column-options-hidden .x-column-options-text.x-icon-el,
-.x-column-options-hidden .x-column-options-visibleindicator.x-icon-el {
+.x-column-options-hidden :is(.x-column-options-folder.x-icon-el, .x-column-options-leaf.x-icon-el, .x-column-options-text.x-icon-el, .x-column-options-visibleindicator.x-icon-el) {
     color: #b0b0b0;
 }
 .x-column-options-grouped .x-column-options-groupindicator.x-icon-el {
@@ -10258,7 +9952,8 @@ div.x-trigger.x-grouped {
     color: var(--base-color);
 }
 .x-grid-filterbar .x-textfield .x-input-wrap-el,
-.x-panel-roweditor-boxscroller > .x-boxscroller-body > .x-body-el {
+.x-panel-roweditor-boxscroller > .x-boxscroller-body > .x-body-el,
+.x-panel-roweditor-buttons-boxscroller > .x-boxscroller-body > .x-body-el {
     border: 0;
 }
 .x-panel-roweditor,
@@ -10359,9 +10054,6 @@ div.x-trigger.x-grouped {
 .x-panel-roweditor-buttons-body-el {
     padding: 4px 4px 4px 0;
 }
-.x-panel-roweditor-buttons-boxscroller > .x-boxscroller-body > .x-body-el {
-    border: 0;
-}
 .x-panel-roweditor-buttons-outer-border-bl,
 .x-panel-roweditor-buttons-outer-border-l,
 .x-panel-roweditor-buttons-outer-border-rbl,
@@ -10427,16 +10119,16 @@ div.x-trigger.x-grouped {
     border-top-color: var(--header-background-color);
 }
 .x-roweditor.x-roweditor-button-ct-above .x-roweditor-button-ct {
-    box-shadow: 0 -6px 6px -4px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 -6px 6px -4px #0003;
 }
 .x-roweditor.x-roweditor-button-ct-below .x-roweditor-button-ct {
-    box-shadow: 0 8px 6px -6px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 8px 6px -6px #0003;
 }
 .x-roweditor.x-roweditor-button-ct-above {
-    box-shadow: 0 -6px 6px -4px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 -6px 6px -4px #0003;
 }
 .x-roweditor.x-roweditor-button-ct-below {
-    box-shadow: 0 8px 6px -6px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 8px 6px -6px #0003;
 }
 .x-roweditor .x-roweditor-inner-el {
     padding: 0;
@@ -10458,12 +10150,7 @@ div.x-trigger.x-grouped {
 .x-panelresizer.x-southwest.x-handle {
     height: 10px;
 }
-.x-big .x-panelresizer.x-north.x-handle,
-.x-big .x-panelresizer.x-northeast.x-handle,
-.x-big .x-panelresizer.x-northwest.x-handle,
-.x-big .x-panelresizer.x-south.x-handle,
-.x-big .x-panelresizer.x-southeast.x-handle,
-.x-big .x-panelresizer.x-southwest.x-handle {
+.x-big :is(.x-panelresizer.x-north.x-handle, .x-panelresizer.x-northeast.x-handle, .x-panelresizer.x-northwest.x-handle, .x-panelresizer.x-south.x-handle, .x-panelresizer.x-southeast.x-handle, .x-panelresizer.x-southwest.x-handle) {
     height: 15px;
 }
 .x-panelresizer.x-north.x-splitter,
@@ -10474,12 +10161,7 @@ div.x-trigger.x-grouped {
 .x-panelresizer.x-southwest.x-splitter {
     height: 10px;
 }
-.x-big .x-panelresizer.x-north.x-splitter,
-.x-big .x-panelresizer.x-northeast.x-splitter,
-.x-big .x-panelresizer.x-northwest.x-splitter,
-.x-big .x-panelresizer.x-south.x-splitter,
-.x-big .x-panelresizer.x-southeast.x-splitter,
-.x-big .x-panelresizer.x-southwest.x-splitter {
+.x-big :is(.x-panelresizer.x-north.x-splitter, .x-panelresizer.x-northeast.x-splitter, .x-panelresizer.x-northwest.x-splitter, .x-panelresizer.x-south.x-splitter, .x-panelresizer.x-southeast.x-splitter, .x-panelresizer.x-southwest.x-splitter) {
     height: 15px;
 }
 .x-panelresizer.x-east.x-handle,
@@ -10490,12 +10172,7 @@ div.x-trigger.x-grouped {
 .x-panelresizer.x-west.x-handle {
     width: 10px;
 }
-.x-big .x-panelresizer.x-east.x-handle,
-.x-big .x-panelresizer.x-northeast.x-handle,
-.x-big .x-panelresizer.x-northwest.x-handle,
-.x-big .x-panelresizer.x-southeast.x-handle,
-.x-big .x-panelresizer.x-southwest.x-handle,
-.x-big .x-panelresizer.x-west.x-handle {
+.x-big :is(.x-panelresizer.x-east.x-handle, .x-panelresizer.x-northeast.x-handle, .x-panelresizer.x-northwest.x-handle, .x-panelresizer.x-southeast.x-handle, .x-panelresizer.x-southwest.x-handle, .x-panelresizer.x-west.x-handle) {
     width: 15px;
 }
 .x-panelresizer.x-east.x-splitter,
@@ -10506,16 +10183,11 @@ div.x-trigger.x-grouped {
 .x-panelresizer.x-west.x-splitter {
     width: 10px;
 }
-.x-big .x-panelresizer.x-east.x-splitter,
-.x-big .x-panelresizer.x-northeast.x-splitter,
-.x-big .x-panelresizer.x-northwest.x-splitter,
-.x-big .x-panelresizer.x-southeast.x-splitter,
-.x-big .x-panelresizer.x-southwest.x-splitter,
-.x-big .x-panelresizer.x-west.x-splitter {
+.x-big :is(.x-panelresizer.x-east.x-splitter, .x-panelresizer.x-northeast.x-splitter, .x-panelresizer.x-northwest.x-splitter, .x-panelresizer.x-southeast.x-splitter, .x-panelresizer.x-southwest.x-splitter, .x-panelresizer.x-west.x-splitter) {
     width: 15px;
 }
 .x-panelresizer.x-handle {
-    background-color: transparent;
+    background-color: initial;
 }
 .x-panelresizer.x-splitter {
     background-color: #e1e1e1;
@@ -10599,7 +10271,7 @@ div.x-trigger.x-grouped {
     min-width: 8px;
 }
 .x-tab {
-    color: hsla(0, 0%, 100%, 0.7);
+    color: #ffffffb3;
     font:
         600 14px/16px Roboto,
         sans-serif;
@@ -10629,7 +10301,7 @@ div.x-trigger.x-grouped {
     padding: 20px 4px;
 }
 .x-tab .x-icon-el {
-    color: hsla(0, 0%, 100%, 0.7);
+    color: #ffffffb3;
     width: 16px;
     height: 16px;
 }
@@ -10664,7 +10336,7 @@ div.x-trigger.x-grouped {
     margin-top: 8px;
 }
 .x-tab .x-arrow-el {
-    color: hsla(0, 0%, 100%, 0.7);
+    color: #ffffffb3;
     width: 16px;
     height: 16px;
 }
@@ -10693,7 +10365,7 @@ div.x-trigger.x-grouped {
 .x-tab .x-badge-el {
     color: #222;
     color: var(--accent-foreground-color);
-    border-color: transparent;
+    border-color: #0000;
     border-radius: 32px;
     min-width: 24px;
     top: 2px;
@@ -10714,7 +10386,6 @@ div.x-trigger.x-grouped {
 .x-keyboard-mode .x-tab.x-focused,
 .x-keyboard-mode .x-tab.x-focused .x-arrow-el,
 .x-keyboard-mode .x-tab.x-focused .x-icon-el,
-.x-tab .x-close-icon-el,
 .x-tab.x-disabled,
 .x-tab.x-disabled .x-arrow-el,
 .x-tab.x-disabled .x-icon-el,
@@ -10722,20 +10393,16 @@ div.x-trigger.x-grouped {
 .x-tab.x-hovered .x-arrow-el,
 .x-tab.x-hovered .x-icon-el,
 .x-tab.x-pressed,
-.x-tab.x-pressed .x-arrow-el,
-.x-tab.x-pressed .x-icon-el,
 .x-tab.x-pressing,
-.x-tab.x-pressing .x-arrow-el,
-.x-tab.x-pressing .x-icon-el {
-    color: hsla(0, 0%, 100%, 0.7);
+:is(.x-tab.x-pressed, .x-tab.x-pressing) .x-arrow-el,
+:is(.x-tab.x-pressed, .x-tab.x-pressing) .x-icon-el {
+    color: #ffffffb3;
 }
 .x-keyboard-mode .x-tab.x-focused .x-inner-el,
-.x-keyboard-mode .x-tab.x-pressed .x-inner-el,
-.x-keyboard-mode .x-tab.x-pressing .x-inner-el,
+.x-keyboard-mode :is(.x-tab.x-pressed, .x-tab.x-pressing) .x-inner-el,
 .x-tab.x-active .x-inner-el,
 .x-tab.x-hovered .x-inner-el,
-.x-tab.x-pressed .x-inner-el,
-.x-tab.x-pressing .x-inner-el {
+:is(.x-tab.x-pressed, .x-tab.x-pressing) .x-inner-el {
     background-color: #2196f3;
     background-color: var(--base-color);
     background-image: none;
@@ -10751,6 +10418,7 @@ div.x-trigger.x-grouped {
 .x-tab .x-close-icon-el {
     border-radius: 3px;
     margin: 7px;
+    color: #ffffffb3;
     width: 12px;
     height: 12px;
 }
@@ -10793,12 +10461,10 @@ div.x-trigger.x-grouped {
 .x-tab.x-tab-position-right.x-active .x-active-indicator-el {
     width: 4px;
 }
-.x-tab.x-has-text.x-tab-rotate-left .x-inner-el,
-.x-tab.x-has-text.x-tab-rotate-right .x-inner-el {
+:is(.x-tab.x-has-text.x-tab-rotate-left, .x-tab.x-has-text.x-tab-rotate-right) .x-inner-el {
     padding: 8px 16px;
 }
-.x-tab.x-has-text.x-tab-rotate-left .x-text-el,
-.x-tab.x-has-text.x-tab-rotate-right .x-text-el {
+:is(.x-tab.x-has-text.x-tab-rotate-left, .x-tab.x-has-text.x-tab-rotate-right) .x-text-el {
     min-width: 16px;
 }
 .x-tabbar {
@@ -10827,13 +10493,13 @@ div.x-trigger.x-grouped {
     --base-dark-color: #1976d2;
     --base-pressed-color: #6ab8f7;
     --base-focused-color: #42a5f5;
-    --base-invisible-color: rgba(33, 150, 243, 0);
+    --base-invisible-color: #2196f300;
     --base-foreground-color: #fff;
     --accent-color: #ff9800;
     --accent-light-color: #ffe0b2;
     --accent-dark-color: #f57c00;
     --accent-pressed-color: #ffb74d;
-    --accent-invisible-color: rgba(255, 152, 0, 0);
+    --accent-invisible-color: #ff980000;
     --accent-foreground-color: #222;
     --confirm-color: #7cb342;
     --confirm-pressed-color: #a2cc75;
@@ -10841,9 +10507,9 @@ div.x-trigger.x-grouped {
     --alert-pressed-color: #de5c5c;
     --color: #111;
     --reverse-color: #fff;
-    --highlight-color: rgba(17, 17, 17, 0.54);
-    --disabled-color: rgba(17, 17, 17, 0.38);
-    --reverse-disabled-color: hsla(0, 0%, 100%, 0.38);
+    --highlight-color: #1111118a;
+    --disabled-color: #11111161;
+    --reverse-disabled-color: #ffffff61;
     --divider-color: #e2e2e2;
     --selected-background-color: #e0e0e0;
     --hovered-background-color: #eee;
@@ -10853,7 +10519,7 @@ div.x-trigger.x-grouped {
     --alt-background-color: #f5f5f5;
     --reverse-background-color: #303030;
     --reverse-alt-background-color: #3a3a3a;
-    --overlay-color: rgba(0, 0, 0, 0.03);
+    --overlay-color: #00000008;
     --content-padding: 16px;
     --listitem-selected-background-color: #e0e0e0;
     --reverse-border-color: #e0e0e0;

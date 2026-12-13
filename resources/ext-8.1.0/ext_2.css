@@ -2796,8 +2796,8 @@ html {
 }
 .x-button-fab .x-inner-el {
     box-shadow:
-        2px 2px 5px rgba(0, 0, 0, 0.18),
-        2px 2px 5px rgba(0, 0, 0, 0.12);
+        2px 2px 5px #0000002e,
+        2px 2px 5px #0000001f;
     z-index: 2;
     color: #222;
     color: var(--accent-foreground-color);
@@ -2831,8 +2831,8 @@ html {
 }
 .x-button-fab.x-pressing .x-inner-el {
     box-shadow:
-        2px 2px 5px rgba(0, 0, 0, 0.21),
-        2px 2px 6px rgba(0, 0, 0, 0.18);
+        2px 2px 5px #00000036,
+        2px 2px 6px #0000002e;
     z-index: 3;
 }
 .x-docked-top .x-has-badge .x-badge-el {
@@ -2845,8 +2845,8 @@ html {
     display: block;
     overflow: hidden;
     box-shadow:
-        2px 2px 5px rgba(0, 0, 0, 0.12),
-        2px 2px 5px rgba(0, 0, 0, 0.08);
+        2px 2px 5px #0000001f,
+        2px 2px 5px #00000014;
     z-index: 1;
 }
 .x-toolbar-body-el {
@@ -2856,8 +2856,8 @@ html {
     transition: padding 0.25s ease-out;
 }
 .x-panelheader .x-field {
-    background-color: transparent;
-    border-bottom-color: hsla(0, 0%, 100%, 0.38);
+    background-color: initial;
+    border-bottom-color: #ffffff61;
     border-bottom-color: var(--reverse-disabled-color);
 }
 .x-panelheader .x-field .x-label-el {
@@ -2889,8 +2889,8 @@ html {
 }
 .x-indexbar-indicator {
     box-shadow:
-        2px 2px 5px rgba(0, 0, 0, 0.18),
-        2px 2px 5px rgba(0, 0, 0, 0.12);
+        2px 2px 5px #0000002e,
+        2px 2px 5px #0000001f;
     z-index: 2;
 }
 .x-slider .x-thumb {
@@ -2907,8 +2907,8 @@ html {
 }
 .x-toggleslider .x-thumb {
     box-shadow:
-        2px 2px 5px rgba(0, 0, 0, 0.12),
-        2px 2px 5px rgba(0, 0, 0, 0.08);
+        2px 2px 5px #0000001f,
+        2px 2px 5px #00000014;
     z-index: 1;
 }
 .x-header-drop-indicator-after:after,
@@ -2964,7 +2964,6 @@ html {
     width: 100%;
     text-align: center;
 }
-.x-froala .fr-second-toolbar,
 .x-froala.fr-box.fr-basic .fr-wrapper {
     background-color: #fafafa;
     background-color: var(--background-color);
@@ -2976,114 +2975,84 @@ html {
     color: #111;
     color: var(--color);
 }
-.x-froala .fr-modal.fr-top,
-.x-froala .fr-popup.fr-top,
-.x-froala .fr-second-toolbar,
-.x-froala .fr-toolbar.fr-top {
+.x-froala .fr-second-toolbar {
     -webkit-border-radius: 0;
     -moz-border-radius: 0;
     -ms-border-radius: 0;
     -o-border-radius: 0;
     border-radius: 0;
+    background-color: #fafafa;
+    background-color: var(--background-color);
 }
-.x-froala .fr-modal,
-.x-froala .fr-popup,
-.x-froala .fr-toolbar {
-    background-color: #f5f5f5;
-    background-color: var(--alt-background-color);
+.x-froala .fr-second-toolbar,
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) {
     border-color: #e0e0e0;
     border-color: var(--reverse-border-color);
     border-style: solid;
+}
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) {
+    background-color: #f5f5f5;
+    background-color: var(--alt-background-color);
     color: #111;
     color: var(--color);
 }
-.x-froala .fr-modal .fr-newline,
-.x-froala .fr-popup .fr-newline,
-.x-froala .fr-toolbar .fr-newline {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-newline {
     background: #e0e0e0;
     background: var(--reverse-alt-border-color);
     height: 2px;
 }
-.x-froala .fr-modal .fr-more-toolbar,
-.x-froala .fr-modal .fr-more-toolbar.fr-expanded,
-.x-froala .fr-popup .fr-more-toolbar,
-.x-froala .fr-popup .fr-more-toolbar.fr-expanded,
-.x-froala .fr-toolbar .fr-more-toolbar,
-.x-froala .fr-toolbar .fr-more-toolbar.fr-expanded {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-more-toolbar,
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-more-toolbar.fr-expanded {
     background-color: #f5f5f5;
     background-color: var(--alt-background-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn,
-.x-froala .fr-modal .fr-command.fr-btn i,
-.x-froala .fr-modal .fr-dropdown-content .fr-command i,
-.x-froala .fr-popup .fr-command.fr-btn,
-.x-froala .fr-popup .fr-command.fr-btn i,
-.x-froala .fr-popup .fr-dropdown-content .fr-command i,
-.x-froala .fr-toolbar .fr-command.fr-btn,
-.x-froala .fr-toolbar .fr-command.fr-btn i,
-.x-froala .fr-toolbar .fr-dropdown-content .fr-command i {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn,
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn i,
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-dropdown-content .fr-command i {
     color: #2196f3;
     color: var(--base-color);
     font-size: 13px;
 }
-.x-froala .fr-modal .fr-command.fr-btn.fr-btn-hover:not(.fr-table-cell),
-.x-froala .fr-modal .fr-command.fr-btn.fr-expanded:not(.fr-table-cell),
-.x-froala .fr-modal .fr-command.fr-btn:not(.fr-table-cell):focus,
-.x-froala .fr-popup .fr-command.fr-btn.fr-btn-hover:not(.fr-table-cell),
-.x-froala .fr-popup .fr-command.fr-btn.fr-expanded:not(.fr-table-cell),
-.x-froala .fr-popup .fr-command.fr-btn:not(.fr-table-cell):focus,
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-btn-hover:not(.fr-table-cell),
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-expanded:not(.fr-table-cell),
-.x-froala .fr-toolbar .fr-command.fr-btn:not(.fr-table-cell):focus {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-btn-hover:not(.fr-table-cell),
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-expanded:not(.fr-table-cell),
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn:not(.fr-table-cell):focus {
     background: #eee;
     background: var(--hovered-background-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn.fr-open:not(:hover):not(:focus):not(:active),
-.x-froala .fr-popup .fr-command.fr-btn.fr-open:not(:hover):not(:focus):not(:active),
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-open:not(:hover):not(:focus):not(:active) {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-open:not(:hover):not(:focus):not(:active) {
     background: #f5f5f5;
     background: var(--alt-background-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn.fr-dropdown:after,
-.x-froala .fr-popup .fr-command.fr-btn.fr-dropdown:after,
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-dropdown:after {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-dropdown:after {
     border-top-color: #2196f3;
     border-top-color: var(--base-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn.fr-dropdown.fr-active,
-.x-froala .fr-modal .fr-command.fr-btn.fr-dropdown.fr-active:hover,
-.x-froala .fr-popup .fr-command.fr-btn.fr-dropdown.fr-active,
-.x-froala .fr-popup .fr-command.fr-btn.fr-dropdown.fr-active:hover,
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-dropdown.fr-active,
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-dropdown.fr-active:hover {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-dropdown.fr-active,
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-dropdown.fr-active:hover {
     background: #eee;
     background: var(--hovered-background-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn.fr-dropdown.fr-active:after,
-.x-froala .fr-popup .fr-command.fr-btn.fr-dropdown.fr-active:after,
-.x-froala .fr-toolbar .fr-command.fr-btn.fr-dropdown.fr-active:after {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn.fr-dropdown.fr-active:after {
     border-bottom-color: #2196f3;
     border-bottom-color: var(--base-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn + .fr-dropdown-menu,
-.x-froala .fr-popup .fr-command.fr-btn + .fr-dropdown-menu,
-.x-froala .fr-toolbar .fr-command.fr-btn + .fr-dropdown-menu {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn + .fr-dropdown-menu {
     background: #fafafa;
     background: var(--background-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li a.fr-active,
-.x-froala .fr-modal .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li a:hover,
-.x-froala .fr-popup .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li a.fr-active,
-.x-froala .fr-popup .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li a:hover,
-.x-froala .fr-toolbar .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li a.fr-active,
-.x-froala .fr-toolbar .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li a:hover {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content ul.fr-dropdown-list li :is(a.fr-active, a:hover) {
     background: #eee;
     background: var(--hovered-background-color);
 }
-.x-froala .fr-modal .fr-command.fr-btn:hover,
-.x-froala .fr-popup .fr-command.fr-btn:hover,
-.x-froala .fr-toolbar .fr-command.fr-btn:hover {
+.x-froala :is(.fr-modal, .fr-popup, .fr-toolbar) .fr-command.fr-btn:hover {
     background: rgba(17, 17, 17, 0.075);
+}
+.x-froala :is(.fr-modal.fr-top, .fr-popup.fr-top, .fr-toolbar.fr-top) {
+    -webkit-border-radius: 0;
+    -moz-border-radius: 0;
+    -ms-border-radius: 0;
+    -o-border-radius: 0;
+    border-radius: 0;
 }
 .x-surface,
 .x-surface-canvas {
@@ -3149,7 +3118,7 @@ html {
 .x-legend-item {
     padding: 0.8em 0.6em 0.8em 1.8em;
     color: #333;
-    background: hsla(0, 0%, 100%, 0);
+    background: #fff0;
     max-width: 16em;
     min-width: 0;
     font-family: Roboto, sans-serif;
@@ -3172,14 +3141,14 @@ html {
     -o-border-radius: 0.4em;
     border-radius: 0.4em;
     -webkit-box-shadow:
-        0 1px hsla(0, 0%, 100%, 0.3),
-        inset 0 1px rgba(0, 0, 0, 0.4);
+        0 1px #ffffff4d,
+        inset 0 1px #0006;
     -moz-box-shadow:
-        0 1px hsla(0, 0%, 100%, 0.3),
-        inset 0 1px rgba(0, 0, 0, 0.4);
+        0 1px #ffffff4d,
+        inset 0 1px #0006;
     box-shadow:
-        0 1px hsla(0, 0%, 100%, 0.3),
-        inset 0 1px rgba(0, 0, 0, 0.4);
+        0 1px #ffffff4d,
+        inset 0 1px #0006;
     left: 0.7em;
     top: 0.85em;
 }
@@ -3199,9 +3168,9 @@ html {
     white-space: nowrap !important;
     line-height: 0;
     background: #fff;
-    -webkit-box-shadow: 0 1px 1px hsla(0, 0%, 100%, 0.6);
-    -moz-box-shadow: 0 1px 1px hsla(0, 0%, 100%, 0.6);
-    box-shadow: 0 1px 1px hsla(0, 0%, 100%, 0.6);
+    -webkit-box-shadow: 0 1px 1px #fff9;
+    -moz-box-shadow: 0 1px 1px #fff9;
+    box-shadow: 0 1px 1px #fff9;
 }
 .x-legend-horizontal .x-legend-body-el {
     display: table;

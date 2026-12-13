@@ -4006,7 +4006,6 @@ var Ext = Ext || {};
         // Vendor-specific events do not work if lower-cased.  This regex specifies event
         // prefixes for names that should NOT be lower-cased by Ext.canonicalEventName()
         "$vendorEventRe": /^(DOMMouse|Moz.+|MS.+|webkit.+)/,
-
         // TODO: inlinable function - SDKTOOLS-686
         /**
          * @private
@@ -15143,7 +15142,6 @@ Ext.Config.prototype = {
                     }
                 }
             }
-
             // TODO - we need to combine the cached loop with the instanceConfig loop to
             // avoid duplication of init getter setups (for correctness if a cached cfg
             // calls on a non-cached cfg)
@@ -19676,7 +19674,6 @@ Ext.ClassManager = ( function ( Class, alias, arraySlice, arrayFrom, global ) {
                 xtypesChain.push( xtype );
                 xtypesMap[ xtype ] = true;
             },
-
             // TODO consider updating derived class xtypesChain / xtypesMap
             /**
              * Sets a name reference to a class.
@@ -22509,7 +22506,6 @@ Ext.feature = {
 
     // </debug>
     "preDetected": {},
-
     // TODO
     /**
      * @class Ext.supports
@@ -22883,7 +22879,6 @@ Ext.feature = {
                 return this.has( "CssTransforms" ) && this.isStyleSupported( "perspective" );
             },
         },
-
         // TODO - double check vs Ext JS flavor:
 
         // return (typeof WebKitCSSMatrix != 'undefined' && new WebKitCSSMatrix().hasOwnProperty('m41'));
@@ -23674,7 +23669,6 @@ Ext.feature = {
              */
             "name": "EmulatedMouseOver",
             "fn": function () {
-
                 // TODO: is it possible to feature detect this?
                 return Ext.os.is.iOS;
             },
@@ -25505,7 +25499,6 @@ Ext.Loader = new function () {
                 len;
             --Loader.scriptsLoading;
             if ( onLoad ) {
-
                 // TODO: need an adapter to convert to v4 onLoad signatures
                 onLoad.call( options.userScope, options );
             }
@@ -25531,7 +25524,6 @@ Ext.Loader = new function () {
             }
             Loader.checkReady();
         },
-
         // TODO: this timing of this needs to be deferred until all classes have had
         // a chance to be created
         "reportMissingClasses": function () {
@@ -33048,7 +33040,6 @@ Ext.define( "Ext.data.request.Ajax", {
             }
         }
         catch ( e ) {
-
             // TODO Request shouldn't fire events from its owner
             me.owner.fireEvent( "exception", key, header );
         }
@@ -33589,7 +33580,6 @@ Ext.define( "Ext.data.request.Form", {
                 // Opera will fire an extraneous load event on about:blank
                 // We want to ignore this since the load event will be fired twice
                 if ( doc ) {
-
                     // TODO: See if this still applies vs Current opera-webkit releases
                     if ( Ext.isOpera && doc.location === Ext.SSL_SECURE_URL ) {
                         return;
@@ -41777,7 +41767,6 @@ Ext.define(
          * @return {Number[]} The xy values like [x, y]
          */
         "getLocalXY": function ( clip ) {
-
             // TODO: check with RTL
             var pageXY = this.getXY(),
                 targetXY = Ext.fly( this.currentTarget ).getXY(),
@@ -52058,7 +52047,6 @@ Ext.define(
                 }
             },
         } );
-
         // TODO: make @inline work - SDKTOOLS-686
         // @inline
         Ext.isGarbage = function ( dom ) {
@@ -58732,7 +58720,6 @@ Ext.define(
                 referenceEl.skipGarbageCollection = true;
                 referenceEl.component = me;
                 if ( listeners ) {
-
                     // TODO: These references will be needed when we use delegation to listen
                     // for element events, but for now, we'll just attach the listeners directly
                     // referenceEl.reference = name;
@@ -67774,7 +67761,6 @@ Ext.define(
          */
         "initInheritedState": function ( inheritedState ) {
             var me = this;
-
             // TODO
             // if (me.hidden) {
             //    inheritedState.hidden = true;
@@ -82532,7 +82518,6 @@ Ext.define( "Ext.util.ObjectTemplate", {
                 i,
                 len,
                 fn;
-
             // TODO: loops over array or objects
             if ( Ext.isString( template ) ) {
                 if ( template.indexOf( "{" ) < 0 ) {
@@ -86426,13 +86411,11 @@ Ext.define( "Ext.data.schema.Schema", {
             }
             if ( assoc.model ) {
                 assoc.type = assoc.model;
-
                 // TODO: warn
                 delete assoc.model;
             }
             name = assoc.associatedName || assoc.name;
             if ( name ) {
-
                 // TODO: warn
                 delete assoc.associatedName;
                 delete assoc.name;
@@ -92630,7 +92613,6 @@ Ext.define(
                 joined[ 0 ] = owner;
             }
             else {
-
                 // TODO: do we need joined here? Perhaps push will do.
                 Ext.Array.include( joined, owner );
             }
@@ -99685,7 +99667,6 @@ Ext.define( "Ext.data.LocalStore", {
         var values = [],
             len = records.length,
             i;
-
         // TODO EXTJSIV-12307 - not the right way to call fn
         for ( i = 0; i < len; ++i ) {
             values[ i ] = records[ i ].get( field );
@@ -108563,7 +108544,6 @@ Ext.define( "Ext.mixin.FocusableContainer", {
         "onFocusableChildShow": function ( child ) {
             return this.onFocusableChildEnable( child );
         },
-
         // TODO
         "onFocusableChildMasked": Ext.privateFn,
         "onFocusableChildDestroy": Ext.privateFn,
@@ -109086,7 +109066,6 @@ Ext.define(
             if ( currentMask ) {
                 currentMask.sender = this;
                 currentMask.setHidden( !isVisible );
-
                 // TODO: Reliable render pathway and rendered transition.
                 // was: this.el.append(currentMask.el);
                 currentMask.render( this.el );
@@ -118730,7 +118709,6 @@ Ext.define( "Ext.app.bind.Binding", {
      * @since 5.0.0
      */
     "refresh": function () {},
-
     // TODO - maybe nothing to do here but entities/stores would have work to do
     /**
      * Sets the value of the bound property. This will throw an error in debug mode if
@@ -124648,7 +124626,6 @@ Ext.define( "Ext.app.ViewModel", {
                 delete cfg.fields;
                 delete cfg.proxy;
                 delete cfg.listeners;
-
                 // TODO: possibly optimize this so we can figure out what has changed
                 // instead of smashing the whole lot
                 if ( proxy ) {
@@ -132274,7 +132251,6 @@ Ext.define( "Ext.data.query.Parser", function ( QueryParser ) {
             "=": 40,
             "<>": 40,
             "like": 40,
-
             // TODO '**': 90,  // exponent
             "between": {
                 "priority": 70,
@@ -141152,7 +141128,6 @@ Ext.define( "Ext.data.virtual.Page", {
                 else {
                     me.state = "error";
                 }
-
                 // TODO fireEvent or something from the store?
                 me.pageMap.onPageLoad( me );
             }
@@ -142224,7 +142199,6 @@ Ext.define( "Ext.data.virtual.Store", {
             activeRanges[ i ].reload();
         }
     },
-
     // TODO load?
     // TODO reload?
     "removeAll": function () {
@@ -150529,7 +150503,6 @@ Ext.define(
                 }
                 return true;
             },
-
             // TODO This function would benefit from optimization
             // Used during validation and range insert
             "isFilled": function ( value ) {
@@ -150687,7 +150660,6 @@ Ext.define(
                 if ( key === event.ENTER || key === event.TAB || event.ctrlKey || event.metaKey ) {
                     return;
                 }
-
                 // TODO Windows Phone may need to return here
                 caretPos = field.getCaretPos();
                 textSelection = field.getTextSelection();
@@ -150715,7 +150687,6 @@ Ext.define(
                 field.setCaretPos( caretPos );
             },
             "onPaste": function ( field, value, event ) {
-
                 // TODO Android browser issues
                 // https://bugs.chromium.org/p/chromium/issues/detail?id=369101
                 var text,
@@ -151537,7 +151508,6 @@ Ext.define( "Ext.fx.runner.CssTransition", {
             messageTimerFn.$skipTimerCheck = true;
             me.messageTimerId = Ext.raf( messageTimerFn );
         }
-
         // TODO: This method needs to attach something to the element it is animating
         // we then need to monitor for destruction of that element
         // and clean up any animations that remain.
@@ -156406,7 +156376,6 @@ Ext.define(
                 me.fireSelectionChange( records );
             }
         },
-
         // TODO: This is the job of a NavigationModel
         /**
          * Sets a record as the last focused record. This does NOT mean
@@ -168242,7 +168211,6 @@ Ext.define( "Ext.Panel", {
         var me = this,
             scrollable;
         me.callParent();
-
         // TODO: make autoAutoRefresh public and remove this code from here
         scrollable = me.getScrollable();
         if ( scrollable && scrollable.isVirtualScroller ) {
@@ -171885,7 +171853,6 @@ Ext.define( "Ext.menu.Menu", {
          * @cfg {String} align
          */
         "align": "tl-bl?",
-
         // TODO: Override in RTL
         /**
          * @cfg {Boolean} indented
@@ -172256,7 +172223,6 @@ Ext.define( "Ext.menu.Menu", {
             // <input type="checkbox"> must be handled.
             if ( keyCode === e.ESC || ( Ext.fly( e.target ).is( "input[type=checkbox]" ) && ( keyCode === e.LEFT || keyCode === e.RIGHT || keyCode === e.UP || keyCode === e.DOWN ) ) ) {
                 e.preventDefault();
-
                 // TODO: we should never modify the "target" property of an event
                 item = this.getItemFromEvent( e );
                 e.target = item && item.focusEl.dom;
@@ -172265,7 +172231,6 @@ Ext.define( "Ext.menu.Menu", {
             // TAB from textual input fields is converted into UP or DOWN.
             else if ( keyCode === e.TAB && Ext.fly( e.target ).is( "input[type=text],textarea" ) ) {
                 e.preventDefault();
-
                 // TODO: we should never modify the "target" property of an event
                 item = this.getItemFromEvent( e );
                 e.target = item && item.focusEl.dom;
@@ -177105,7 +177070,6 @@ Ext.define( "Ext.field.Input", {
     "deprecated": {
         "6.5": {
             "configs": {
-
                 // TODO: should we resurrect this?  is there an equivalent element to place
                 // the cls on?  inputWrap perhaps?
                 /**
@@ -184264,7 +184228,6 @@ Ext.define( "Ext.dataview.NavigationModel", {
 
             // If the record is not rendered, ask to scroll to it and try again
             if ( record && !child ) {
-
                 // TODO: column?
                 return locationView
                     .ensureVisible( record, {
@@ -187616,7 +187579,6 @@ Ext.define( "Ext.dataview.Abstract", {
             return;
         }
         plan = me.ensureVisiblePlan( record, options );
-
         // TODO highlight
         for ( ;; ) {
             if ( !( step = plan.steps.pop() ) ) {
@@ -188166,7 +188128,6 @@ Ext.define( "Ext.dataview.Abstract", {
         // Disable tabbability of elements within this view.
         me.toggleChildrenTabbability( false );
         itemCount = me.getFastItems().length;
-
         // TODO should this be dataItems?
         if ( itemCount ) {
 
@@ -188611,7 +188572,6 @@ Ext.define( "Ext.dataview.Abstract", {
         if ( !this.isConfiguring ) {
 
             var items = this.dataItems,
-
                 // TODO confirm - was getFastItems()
                 len = items.length,
                 i,
@@ -193214,7 +193174,6 @@ Ext.define(
             return collapser;
         },
         "updateCollapsible": function ( value ) {},
-
         // TODO - show/hide collapse tools?
         // grouped
         "updateGrouped": function () {
@@ -193896,7 +193855,6 @@ Ext.define(
                     rowCount = rows.length,
                     height = me.getVisibleHeight(),
                     storeCount = me.store.getCount(),
-
                     // TODO what if we only have 1 item?
                     visibleTopIndex = me.recordIndexByPosition( y ),
                     visibleBottomIndex = me.recordIndexByPosition( y + height ),
@@ -194415,7 +194373,6 @@ Ext.define(
                 Ext.destroy( headers, footers, placeholders );
                 footers.length = headers.length = placeholders.length = 0;
                 if ( me.infinite ) {
-
                     // TODO verify that these are handled by syncPinnedHeader/Footer
                     // item = me.pinnedFooter;
                     // if (item) {
@@ -194526,7 +194483,6 @@ Ext.define(
                 y = Math.floor( ( size
                     ? size.y
                     : 0 ) * ( recIndex / me.store.getCount() ) );
-
                 // TODO: allow animation in infinite
                 plan.animation = false;
                 me.nextTeleportTopIndex = recIndex;
@@ -194820,7 +194776,6 @@ Ext.define(
                         }
                     }
                 }
-
                 // TODO: height sync
                 if ( scrollDock ) {
 
@@ -195567,7 +195522,6 @@ Ext.define(
                     item.translate( 0, -10_000 );
                 }
             },
-
             // TODO a11y
             "setItemPosition": function ( item, y ) {
                 if ( item.$hidden ) {
@@ -196496,7 +196450,6 @@ Ext.define(
                     renderInfo = me.renderInfo,
                     bottom = top + me.dataItems.length,
                     total;
-
                 // TODO (EXTJS-27397) looks wrong
                 // Return at initial render if autoLoad is `false` or `undefined`
                 // and store is not loaded
@@ -206802,7 +206755,6 @@ Ext.define( "Ext.field.Picker", {
         var me = this,
             alignTarget = me[ me.alignTarget ],
             picker = me.getPicker();
-
         // TODO: what if virtual keyboard is present
         if ( me.pickerType === "floated" ) {
             if ( me.getMatchFieldWidth() ) {
@@ -207770,7 +207722,6 @@ Ext.define( "Ext.picker.Picker", {
     "tabIndex": -1,
     "constructor": function ( config ) {
         this.callParent( [ config ] );
-
         // TODO: Should value be a config?
         // It would entail overriding the generated getter & setter
         if ( config && "value" in config ) {
@@ -210668,7 +210619,6 @@ Ext.define( "Ext.field.ComboBox", {
     "onExpandTap": function () {
         var me = this,
             triggerAction = me.getTriggerAction();
-
         // TODO: Keyboard operation
         // Alt-Down arrow opens the picker but does not select items:
         // http://www.w3.org/TR/wai-aria-practices/#combobox
@@ -211028,7 +210978,6 @@ Ext.define( "Ext.field.ComboBox", {
             }
         }
     },
-
     // TODO: Decide on an EdgePicker
     "onListSelect": Ext.emptyFn,
     "applyQueryDelay": function ( queryDelay ) {
@@ -221288,7 +221237,6 @@ Ext.define( "Ext.slider.Toggle", {
      */
     "value": 0,
     "classCls": Ext.baseCSSPrefix + "toggleslider",
-
     // TODO:  7.0 remove these two classes once legacy themes that rely on them are removed
     "minValueCls": Ext.baseCSSPrefix + "off",
     "maxValueCls": Ext.baseCSSPrefix + "on",
@@ -226614,12 +226562,10 @@ Ext.define( "Ext.grid.HeaderContainer", {
     },
     "privates": {
         "columnsResizing": null,
-
         // TODO: Account for RTL and then non-RTL switching scrollbars on Safari
         "updateVerticalOverflow": function () {
             this.syncReserveSpace();
         },
-
         // TODO: Account for RTL and then non-RTL switching scrollbars on Safari
         "updateReserveScrollbar": function () {
             this.syncReserveSpace();
@@ -237311,7 +237257,6 @@ Ext.define(
                     me.fireEventArgs( changeEvent, eventArgs );
                 }
                 me.clearItemCaches();
-
                 // TODO: This may cause a change in row heights, currently should
                 // be handled by using variableHeights, but the grid could re-measure as
                 // needed
@@ -237454,7 +237399,6 @@ Ext.define(
                             }
                             delete me.initializingColumns;
                         }
-
                         // TODO: This may cause a change in row heights, currently should
                         // be handled by using variableHeights, but the grid could re-measure as
                         // needed
@@ -237667,7 +237611,6 @@ Ext.define(
                     addOverflow = y && verticalScrollbarWidth > 0 && value,
                     row;
                 this.callParent( [ value, was ] );
-
                 // TODO: refactor this code within headerContainer and summaryRow
                 headerContainer.setVerticalOverflow( addOverflow );
                 if ( summaryRow ) {
@@ -239016,7 +238959,6 @@ Ext.define( "Ext.grid.PagingToolbar", {
             "flex": 1,
             "minValue": 1,
         },
-
         // TODO:
         // this is private because the API may change in a future release.
         // We need more than just a "num / count" summary text, the current page should be
@@ -247616,7 +247558,6 @@ Ext.define( "Ext.grid.plugin.PagingToolbar", {
             if ( me.bulkConfigs ) {
                 return;
             }
-
             // TODO: Calling setHtml causes a performance issue while live scrolling,
             // this might be worth looking into.
             toolbar.getSummaryComponent().element.dom.innerHTML = currentPage + " / " + totalPages;
@@ -251958,7 +251899,6 @@ Ext.define( "Ext.grid.rowedit.Editor", {
      * After calling this method, `isDirty` will return `false`.
      */
     "resetChanges": function () {
-
         // TODO use plugin.getConfirmation().reset
         this.eachBar( "resetChanges" );
     },
@@ -251970,7 +251910,6 @@ Ext.define( "Ext.grid.rowedit.Editor", {
      * the user saves the changes will the record be restored to its clean state.
      */
     "revertChanges": function () {
-
         // TODO use plugin.getConfirmation().revert
         var me = this,
             modified = me.getRecord();
@@ -252348,7 +252287,6 @@ Ext.define( "Ext.grid.rowedit.Editor", {
                 }
                 if ( !grid.infinite ) {
                 }
-
                 // TODO
                 else if ( item ) {
                     top = item.$y0 - visibleTop;
@@ -252671,7 +252609,6 @@ Ext.define( "Ext.grid.rowedit.Plugin", {
                 "weight": 210,
             },
         },
-
         // TODO add "delete" to match features of Editable plugin:
         // delete: {
         //     iconCls: 'fi-trash',
@@ -252825,7 +252762,6 @@ Ext.define( "Ext.grid.rowedit.Plugin", {
             editor = me.getEditor(),
             location = record;
         if ( !location.isLocation ) {
-
             // TODO locked grid?
             location = me.grid.createLocation( {
                 "record": record,
@@ -254703,7 +254639,6 @@ Ext.define( "Ext.panel.Collapser", {
         if ( me.isSliding || !me.getCollapsed() || !drawer || !me.drawerVisible ) {
             return;
         }
-
         // TODO store promise and return it here
         animation = me.parseAnimation( false, animation );
         if ( animation ) {
@@ -257765,7 +257700,6 @@ Ext.define(
                 "scroll": Ext.baseCSSPrefix + "overflow-y-scroll",
             },
             "constrainScrollRange": function ( scrollRange ) {
-
                 // TODO: this method should be moved to a classic override, or classic should
                 // use the virtual scroller
                 // Only do the expensive search for the browser limit if they
@@ -264109,7 +264043,6 @@ Ext.define( "Ext.froala.Mixin", {
             // monitored.
             if ( me.isFroalaEvent( ename ) ) {
                 if ( !me.hasListeners[ ename ] ) {
-
                     // TODO: A future release of Froala will have an "off()" event,
                     // used to remove an event listener. When that's addded, use
                     // this code to clean up listeners. This is un-tested code.
