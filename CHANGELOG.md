@@ -1,5 +1,13 @@
 # Changelog
 
+### v5.23.3 (2026-12-13)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: remove redundant whitespace (● [25cedc4](https://github.com/corejslib/ext/commit/25cedc4); 👬 zdm)
+
+Compare with the previous release: [v5.23.2...v5.23.3](https://github.com/corejslib/ext/compare/v5.23.2...v5.23.3)
+
 ### v5.23.2 (2026-12-01)
 
 **Code refactoring**:
