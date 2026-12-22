@@ -1,4 +1,4 @@
-import locale from "#vue/locale";
+import locale from "@/locale";
 
 const weekDayLong = new Intl.DateTimeFormat( locale, { "weekday": "long" } ),
     weekDayShort = new Intl.DateTimeFormat( locale, { "weekday": "short" } ),

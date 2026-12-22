@@ -1,4 +1,4 @@
-import locale from "#vue/locale";
+import locale from "@/locale";
 
 await locale.add( language => import( /* webpackChunkName: "locales/[request]" */ "./ext-8.x.x/locales/" + language + ".po" ) );
 

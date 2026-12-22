@@ -1,4 +1,4 @@
-import locale from "#vue/locale";
+import locale from "@/locale";
 
 Ext.define( null, {
     "override": "Ext.panel.TimeView",
