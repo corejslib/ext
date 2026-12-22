@@ -1,5 +1,19 @@
 # Changelog
 
+### v5.23.4 (2026-12-22)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: refactor locale (● [422b87a](https://github.com/corejslib/ext/commit/422b87a); 👬 zdm)
+
+- \[PATCH] refactor: use the app module alias for ext integrations (● [08cd2bf](https://github.com/corejslib/ext/commit/08cd2bf); 👬 zdm)
+
+**Other changes**:
+
+- chore: update const declaration (● [1bc648b](https://github.com/corejslib/ext/commit/1bc648b); 👬 zdm)
+
+Compare with the previous release: [v5.23.3...v5.23.4](https://github.com/corejslib/ext/compare/v5.23.3...v5.23.4)
+
 ### v5.23.3 (2026-12-13)
 
 **Code refactoring**:
