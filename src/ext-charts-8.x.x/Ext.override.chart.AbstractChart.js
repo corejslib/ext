@@ -1,3 +1,5 @@
+import app from "#app";
+
 const DEFAULT_THEME = "green",
     DARK_MODE_THEME = "midnight",
     THEMES = {
@@ -33,8 +35,8 @@ Ext.define( null, {
         if ( !this._themeListener ) {
             this._themeListener = this._updateTheme.bind( this );
 
-            window[ Symbol.for( "app" ) ].theme.on( "darkModeChange", this._themeListener );
-            window[ Symbol.for( "app" ) ].theme.on( "themeChange", this._themeListener );
+            app.theme.on( "darkModeChange", this._themeListener );
+            app.theme.on( "themeChange", this._themeListener );
         }
 
         this._updateTheme();
@@ -48,8 +50,8 @@ Ext.define( null, {
 
     doDestroy () {
         if ( this._themeListener ) {
-            window[ Symbol.for( "app" ) ].theme.off( "darkModeChange", this._themeListener );
-            window[ Symbol.for( "app" ) ].theme.off( "themeChange", this._themeListener );
+            app.theme.off( "darkModeChange", this._themeListener );
+            app.theme.off( "themeChange", this._themeListener );
             this._themeListener = null;
         }
 
@@ -61,11 +63,11 @@ Ext.define( null, {
     },
 
     _updateTheme () {
-        if ( window[ Symbol.for( "app" ) ].theme.darkMode ) {
+        if ( app.theme.darkMode ) {
             this.setTheme( DARK_MODE_THEME );
         }
         else {
-            this.setTheme( THEMES[ window[ Symbol.for( "app" ) ].theme.theme.base ] || DEFAULT_THEME );
+            this.setTheme( THEMES[ app.theme.theme.base ] || DEFAULT_THEME );
         }
     },
 } );

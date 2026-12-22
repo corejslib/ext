@@ -1,3 +1,5 @@
+import app from "#app";
+
 Ext.define( "Ext.data.proxy.Corejslib", {
     "extend": "Ext.data.proxy.Server",
 
@@ -68,7 +70,7 @@ Ext.define( "Ext.data.proxy.Corejslib", {
             args = [ request.getJsonData() ];
         }
 
-        globalThis[ Symbol.for( "app" ) ].api
+        app.api
             .call( method, ...args )
             .then( res => {
                 this.processResponse( res.ok, operation, request, res );
