@@ -14,4 +14,16 @@ Ext.define( null, {
 
         this.callParent( arguments );
     },
+
+    updateClosable ( closable ) {
+        this.callParent( arguments );
+
+        // ESC
+        this.setKeyMapEnabled( closable );
+
+        // mask tap
+        this.setMaskTapHandler( closable
+            ? this.getInitialConfig( "maskTapHandler" )
+            : null );
+    },
 } );
