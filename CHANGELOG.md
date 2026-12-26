@@ -1,5 +1,13 @@
 # Changelog
 
+### v5.24.0 (2026-12-26)
+
+**New features**:
+
+- \[MINOR] feat: update dialog closable behavior (● [f363642](https://github.com/corejslib/ext/commit/f363642); 👬 zdm)
+
+Compare with the previous release: [v5.23.4...v5.24.0](https://github.com/corejslib/ext/compare/v5.23.4...v5.24.0)
+
 ### v5.23.4 (2026-12-22)
 
 **Code refactoring**:
